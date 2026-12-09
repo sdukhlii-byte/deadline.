@@ -1,0 +1,8 @@
+// Deterministic narrative state: independent of language and presentation.
+const clamp=(v,min=0,max=100)=>Math.max(min,Math.min(max,v));
+export const initialRpg=()=>({traits:{empathy:50,analysis:50,risk:50,pressure:50},npc:{mara:{trust:50,fear:0},inez:{trust:50,fear:0}},memory:[],flags:{},danger:0,deductions:0});
+export function ensureRpg(run){return run.rpg??=initialRpg();}
+export function applyRpg(run,choice,node){const s=ensureRpg(run),e=choice.effects||{};for(const [k,v] of Object.entries(e.traits||{}))if(k in s.traits)s.traits[k]=clamp(s.traits[k]+v);for(const [id,delta] of Object.entries(e.npc||{})){const npc=s.npc[id]??={trust:50,fear:0};for(const [k,v] of Object.entries(delta))if(k in npc)npc[k]=clamp(npc[k]+v);}s.danger=clamp(s.danger+(e.danger||0));s.deductions+=choice.deduction||0;if(e.flag)s.flags[e.flag]=true;if(e.memory)s.memory.push({id:e.memory,chapter:node.chapter});return s;}
+export function eligible(run,c){const s=ensureRpg(run);return (!c.requires||c.requires.every(x=>run.clues.includes(x)))&&(!c.requiresAny||c.requiresAny.every(g=>g.some(x=>run.clues.includes(x))))&&(!c.minClues||run.clues.length>=c.minClues)&&(!c.minDeductions||s.deductions>=c.minDeductions)&&(!c.when||matches(s,c.when));}
+export function matches(s,w){return (!w.flag||!!s.flags[w.flag])&&(!w.notFlag||!s.flags[w.notFlag])&&(!w.npc||((w.minTrust===undefined||s.npc[w.npc]?.trust>=w.minTrust)&&(w.maxTrust===undefined||s.npc[w.npc]?.trust<=w.maxTrust)))&&(w.minDanger===undefined||s.danger>=w.minDanger);}
+export function variant(run,node){const s=ensureRpg(run);return (node.variants||[]).find(v=>matches(s,v.when));}

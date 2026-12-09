@@ -1,0 +1,2646 @@
+{
+  "id": "neonzero",
+  "world": "neon",
+  "title": {
+    "en": "The Unperson",
+    "es": "La persona borrada",
+    "ru": "Человек, которого стёрли"
+  },
+  "genre": {
+    "en": "Cyberpunk conspiracy",
+    "es": "Conspiración cyberpunk",
+    "ru": "Киберпанк-конспирология"
+  },
+  "hook": {
+    "en": "Your own obituary arrives before your shift. Your sister is the witness.",
+    "es": "Tu propia esquela llega antes de tu turno. Tu hermana es la testigo.",
+    "ru": "Твой некролог приходит до начала смены. Свидетель — твоя сестра."
+  },
+  "price": 0,
+  "icon": "N/01",
+  "minutes": "20–40",
+  "theme": "violet",
+  "warning": {
+    "en": "Fictional psychological tension.",
+    "es": "Tensión psicológica ficticia.",
+    "ru": "Вымышленное психологическое напряжение."
+  },
+  "chapters": 16,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "clues": {
+    "c0a": {
+      "en": "The photo's reflection contains a clinic logo, not a cemetery. Your wrist terminal still shows a live pulse.",
+      "es": "El reflejo de la foto muestra el logotipo de una clínica, no un cementerio. Tu terminal sigue detectando tu pulso.",
+      "ru": "В отражении на фото логотип клиники, а не кладбище. Терминал всё ещё фиксирует твой пульс."
+    },
+    "c0b": {
+      "en": "Mara answers without greeting: 'Don't tell anyone your name. They think you haven't woken up.' She hangs up before explaining.",
+      "es": "Mara responde sin saludar: «No le digas a nadie tu nombre. Creen que no has despertado». Cuelga.",
+      "ru": "Мара отвечает без приветствия: «Никому не говори своё имя. Они думают, что ты ещё не проснулся». Связь обрывается."
+    },
+    "seal0": {
+      "en": "Original death notice, preserved with its timestamp.",
+      "es": "Esquela original conservada con su hora.",
+      "ru": "Оригинал некролога с отметкой времени."
+    },
+    "c1a": {
+      "en": "The attendant shows a printed shift log. Your transit authorization was withdrawn four minutes before the death notice.",
+      "es": "El empleado muestra un registro impreso. Tu autorización fue retirada cuatro minutos antes de la esquela.",
+      "ru": "Дежурный показывает бумажный журнал. Твой проезд аннулирован за четыре минуты до некролога."
+    },
+    "c1b": {
+      "en": "The woman identifies herself as Inez, a former records auditor. She recognizes the clinic logo in your photo and says three of her colleagues were erased.",
+      "es": "La mujer se presenta como Inez, antigua auditora. Reconoce el logotipo y dice que borraron a tres compañeros.",
+      "ru": "Женщина представляется Инес, бывшим аудитором. Она узнаёт логотип клиники и говорит, что троих её коллег стёрли."
+    },
+    "c2a": {
+      "en": "The revision field appears in a different typeface. The consent predates the revision by six months.",
+      "es": "El campo de revisión usa otra tipografía. El consentimiento es seis meses anterior.",
+      "ru": "Поле изменения набрано другим шрифтом. Согласие подписано на полгода раньше изменения."
+    },
+    "c2b": {
+      "en": "The patient remembers signing for pain treatment, not surrendering her civil identity. She remembers the nurse's distinctive silver ring.",
+      "es": "La paciente recuerda firmar para tratar el dolor, no para renunciar a su identidad. Recuerda el anillo plateado de la enfermera.",
+      "ru": "Пациентка помнит, что подписала согласие на лечение боли, а не отказ от личности. Она помнит серебряное кольцо медсестры."
+    },
+    "c3a": {
+      "en": "Mara recorded repeated calls from an investigator at the central tower. Each call asked her to confirm a different date of your death.",
+      "es": "Mara anotó llamadas de un investigador de la torre. Cada llamada pedía confirmar una fecha de muerte distinta.",
+      "ru": "Мара записывала звонки следователя из центральной башни. Каждый раз он просил подтвердить другую дату твоей смерти."
+    },
+    "c3b": {
+      "en": "The terminal contains two versions of the same official message. Only one includes a witness's consent.",
+      "es": "El terminal contiene dos versiones del mensaje oficial. Solo una incluye el consentimiento de una testigo.",
+      "ru": "В терминале две версии официального сообщения. Только одна содержит согласие свидетеля."
+    },
+    "c4a": {
+      "en": "The courier remembers the same clinic, but a different appointment time. He says the new name was imposed on him.",
+      "es": "El mensajero recuerda la misma clínica, pero otra hora de cita. Afirma que le impusieron el nombre.",
+      "ru": "Курьер помнит ту же клинику, но другое время приёма. Новое имя ему назначили принудительно."
+    },
+    "c4b": {
+      "en": "Both badges share an issuer code, but their serial numbers correspond to different people.",
+      "es": "Las acreditaciones tienen el mismo emisor, pero los números de serie corresponden a personas distintas.",
+      "ru": "У пропусков один код выдающей организации, но серийные номера принадлежат разным людям."
+    },
+    "seal4": {
+      "en": "Independent account of identity substitution.",
+      "es": "Testimonio independiente de sustitución de identidad.",
+      "ru": "Независимые показания о подмене личности."
+    },
+    "c5a": {
+      "en": "The clerk admits some requests arrived already approved, before the patients appeared.",
+      "es": "El empleado admite que algunas solicitudes llegaban aprobadas antes de que aparecieran los pacientes.",
+      "ru": "Сотрудник признаёт, что некоторые заявки уже были одобрены до появления пациентов."
+    },
+    "c5b": {
+      "en": "The slip carries a clinic reference and a tower revision reference on the same line.",
+      "es": "El papel muestra la referencia de la clínica y de la torre en la misma línea.",
+      "ru": "На листке рядом указаны номер клиники и номер изменения башни."
+    },
+    "c6a": {
+      "en": "A nurse's signed record puts you elsewhere throughout the alleged hearing.",
+      "es": "Un registro firmado por una enfermera te sitúa en otro lugar durante toda la audiencia.",
+      "ru": "Подписанный медсестрой документ подтверждает, что всё время слушания ты был в больнице."
+    },
+    "c6b": {
+      "en": "The transcript repeats a fragment of Mara's call, but removes the sentence that changed its meaning.",
+      "es": "La transcripción repite un fragmento de la llamada, pero elimina la frase que cambiaba su sentido.",
+      "ru": "Стенограмма повторяет фрагмент звонка Мары, но убирает предложение, менявшее смысл."
+    },
+    "c7a": {
+      "en": "She admits that her colleague refused to approve revisions and was removed from the staff register.",
+      "es": "Admite que su compañero se negó a aprobar revisiones y fue eliminado del registro de empleados.",
+      "ru": "Коллега отказался утверждать изменения, после чего исчез из списка сотрудников."
+    },
+    "c7b": {
+      "en": "The message is a scheduled delivery from before his disappearance, not proof he is alive today.",
+      "es": "El mensaje estaba programado antes de su desaparición. No demuestra que siga vivo.",
+      "ru": "Сообщение было запланировано до исчезновения. Оно не подтверждает, что он жив сегодня."
+    },
+    "c8a": {
+      "en": "The directory links your identity and the courier's identity to the same revision project.",
+      "es": "El directorio vincula tu identidad y la del mensajero al mismo proyecto.",
+      "ru": "Каталог связывает твою личность и личность курьера с одним проектом изменения записей."
+    },
+    "c8b": {
+      "en": "The supervisor insists restoration requires withdrawing the witness conflict, although he cannot explain what that means.",
+      "es": "El supervisor exige retirar el conflicto de testigo, pero no sabe explicar qué significa.",
+      "ru": "Руководитель требует отозвать конфликт свидетеля, хотя не может объяснить значение термина."
+    },
+    "seal8": {
+      "en": "Original and revised identity directory.",
+      "es": "Directorio de identidades originales y modificadas.",
+      "ru": "Каталог исходных и изменённых личностей."
+    },
+    "c9a": {
+      "en": "Mara recalls signing only a receipt. She can identify the official who presented it.",
+      "es": "Mara recuerda firmar únicamente un recibo. Puede identificar al funcionario.",
+      "ru": "Мара помнит, что подписала только расписку. Она может опознать чиновника."
+    },
+    "c9b": {
+      "en": "The refusal and acceptance share the same source document; the later copy omits the refusal.",
+      "es": "La negativa y la aceptación proceden del mismo documento; la copia posterior omite la negativa.",
+      "ru": "Отказ и согласие происходят из одного документа; поздняя копия исключает отказ."
+    },
+    "c10a": {
+      "en": "A tower operator approved a change before the clinic had submitted its supposed request.",
+      "es": "Un operador de la torre aprobó un cambio antes de la supuesta solicitud de la clínica.",
+      "ru": "Оператор башни утвердил изменение до того, как клиника подала предполагаемую заявку."
+    },
+    "c10b": {
+      "en": "The public profile hides the revision history and the identity of the approving office.",
+      "es": "El perfil público oculta el historial y la oficina que aprobó el cambio.",
+      "ru": "Публичный профиль скрывает историю и название утвердившего отдела."
+    },
+    "c11a": {
+      "en": "The director cannot reconcile the recording with his public claim. The disputed category was an explicit target.",
+      "es": "El director no consigue reconciliar la grabación con su declaración pública. La categoría disputada era un objetivo.",
+      "ru": "Директор не может согласовать запись со своим публичным заявлением. Спорная категория была целевым показателем."
+    },
+    "c11b": {
+      "en": "The assistant confirms the recording date and says a copy already exists outside the tower.",
+      "es": "La asistente confirma la fecha y dice que ya hay una copia fuera de la torre.",
+      "ru": "Помощница подтверждает дату и говорит, что копия уже есть за пределами башни."
+    },
+    "c12a": {
+      "en": "The form contains a clause surrendering all claims on the underlying revision records.",
+      "es": "El formulario contiene una cláusula de renuncia a reclamar los registros originales.",
+      "ru": "В бланке есть пункт об отказе от претензий к исходным записям изменений."
+    },
+    "c12b": {
+      "en": "Mara tells you she wants her own name back but will not say the other victims never existed.",
+      "es": "Mara quiere recuperar su nombre, pero no negará que existan otras víctimas.",
+      "ru": "Мара хочет вернуть своё имя, но не станет утверждать, что остальных жертв не существует."
+    },
+    "seal12": {
+      "en": "Original restoration conditions.",
+      "es": "Condiciones originales de restauración.",
+      "ru": "Первоначальные условия восстановления."
+    },
+    "c13a": {
+      "en": "The public and internal lists use the same case IDs, but describe opposite outcomes.",
+      "es": "Ambas listas comparten números de expediente, pero describen resultados opuestos.",
+      "ru": "Публичный и внутренний списки используют одинаковые номера дел, но описывают противоположные результаты."
+    },
+    "c13b": {
+      "en": "The signature was imported automatically from an older template. It is not proof the auditor approved the revisions.",
+      "es": "La firma fue importada automáticamente de una plantilla antigua. No demuestra aprobación.",
+      "ru": "Подпись автоматически перенесена из старого шаблона. Она не доказывает одобрение аудитора."
+    },
+    "c14a": {
+      "en": "The courier confirms he did not choose your name; the clinic assigned it.",
+      "es": "El mensajero confirma que no eligió tu nombre; se lo asignó la clínica.",
+      "ru": "Курьер подтверждает: имя он не выбирал, его назначила клиника."
+    },
+    "c14b": {
+      "en": "The panel acknowledges the existence of the hidden revision records but refuses to discuss them without a formal submission.",
+      "es": "El panel reconoce que existen historiales ocultos, pero exige una solicitud formal.",
+      "ru": "Комиссия признаёт существование скрытых записей, но требует формального представления доказательств."
+    },
+    "c15a": {
+      "en": "Mara confirms that her consent was falsified, but asks you not to promise outcomes you cannot guarantee.",
+      "es": "Mara confirma que falsificaron su consentimiento, pero pide que no prometas resultados que no puedes garantizar.",
+      "ru": "Мара подтверждает подделку согласия, но просит не обещать результатов, которых ты не можешь гарантировать."
+    },
+    "c15b": {
+      "en": "The chronology links clinic requests, tower approvals and public identity changes. None alone explains the whole project.",
+      "es": "La cronología vincula solicitudes, aprobaciones y cambios públicos de identidad. Ningún elemento por sí solo explica el proyecto.",
+      "ru": "Хронология связывает заявки клиники, одобрения башни и публичные изменения личности. Ни один элемент не объясняет весь проект отдельно."
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "A death notice",
+        "es": "Una esquela",
+        "ru": "Некролог"
+      },
+      "text": {
+        "en": "At 04:13, your wrist terminal vibrates. You expect a shift reminder. Instead, it informs you that your identity has been terminated following your death. The funeral photograph was taken three minutes ago. Your sister Mara is visible behind the coffin. She hasn't answered a call in eleven months. Outside, a transit gate flashes red as you approach.",
+        "es": "A las 04:13 vibra tu terminal. Esperas un aviso de turno. En cambio, te comunica que tu identidad ha sido cancelada tras tu muerte. La foto del funeral se tomó hace tres minutos. Tu hermana Mara aparece detrás del ataúd. Lleva once meses sin responder. Al acercarte, el torno del metro se ilumina en rojo.",
+        "ru": "В 04:13 вибрирует терминал на запястье. Ты ждёшь напоминания о смене. Вместо этого устройство сообщает, что твоя личность аннулирована в связи со смертью. Фотография похорон сделана три минуты назад. За гробом видна сестра Мара. Она не отвечала на звонки одиннадцать месяцев. Турникет метро вспыхивает красным."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect the funeral image",
+            "es": "Examinar la foto",
+            "ru": "Изучить фото похорон"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "risk": 1,
+          "trust": 0,
+          "effects": {
+            "traits": {
+              "analysis": 8
+            },
+            "memory": "inspected_notice"
+          }
+        },
+        {
+          "label": {
+            "en": "Call Mara on her old number",
+            "es": "Llamar a Mara",
+            "ru": "Позвонить Маре"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "risk": 0,
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "empathy": 8
+            },
+            "npc": {
+              "mara": {
+                "trust": 15
+              }
+            },
+            "flag": "called_mara",
+            "memory": "called_mara"
+          }
+        }
+      ],
+      "kind": "scene",
+      "act": 0,
+      "chapter": 1,
+      "paywall": false
+    },
+    "c0a": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "The photo's reflection contains a clinic logo, not a cemetery. Your wrist terminal still shows a live pulse.",
+        "es": "El reflejo de la foto muestra el logotipo de una clínica, no un cementerio. Tu terminal sigue detectando tu pulso.",
+        "ru": "В отражении на фото логотип клиники, а не кладбище. Терминал всё ещё фиксирует твой пульс."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c1",
+          "trust": 1,
+          "clue": "seal0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c1",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 1
+    },
+    "c0b": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "Mara answers without greeting: 'Don't tell anyone your name. They think you haven't woken up.' She hangs up before explaining.",
+        "es": "Mara responde sin saludar: «No le digas a nadie tu nombre. Creen que no has despertado». Cuelga.",
+        "ru": "Мара отвечает без приветствия: «Никому не говори своё имя. Они думают, что ты ещё не проснулся». Связь обрывается."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c1",
+          "trust": 1,
+          "clue": "seal0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c1",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 1
+    },
+    "c1": {
+      "title": {
+        "en": "The city refuses you",
+        "es": "La ciudad te rechaza",
+        "ru": "Город тебя не признаёт"
+      },
+      "text": {
+        "en": "The gate denies your existence, but the attendant can see you. Behind him a corporate screen displays yesterday's weather as if it were live. A woman in a grey coat asks whether you are the person whose death was announced. Her badge is upside down.",
+        "es": "El torno niega tu existencia, pero el empleado te ve. Una pantalla corporativa muestra el tiempo de ayer como si fuera actual. Una mujer de abrigo gris te pregunta si eres la persona cuya muerte anunciaron. Lleva la acreditación al revés.",
+        "ru": "Турникет отрицает твоё существование, хотя дежурный тебя видит. Корпоративный экран показывает вчерашнюю погоду как сегодняшнюю. Женщина в сером пальто спрашивает, не ты ли тот человек, о смерти которого объявили. Её пропуск перевёрнут."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Question the attendant",
+            "es": "Preguntar al empleado",
+            "ru": "Расспросить дежурного"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "risk": 0,
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 5
+            },
+            "danger": 8
+          }
+        },
+        {
+          "label": {
+            "en": "Follow the woman",
+            "es": "Seguir a la mujer",
+            "ru": "Пойти за женщиной"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "risk": 1,
+          "trust": 0,
+          "effects": {
+            "npc": {
+              "inez": {
+                "trust": 10
+              }
+            },
+            "traits": {
+              "risk": 5
+            }
+          }
+        }
+      ],
+      "kind": "chat",
+      "act": 0,
+      "chapter": 2,
+      "paywall": false
+    },
+    "c1a": {
+      "title": {
+        "en": "The city refuses you",
+        "es": "La ciudad te rechaza",
+        "ru": "Город тебя не признаёт"
+      },
+      "text": {
+        "en": "The attendant shows a printed shift log. Your transit authorization was withdrawn four minutes before the death notice.",
+        "es": "El empleado muestra un registro impreso. Tu autorización fue retirada cuatro minutos antes de la esquela.",
+        "ru": "Дежурный показывает бумажный журнал. Твой проезд аннулирован за четыре минуты до некролога."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c2",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c2",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 2
+    },
+    "c1b": {
+      "title": {
+        "en": "The city refuses you",
+        "es": "La ciudad te rechaza",
+        "ru": "Город тебя не признаёт"
+      },
+      "text": {
+        "en": "The woman identifies herself as Inez, a former records auditor. She recognizes the clinic logo in your photo and says three of her colleagues were erased.",
+        "es": "La mujer se presenta como Inez, antigua auditora. Reconoce el logotipo y dice que borraron a tres compañeros.",
+        "ru": "Женщина представляется Инес, бывшим аудитором. Она узнаёт логотип клиники и говорит, что троих её коллег стёрли."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c2",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c2",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 2
+    },
+    "c2": {
+      "title": {
+        "en": "Room 14",
+        "es": "Sala 14",
+        "ru": "Кабинет 14"
+      },
+      "text": {
+        "en": "Inez leads you to a clinic with a shuttered entrance. A patient inside insists she has never been treated. The receptionist calmly presents a signed consent form with the patient's fingerprint. A handwritten note beneath it reads 'revision not approved'. The receptionist sees you looking.",
+        "es": "Inez te lleva a una clínica con la entrada cerrada. Una paciente insiste en que nunca recibió ese tratamiento. La recepcionista presenta un consentimiento con su huella. Debajo hay una nota: «Revisión no aprobada». Se da cuenta de que estás mirando.",
+        "ru": "Инес приводит тебя к клинике с закрытым входом. Пациентка внутри уверяет, что никогда не проходила такое лечение. Регистратор показывает согласие с отпечатком пальца. Под ним рукописная пометка: «Изменение не одобрено». Регистратор замечает твой взгляд."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect the consent file",
+            "es": "Examinar el consentimiento",
+            "ru": "Изучить согласие"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "risk": 0,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Talk to the patient",
+            "es": "Hablar con la paciente",
+            "ru": "Поговорить с пациенткой"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "risk": 0,
+          "trust": 0,
+          "effects": {
+            "traits": {
+              "empathy": 8
+            },
+            "npc": {
+              "inez": {
+                "trust": 10
+              }
+            }
+          }
+        }
+      ],
+      "kind": "scene",
+      "act": 0,
+      "chapter": 3,
+      "paywall": false
+    },
+    "c2a": {
+      "title": {
+        "en": "Room 14",
+        "es": "Sala 14",
+        "ru": "Кабинет 14"
+      },
+      "text": {
+        "en": "The revision field appears in a different typeface. The consent predates the revision by six months.",
+        "es": "El campo de revisión usa otra tipografía. El consentimiento es seis meses anterior.",
+        "ru": "Поле изменения набрано другим шрифтом. Согласие подписано на полгода раньше изменения."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c3",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c3",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 3
+    },
+    "c2b": {
+      "title": {
+        "en": "Room 14",
+        "es": "Sala 14",
+        "ru": "Кабинет 14"
+      },
+      "text": {
+        "en": "The patient remembers signing for pain treatment, not surrendering her civil identity. She remembers the nurse's distinctive silver ring.",
+        "es": "La paciente recuerda firmar para tratar el dolor, no para renunciar a su identidad. Recuerda el anillo plateado de la enfermera.",
+        "ru": "Пациентка помнит, что подписала согласие на лечение боли, а не отказ от личности. Она помнит серебряное кольцо медсестры."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c3",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c3",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 3
+    },
+    "c3": {
+      "title": {
+        "en": "Mara's locker",
+        "es": "La taquilla de Mara",
+        "ru": "Ячейка Мары"
+      },
+      "text": {
+        "en": "A locker opens with your childhood nickname, a word nobody outside your family should know. Mara has left a notebook and a broken wrist terminal. Its last screen reads: YOU CAN KEEP ONE VERSION. Someone knocks against the locker door from the other side of the partition.",
+        "es": "Una taquilla se abre con tu apodo de infancia. Mara dejó un cuaderno y un terminal roto. La última pantalla dice: SOLO PUEDES CONSERVAR UNA VERSIÓN. Alguien golpea la puerta desde el otro lado del tabique.",
+        "ru": "Ячейка открывается по твоему детскому прозвищу. Мара оставила блокнот и разбитый терминал. На последнем экране: «ТЫ МОЖЕШЬ СОХРАНИТЬ ОДНУ ВЕРСИЮ». Кто-то стучит по дверце с другой стороны перегородки."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Read the notebook",
+            "es": "Leer el cuaderno",
+            "ru": "Прочитать блокнот"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "risk": 1,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Examine the terminal",
+            "es": "Examinar el terminal",
+            "ru": "Осмотреть терминал"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "risk": 0,
+          "trust": 1
+        }
+      ],
+      "kind": "scene",
+      "act": 0,
+      "chapter": 4,
+      "paywall": false
+    },
+    "c3a": {
+      "title": {
+        "en": "Mara's locker",
+        "es": "La taquilla de Mara",
+        "ru": "Ячейка Мары"
+      },
+      "text": {
+        "en": "Mara recorded repeated calls from an investigator at the central tower. Each call asked her to confirm a different date of your death.",
+        "es": "Mara anotó llamadas de un investigador de la torre. Cada llamada pedía confirmar una fecha de muerte distinta.",
+        "ru": "Мара записывала звонки следователя из центральной башни. Каждый раз он просил подтвердить другую дату твоей смерти."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c4",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c4",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 4
+    },
+    "c3b": {
+      "title": {
+        "en": "Mara's locker",
+        "es": "La taquilla de Mara",
+        "ru": "Ячейка Мары"
+      },
+      "text": {
+        "en": "The terminal contains two versions of the same official message. Only one includes a witness's consent.",
+        "es": "El terminal contiene dos versiones del mensaje oficial. Solo una incluye el consentimiento de una testigo.",
+        "ru": "В терминале две версии официального сообщения. Только одна содержит согласие свидетеля."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c4",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c4",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 0,
+      "chapter": 4
+    },
+    "c4": {
+      "title": {
+        "en": "The duplicate",
+        "es": "El duplicado",
+        "ru": "Двойник"
+      },
+      "text": {
+        "en": "A courier enters the clinic carrying a badge with your name and photograph. He is not you. He seems as startled as you are and says he received the badge when his own account was suspended. Inez whispers that accusing him might close the only route into the archive.",
+        "es": "Un mensajero entra en la clínica con una acreditación que lleva tu nombre y foto. No eres tú. Parece tan sorprendido como tú y dice que la recibió cuando suspendieron su cuenta. Inez advierte que acusarlo podría cerrar el acceso al archivo.",
+        "ru": "В клинику входит курьер с пропуском, на котором твоё имя и фото. Это не ты. Он выглядит таким же ошеломлённым и говорит, что получил пропуск после блокировки своего аккаунта. Инес шепчет, что обвинение может закрыть единственный путь в архив."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Listen to the courier",
+            "es": "Escuchar al mensajero",
+            "ru": "Выслушать курьера"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "risk": 0,
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "empathy": 10
+            },
+            "npc": {
+              "inez": {
+                "trust": 15
+              }
+            },
+            "flag": "heard_courier",
+            "memory": "heard_courier"
+          }
+        },
+        {
+          "label": {
+            "en": "Compare the badges",
+            "es": "Comparar las acreditaciones",
+            "ru": "Сравнить пропуска"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "risk": 1,
+          "trust": 0,
+          "effects": {
+            "traits": {
+              "analysis": 8
+            },
+            "npc": {
+              "inez": {
+                "trust": -10
+              }
+            },
+            "danger": 10
+          }
+        }
+      ],
+      "kind": "scene",
+      "act": 1,
+      "chapter": 5,
+      "paywall": false
+    },
+    "c4a": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "The courier remembers the same clinic, but a different appointment time. He says the new name was imposed on him.",
+        "es": "El mensajero recuerda la misma clínica, pero otra hora de cita. Afirma que le impusieron el nombre.",
+        "ru": "Курьер помнит ту же клинику, но другое время приёма. Новое имя ему назначили принудительно."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c5",
+          "trust": 1,
+          "clue": "seal4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c5",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 5
+    },
+    "c4b": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "Both badges share an issuer code, but their serial numbers correspond to different people.",
+        "es": "Las acreditaciones tienen el mismo emisor, pero los números de serie corresponden a personas distintas.",
+        "ru": "У пропусков один код выдающей организации, но серийные номера принадлежат разным людям."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c5",
+          "trust": 1,
+          "clue": "seal4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c5",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 5
+    },
+    "c5": {
+      "title": {
+        "en": "The archive lobby",
+        "es": "El vestíbulo del archivo",
+        "ru": "Вестибюль архива"
+      },
+      "text": {
+        "en": "A queue of patients waits beneath a sign: RECORD CORRECTION IS VOLUNTARY. A clerk calls a number, and the next patient stands without responding to her own name. Inez finds your file reference on a discarded slip. An alarm sounds in a distant room.",
+        "es": "Una cola de pacientes espera bajo un cartel: LA CORRECCIÓN ES VOLUNTARIA. Un empleado llama a un número y una paciente se levanta sin responder a su nombre. Inez encuentra tu referencia en un papel desechado. Suena una alarma lejana.",
+        "ru": "Очередь пациентов ждёт под табличкой «КОРРЕКЦИЯ ЗАПИСЕЙ ДОБРОВОЛЬНА». Сотрудник называет номер, и пациентка встаёт, не откликнувшись на своё имя. Инес находит номер твоего дела на выброшенном листке. Вдалеке раздаётся сигнал тревоги."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Ask about the queue",
+            "es": "Preguntar por la cola",
+            "ru": "Расспросить об очереди"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "risk": 0,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Read the discarded slip",
+            "es": "Leer el papel",
+            "ru": "Прочитать листок"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "risk": 0,
+          "trust": 0
+        }
+      ],
+      "kind": "scene",
+      "act": 1,
+      "chapter": 6,
+      "paywall": false
+    },
+    "c5a": {
+      "title": {
+        "en": "The archive lobby",
+        "es": "El vestíbulo del archivo",
+        "ru": "Вестибюль архива"
+      },
+      "text": {
+        "en": "The clerk admits some requests arrived already approved, before the patients appeared.",
+        "es": "El empleado admite que algunas solicitudes llegaban aprobadas antes de que aparecieran los pacientes.",
+        "ru": "Сотрудник признаёт, что некоторые заявки уже были одобрены до появления пациентов."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c6",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c6",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 6
+    },
+    "c5b": {
+      "title": {
+        "en": "The archive lobby",
+        "es": "El vestíbulo del archivo",
+        "ru": "Вестибюль архива"
+      },
+      "text": {
+        "en": "The slip carries a clinic reference and a tower revision reference on the same line.",
+        "es": "El papel muestra la referencia de la clínica y de la torre en la misma línea.",
+        "ru": "На листке рядом указаны номер клиники и номер изменения башни."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c6",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c6",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 6
+    },
+    "c6": {
+      "title": {
+        "en": "An impossible appointment",
+        "es": "Una cita imposible",
+        "ru": "Невозможный приём"
+      },
+      "text": {
+        "en": "Your file says you attended a hearing on the day you were hospitalized. The hearing transcript contains a sentence only Mara could have supplied. You remember her saying it on the phone, in another context. A clerk offers to print the transcript if you leave the rest of the folder alone.",
+        "es": "Tu expediente afirma que acudiste a una audiencia el día que estabas hospitalizado. La transcripción incluye una frase que solo Mara conocía. Recuerdas que la dijo por teléfono en otro contexto. Un empleado ofrece imprimirla si no revisas el resto.",
+        "ru": "В деле указано, что ты присутствовал на слушании в день госпитализации. В стенограмме есть фраза, которую могла сообщить только Мара. Ты помнишь её из телефонного разговора в другом контексте. Сотрудник предлагает распечатать стенограмму, если ты оставишь остальную папку."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the hospital record",
+            "es": "Comparar el historial médico",
+            "ru": "Сравнить больничную запись"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "risk": 1,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Read the transcript",
+            "es": "Leer la transcripción",
+            "ru": "Прочитать стенограмму"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "risk": 0,
+          "trust": 1
+        }
+      ],
+      "kind": "chat",
+      "act": 1,
+      "chapter": 7,
+      "paywall": false
+    },
+    "c6a": {
+      "title": {
+        "en": "An impossible appointment",
+        "es": "Una cita imposible",
+        "ru": "Невозможный приём"
+      },
+      "text": {
+        "en": "A nurse's signed record puts you elsewhere throughout the alleged hearing.",
+        "es": "Un registro firmado por una enfermera te sitúa en otro lugar durante toda la audiencia.",
+        "ru": "Подписанный медсестрой документ подтверждает, что всё время слушания ты был в больнице."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c7",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c7",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 7
+    },
+    "c6b": {
+      "title": {
+        "en": "An impossible appointment",
+        "es": "Una cita imposible",
+        "ru": "Невозможный приём"
+      },
+      "text": {
+        "en": "The transcript repeats a fragment of Mara's call, but removes the sentence that changed its meaning.",
+        "es": "La transcripción repite un fragmento de la llamada, pero elimina la frase que cambiaba su sentido.",
+        "ru": "Стенограмма повторяет фрагмент звонка Мары, но убирает предложение, менявшее смысл."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c7",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c7",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 7
+    },
+    "c7": {
+      "title": {
+        "en": "The missing auditor",
+        "es": "El auditor desaparecido",
+        "ru": "Пропавший аудитор"
+      },
+      "text": {
+        "en": "Inez receives a message from a colleague supposedly dead for weeks. The message says that the archive has a second set of revision histories. She wants to go alone. You notice her hands shaking when she reads the sender's name.",
+        "es": "Inez recibe un mensaje de un compañero supuestamente muerto hace semanas. Dice que existe un segundo historial de revisiones. Ella quiere ir sola. Le tiemblan las manos al leer el nombre del remitente.",
+        "ru": "Инес получает сообщение от коллеги, который якобы умер несколько недель назад. В сообщении сказано, что у архива существует вторая история изменений. Она хочет идти одна. Её руки дрожат при виде имени отправителя."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Ask Inez about the sender",
+            "es": "Preguntar por el remitente",
+            "ru": "Спросить об отправителе"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "risk": 0,
+          "trust": 1
+        },
+        {
+          "label": {
+            "en": "Inspect the message history",
+            "es": "Examinar el historial",
+            "ru": "Изучить историю сообщений"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "risk": 1,
+          "trust": 0
+        }
+      ],
+      "kind": "scene",
+      "act": 1,
+      "chapter": 8,
+      "paywall": false
+    },
+    "c7a": {
+      "title": {
+        "en": "The missing auditor",
+        "es": "El auditor desaparecido",
+        "ru": "Пропавший аудитор"
+      },
+      "text": {
+        "en": "She admits that her colleague refused to approve revisions and was removed from the staff register.",
+        "es": "Admite que su compañero se negó a aprobar revisiones y fue eliminado del registro de empleados.",
+        "ru": "Коллега отказался утверждать изменения, после чего исчез из списка сотрудников."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c8",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c8",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 8
+    },
+    "c7b": {
+      "title": {
+        "en": "The missing auditor",
+        "es": "El auditor desaparecido",
+        "ru": "Пропавший аудитор"
+      },
+      "text": {
+        "en": "The message is a scheduled delivery from before his disappearance, not proof he is alive today.",
+        "es": "El mensaje estaba programado antes de su desaparición. No demuestra que siga vivo.",
+        "ru": "Сообщение было запланировано до исчезновения. Оно не подтверждает, что он жив сегодня."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c8",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c8",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 1,
+      "chapter": 8
+    },
+    "c8": {
+      "title": {
+        "en": "The list of originals",
+        "es": "La lista de originales",
+        "ru": "Список оригиналов"
+      },
+      "text": {
+        "en": "Inside a reading room, a directory lists the original identities next to their revised versions. Your entry is marked 'witness conflict'. A second file contains names you saw in the clinic. A supervisor approaches, smiling, with an offer to restore your access immediately.",
+        "es": "En una sala de lectura, un directorio compara identidades originales y modificadas. Tu entrada dice «conflicto de testigo». Otro expediente contiene nombres de la clínica. Un supervisor se acerca sonriendo y ofrece restaurar tu acceso.",
+        "ru": "В читальном зале каталог сопоставляет исходные личности и изменённые. Твоя запись помечена «конфликт свидетеля». Во втором деле — имена пациентов клиники. Улыбающийся руководитель предлагает немедленно восстановить доступ."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the directory",
+            "es": "Comparar el directorio",
+            "ru": "Сравнить каталог"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "risk": 0,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Question the offer",
+            "es": "Preguntar por la oferta",
+            "ru": "Расспросить о предложении"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "risk": 0,
+          "trust": 0
+        }
+      ],
+      "kind": "scene",
+      "act": 2,
+      "chapter": 9,
+      "paywall": false
+    },
+    "c8a": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "The directory links your identity and the courier's identity to the same revision project.",
+        "es": "El directorio vincula tu identidad y la del mensajero al mismo proyecto.",
+        "ru": "Каталог связывает твою личность и личность курьера с одним проектом изменения записей."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c9",
+          "trust": 1,
+          "clue": "seal8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c9",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 9
+    },
+    "c8b": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "The supervisor insists restoration requires withdrawing the witness conflict, although he cannot explain what that means.",
+        "es": "El supervisor exige retirar el conflicto de testigo, pero no sabe explicar qué significa.",
+        "ru": "Руководитель требует отозвать конфликт свидетеля, хотя не может объяснить значение термина."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c9",
+          "trust": 1,
+          "clue": "seal8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c9",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 9
+    },
+    "c9": {
+      "title": {
+        "en": "The witness booth",
+        "es": "La cabina de testigos",
+        "ru": "Кабина свидетеля"
+      },
+      "text": {
+        "en": "Mara finally appears on a restricted video link. She says she was asked to confirm your death in exchange for her own records being restored. She refused. The system shows her refusal as acceptance. She asks you not to reveal her location until the original document is safe.",
+        "es": "Mara aparece por vídeo. Le pidieron confirmar tu muerte a cambio de recuperar sus registros. Se negó. El sistema muestra su negativa como aceptación. Pide que no reveles dónde está hasta que el documento original esté seguro.",
+        "ru": "Мара наконец выходит на видеосвязь. Её просили подтвердить твою смерть в обмен на восстановление её документов. Она отказалась. Система показывает отказ как согласие. Она просит не раскрывать её местонахождение до сохранения оригинала."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Ask what she signed",
+            "es": "Preguntar qué firmó",
+            "ru": "Спросить, что она подписала"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "risk": 1,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Compare the refusal screen",
+            "es": "Comparar las pantallas",
+            "ru": "Сравнить версии экрана"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "risk": 0,
+          "trust": 1
+        }
+      ],
+      "kind": "scene",
+      "act": 2,
+      "chapter": 10,
+      "paywall": false,
+      "variants": [
+        {
+          "when": {
+            "flag": "called_mara"
+          },
+          "append": {
+            "en": "Mara remembers that you called her before anyone else. “I know you tried to reach me. I haven’t forgotten.”",
+            "es": "Mara recuerda que la llamaste antes que a nadie. «Sé que intentaste localizarme. No lo he olvidado».",
+            "ru": "Мара помнит, что ты позвонил ей прежде всех. «Я знаю, что ты пытался связаться со мной. Я не забыла»."
+          }
+        },
+        {
+          "when": {
+            "notFlag": "called_mara"
+          },
+          "append": {
+            "en": "Mara notices the silence between you. “You saw the notice, but you never called me.”",
+            "es": "Mara nota el silencio entre los dos. «Viste el aviso, pero nunca me llamaste».",
+            "ru": "Мара замечает твоё молчание. «Ты увидел извещение, но так и не позвонил мне»."
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "The witness booth",
+        "es": "La cabina de testigos",
+        "ru": "Кабина свидетеля"
+      },
+      "text": {
+        "en": "Mara recalls signing only a receipt. She can identify the official who presented it.",
+        "es": "Mara recuerda firmar únicamente un recibo. Puede identificar al funcionario.",
+        "ru": "Мара помнит, что подписала только расписку. Она может опознать чиновника."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c10",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c10",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 10
+    },
+    "c9b": {
+      "title": {
+        "en": "The witness booth",
+        "es": "La cabina de testigos",
+        "ru": "Кабина свидетеля"
+      },
+      "text": {
+        "en": "The refusal and acceptance share the same source document; the later copy omits the refusal.",
+        "es": "La negativa y la aceptación proceden del mismo documento; la copia posterior omite la negativa.",
+        "ru": "Отказ и согласие происходят из одного документа; поздняя копия исключает отказ."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c10",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c10",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 10
+    },
+    "c10": {
+      "title": {
+        "en": "Tower access",
+        "es": "Acceso a la torre",
+        "ru": "Доступ в башню"
+      },
+      "text": {
+        "en": "The elevator displays a floor called Continuity, which does not appear on the public directory. The doors open on an office with two identical monitors. One shows a public profile. The other shows a revision history. The guard tells you that the difference is merely administrative.",
+        "es": "El ascensor muestra una planta llamada Continuidad, ausente del directorio público. Abre en una oficina con dos monitores idénticos. Uno muestra un perfil público y el otro su historial de cambios. El guardia dice que la diferencia es administrativa.",
+        "ru": "Лифт показывает этаж «Непрерывность», которого нет в публичном справочнике. Двери открываются в офис с двумя одинаковыми мониторами. На одном публичный профиль, на другом история изменений. Охранник говорит, что разница чисто административная."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Examine revision history",
+            "es": "Examinar el historial",
+            "ru": "Изучить историю изменений"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "risk": 0,
+          "trust": 1
+        },
+        {
+          "label": {
+            "en": "Compare the monitors",
+            "es": "Comparar los monitores",
+            "ru": "Сравнить мониторы"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "risk": 1,
+          "trust": 0
+        }
+      ],
+      "kind": "scene",
+      "act": 2,
+      "chapter": 11,
+      "paywall": false
+    },
+    "c10a": {
+      "title": {
+        "en": "Tower access",
+        "es": "Acceso a la torre",
+        "ru": "Доступ в башню"
+      },
+      "text": {
+        "en": "A tower operator approved a change before the clinic had submitted its supposed request.",
+        "es": "Un operador de la torre aprobó un cambio antes de la supuesta solicitud de la clínica.",
+        "ru": "Оператор башни утвердил изменение до того, как клиника подала предполагаемую заявку."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c11",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c11",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 11
+    },
+    "c10b": {
+      "title": {
+        "en": "Tower access",
+        "es": "Acceso a la torre",
+        "ru": "Доступ в башню"
+      },
+      "text": {
+        "en": "The public profile hides the revision history and the identity of the approving office.",
+        "es": "El perfil público oculta el historial y la oficina que aprobó el cambio.",
+        "ru": "Публичный профиль скрывает историю и название утвердившего отдела."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c11",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c11",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 11
+    },
+    "c11": {
+      "title": {
+        "en": "The recording",
+        "es": "La grabación",
+        "ru": "Запись совещания"
+      },
+      "text": {
+        "en": "A director claims the project only fixes errors. His assistant inadvertently opens a recording of an earlier meeting, then freezes. In the recording the director asks how many disputes can be classified as voluntary. The assistant looks at you and says she has a family.",
+        "es": "Un director afirma que el proyecto solo corrige errores. Su asistente abre sin querer una grabación de una reunión anterior. En ella, el director pregunta cuántas disputas pueden clasificarse como voluntarias. La asistente te mira y dice que tiene familia.",
+        "ru": "Директор утверждает, что проект исправляет ошибки. Помощница случайно открывает запись старого совещания и замирает. На записи директор спрашивает, сколько споров можно классифицировать как добровольные. Помощница смотрит на тебя и говорит, что у неё семья."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Ask about the earlier meeting",
+            "es": "Preguntar por la reunión",
+            "ru": "Расспросить о совещании"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "risk": 0,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Ask the assistant for context",
+            "es": "Pedir contexto a la asistente",
+            "ru": "Попросить контекст у помощницы"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "risk": 0,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Ask Inez to preserve a backup",
+            "es": "Pedir a Inez que conserve una copia",
+            "ru": "Попросить Инес сохранить копию"
+          },
+          "to": "c11a",
+          "when": {
+            "flag": "heard_courier"
+          },
+          "clue": "c11a",
+          "effects": {
+            "npc": {
+              "inez": {
+                "trust": 10
+              }
+            },
+            "flag": "inez_backup",
+            "memory": "inez_backup"
+          }
+        }
+      ],
+      "kind": "chat",
+      "act": 2,
+      "chapter": 12,
+      "paywall": false,
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_courier"
+          },
+          "append": {
+            "en": "Inez lowers her voice. “You heard the courier out. That matters. I can work with someone like you.”",
+            "es": "Inez baja la voz. «Escuchaste al mensajero. Eso importa. Puedo trabajar contigo».",
+            "ru": "Инес понижает голос. «Ты выслушал курьера. Это важно. С таким человеком я могу работать»."
+          }
+        },
+        {
+          "when": {
+            "npc": "inez",
+            "maxTrust": 50
+          },
+          "append": {
+            "en": "Inez keeps the record out of your reach. “First tell me what you intend to do with it.”",
+            "es": "Inez mantiene el registro fuera de tu alcance. «Primero dime qué piensas hacer con él».",
+            "ru": "Инес держит запись вне твоей досягаемости. «Сначала скажи, что собираешься с ней делать»."
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "The recording",
+        "es": "La grabación",
+        "ru": "Запись совещания"
+      },
+      "text": {
+        "en": "The director cannot reconcile the recording with his public claim. The disputed category was an explicit target.",
+        "es": "El director no consigue reconciliar la grabación con su declaración pública. La categoría disputada era un objetivo.",
+        "ru": "Директор не может согласовать запись со своим публичным заявлением. Спорная категория была целевым показателем."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c12",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c12",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 12
+    },
+    "c11b": {
+      "title": {
+        "en": "The recording",
+        "es": "La grabación",
+        "ru": "Запись совещания"
+      },
+      "text": {
+        "en": "The assistant confirms the recording date and says a copy already exists outside the tower.",
+        "es": "La asistente confirma la fecha y dice que ya hay una copia fuera de la torre.",
+        "ru": "Помощница подтверждает дату и говорит, что копия уже есть за пределами башни."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c12",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c12",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 2,
+      "chapter": 12
+    },
+    "c12": {
+      "title": {
+        "en": "The price of your name",
+        "es": "El precio de tu nombre",
+        "ru": "Цена твоего имени"
+      },
+      "text": {
+        "en": "The director offers to restore your original identity and Mara's in return for a statement denying the project existed. Inez reminds you that an official restoration would not protect the other patients. You have not yet seen every revision log. The director gives you a blank form.",
+        "es": "El director ofrece restaurar tu identidad y la de Mara a cambio de negar por escrito que existiera el proyecto. Inez recuerda que eso no protegería a los demás pacientes. Todavía no has visto todos los registros. El director te entrega un formulario.",
+        "ru": "Директор предлагает вернуть твою личность и личность Мары в обмен на заявление, отрицающее существование проекта. Инес напоминает: остальных пациентов это не защитит. Ты ещё не видел всех журналов. Директор подаёт пустой бланк."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Read the form",
+            "es": "Leer el formulario",
+            "ru": "Прочитать бланк"
+          },
+          "to": "c12a",
+          "clue": "c12a",
+          "risk": 1,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Talk privately to Mara",
+            "es": "Hablar en privado con Mara",
+            "ru": "Поговорить с Марой наедине"
+          },
+          "to": "c12b",
+          "clue": "c12b",
+          "risk": 0,
+          "trust": 1
+        }
+      ],
+      "kind": "scene",
+      "act": 3,
+      "chapter": 13,
+      "paywall": false
+    },
+    "c12a": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "The form contains a clause surrendering all claims on the underlying revision records.",
+        "es": "El formulario contiene una cláusula de renuncia a reclamar los registros originales.",
+        "ru": "В бланке есть пункт об отказе от претензий к исходным записям изменений."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c13",
+          "trust": 1,
+          "clue": "seal12",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c13",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 13
+    },
+    "c12b": {
+      "title": {
+        "en": "Preserve the record",
+        "es": "Conservar el registro",
+        "ru": "Сохранить запись"
+      },
+      "text": {
+        "en": "Mara tells you she wants her own name back but will not say the other victims never existed.",
+        "es": "Mara quiere recuperar su nombre, pero no negará que existan otras víctimas.",
+        "ru": "Мара хочет вернуть своё имя, но не станет утверждать, что остальных жертв не существует."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c13",
+          "trust": 1,
+          "clue": "seal12",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c13",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 13
+    },
+    "c13": {
+      "title": {
+        "en": "Two ledgers",
+        "es": "Dos registros",
+        "ru": "Два журнала"
+      },
+      "text": {
+        "en": "A printer produces a public list of resolved disputes. Inez opens a second ledger, where those same disputes remain active. She recognizes the signature of her missing colleague, but the timestamp is later than his disappearance. The director calls for the hearing to begin.",
+        "es": "Una impresora produce una lista pública de disputas resueltas. Inez abre otro registro donde siguen activas. Reconoce la firma de su compañero desaparecido, pero la fecha es posterior a su desaparición. El director anuncia el inicio de la audiencia.",
+        "ru": "Принтер выдаёт публичный список разрешённых споров. Инес открывает второй журнал, где те же споры активны. Она узнаёт подпись пропавшего коллеги, но дата позже его исчезновения. Директор объявляет начало слушания."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Cross-check the ledgers",
+            "es": "Cruzar los registros",
+            "ru": "Сверить журналы"
+          },
+          "to": "c13a",
+          "clue": "c13a",
+          "risk": 0,
+          "trust": 1
+        },
+        {
+          "label": {
+            "en": "Check the signature history",
+            "es": "Comprobar las firmas",
+            "ru": "Проверить историю подписи"
+          },
+          "to": "c13b",
+          "clue": "c13b",
+          "risk": 1,
+          "trust": 0
+        }
+      ],
+      "kind": "scene",
+      "act": 3,
+      "chapter": 14,
+      "paywall": false
+    },
+    "c13a": {
+      "title": {
+        "en": "Two ledgers",
+        "es": "Dos registros",
+        "ru": "Два журнала"
+      },
+      "text": {
+        "en": "The public and internal lists use the same case IDs, but describe opposite outcomes.",
+        "es": "Ambas listas comparten números de expediente, pero describen resultados opuestos.",
+        "ru": "Публичный и внутренний списки используют одинаковые номера дел, но описывают противоположные результаты."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c14",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c14",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 14
+    },
+    "c13b": {
+      "title": {
+        "en": "Two ledgers",
+        "es": "Dos registros",
+        "ru": "Два журнала"
+      },
+      "text": {
+        "en": "The signature was imported automatically from an older template. It is not proof the auditor approved the revisions.",
+        "es": "La firma fue importada automáticamente de una plantilla antigua. No demuestra aprobación.",
+        "ru": "Подпись автоматически перенесена из старого шаблона. Она не доказывает одобрение аудитора."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c14",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c14",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 14
+    },
+    "c14": {
+      "title": {
+        "en": "The hearing",
+        "es": "La audiencia",
+        "ru": "Слушание"
+      },
+      "text": {
+        "en": "The hearing panel asks you to state whether the courier stole your identity or received it from the system. The courier is watching from the doorway. Mara is on the video link. The director insists the matter can be resolved as a private misunderstanding.",
+        "es": "El panel pregunta si el mensajero robó tu identidad o la recibió del sistema. El mensajero observa desde la puerta. Mara está por vídeo. El director insiste en que todo puede resolverse como un malentendido privado.",
+        "ru": "Комиссия спрашивает, украл ли курьер твою личность или получил её от системы. Курьер наблюдает из дверей. Мара на видеосвязи. Директор настаивает, что всё можно разрешить как частное недоразумение."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Ask the courier to testify",
+            "es": "Pedir que declare el mensajero",
+            "ru": "Попросить курьера дать показания"
+          },
+          "to": "c14a",
+          "clue": "c14a",
+          "risk": 0,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Ask for the original records",
+            "es": "Solicitar los originales",
+            "ru": "Запросить оригинальные записи"
+          },
+          "to": "c14b",
+          "clue": "c14b",
+          "risk": 0,
+          "trust": 0
+        }
+      ],
+      "kind": "scene",
+      "act": 3,
+      "chapter": 15,
+      "paywall": false
+    },
+    "c14a": {
+      "title": {
+        "en": "The hearing",
+        "es": "La audiencia",
+        "ru": "Слушание"
+      },
+      "text": {
+        "en": "The courier confirms he did not choose your name; the clinic assigned it.",
+        "es": "El mensajero confirma que no eligió tu nombre; se lo asignó la clínica.",
+        "ru": "Курьер подтверждает: имя он не выбирал, его назначила клиника."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c15",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c15",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 15
+    },
+    "c14b": {
+      "title": {
+        "en": "The hearing",
+        "es": "La audiencia",
+        "ru": "Слушание"
+      },
+      "text": {
+        "en": "The panel acknowledges the existence of the hidden revision records but refuses to discuss them without a formal submission.",
+        "es": "El panel reconoce que existen historiales ocultos, pero exige una solicitud formal.",
+        "ru": "Комиссия признаёт существование скрытых записей, но требует формального представления доказательств."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "c15",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "c15",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 15
+    },
+    "c15": {
+      "title": {
+        "en": "Your last official minute",
+        "es": "Tu último minuto oficial",
+        "ru": "Последняя официальная минута"
+      },
+      "text": {
+        "en": "The terminal says your temporary access expires in one minute. Mara asks if you have enough independent evidence to make the accusation hold. Inez has a duplicate of the file, but cannot recover documents you chose not to preserve. The panel waits for your version.",
+        "es": "El terminal indica que tu acceso temporal caduca en un minuto. Mara pregunta si tienes pruebas independientes suficientes. Inez dispone de una copia del expediente, pero no puede recuperar documentos que decidiste no conservar. El panel espera tu versión.",
+        "ru": "Терминал сообщает, что временный доступ истекает через минуту. Мара спрашивает, достаточно ли у тебя независимых доказательств. У Инес есть копия дела, но она не восстановит документы, которые ты не сохранил. Комиссия ждёт твоей версии."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Review Mara's statement",
+            "es": "Revisar la declaración de Mara",
+            "ru": "Пересмотреть показания Мары"
+          },
+          "to": "c15a",
+          "clue": "c15a",
+          "risk": 1,
+          "trust": 0
+        },
+        {
+          "label": {
+            "en": "Review the tower's chronology",
+            "es": "Revisar la cronología de la torre",
+            "ru": "Пересмотреть хронологию башни"
+          },
+          "to": "c15b",
+          "clue": "c15b",
+          "risk": 0,
+          "trust": 1
+        }
+      ],
+      "kind": "scene",
+      "act": 3,
+      "chapter": 16,
+      "paywall": false
+    },
+    "c15a": {
+      "title": {
+        "en": "Your last official minute",
+        "es": "Tu último minuto oficial",
+        "ru": "Последняя официальная минута"
+      },
+      "text": {
+        "en": "Mara confirms that her consent was falsified, but asks you not to promise outcomes you cannot guarantee.",
+        "es": "Mara confirma que falsificaron su consentimiento, pero pide que no prometas resultados que no puedes garantizar.",
+        "ru": "Мара подтверждает подделку согласия, но просит не обещать результатов, которых ты не можешь гарантировать."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "deduce",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "deduce",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 16
+    },
+    "c15b": {
+      "title": {
+        "en": "Your last official minute",
+        "es": "Tu último minuto oficial",
+        "ru": "Последняя официальная минута"
+      },
+      "text": {
+        "en": "The chronology links clinic requests, tower approvals and public identity changes. None alone explains the whole project.",
+        "es": "La cronología vincula solicitudes, aprobaciones y cambios públicos de identidad. Ningún elemento por sí solo explica el proyecto.",
+        "ru": "Хронология связывает заявки клиники, одобрения башни и публичные изменения личности. Ни один элемент не объясняет весь проект отдельно."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the record",
+            "es": "Conservar el registro",
+            "ru": "Сохранить запись"
+          },
+          "to": "deduce",
+          "trust": 1,
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -2
+          }
+        },
+        {
+          "label": {
+            "en": "Move before they notice",
+            "es": "Avanzar antes de que te vean",
+            "ru": "Действовать, пока тебя не заметили"
+          },
+          "to": "deduce",
+          "risk": 1,
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 7
+          }
+        }
+      ],
+      "kind": "evidence",
+      "act": 3,
+      "chapter": 16
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the case",
+        "es": "Reconstruye el caso",
+        "ru": "Восстанови картину"
+      },
+      "text": {
+        "en": "Who controls the identity records?",
+        "es": "¿Quién controla los registros de identidad?",
+        "ru": "Кто контролирует записи личности?"
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "The witness fabricated the entire record alone",
+            "es": "La testigo falsificó todo el registro sola",
+            "ru": "Свидетельница одна подделала все записи"
+          },
+          "to": "accuse",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "The clinic and tower share a hidden revision system",
+            "es": "La clínica y la torre comparten un sistema oculto de revisión",
+            "ru": "Клиника и башня используют скрытую систему изменений"
+          },
+          "to": "accuse",
+          "deduction": 1
+        }
+      ],
+      "kind": "deduction",
+      "act": 3,
+      "chapter": 16
+    },
+    "accuse": {
+      "title": {
+        "en": "The final decision",
+        "es": "La decisión final",
+        "ru": "Последнее решение"
+      },
+      "text": {
+        "en": "You have one chance to submit your version. The original records matter more than confidence. If the evidence is incomplete, protect the witness and keep the case open.",
+        "es": "Tienes una oportunidad para presentar tu versión. Los registros originales importan más que la seguridad. Si faltan pruebas, protege al testigo y deja abierto el caso.",
+        "ru": "У тебя один шанс представить свою версию. Исходные записи важнее уверенности. Если доказательств недостаточно, защити свидетеля и оставь дело открытым."
+      },
+      "choices": [
+        {
+          "label": {
+            "en": "Submit the verified evidence",
+            "es": "Presentar las pruebas verificadas",
+            "ru": "Передать проверенные доказательства"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "requiresAny": [
+            [
+              "c4a",
+              "c4b"
+            ],
+            [
+              "c12a",
+              "c12b"
+            ]
+          ],
+          "minClues": 18
+        },
+        {
+          "label": {
+            "en": "Protect the witness and keep the file open",
+            "es": "Proteger al testigo y mantener el caso abierto",
+            "ru": "Защитить свидетеля и оставить дело открытым"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Make the accusation now",
+            "es": "Presentar la acusación ya",
+            "ru": "Выдвинуть обвинение сейчас"
+          },
+          "to": "bad"
+        }
+      ],
+      "kind": "deduction",
+      "act": 3,
+      "chapter": 16
+    },
+    "best": {
+      "title": {
+        "en": "The city remembers",
+        "es": "La ciudad recuerda",
+        "ru": "Город помнит"
+      },
+      "text": {
+        "en": "Your sister reads the unedited records aloud while the archive opens to public scrutiny. You regain your name, but the list reveals hundreds more missing people. At dawn a new file arrives: your mother is on it.",
+        "es": "Tu hermana lee los registros originales mientras el archivo se abre al escrutinio público. Recuperas tu nombre, pero la lista revela cientos de desaparecidos. Al amanecer llega otro expediente: tu madre figura en él.",
+        "ru": "Сестра зачитывает исходные записи, архив становится доступен для проверки. Ты возвращаешь своё имя, но в списке сотни исчезнувших. На рассвете приходит новое дело: в нём имя твоей матери."
+      },
+      "kind": "ending",
+      "grade": "S",
+      "tag": "VERIFIED",
+      "act": 3,
+      "chapter": 16,
+      "choices": []
+    },
+    "partial": {
+      "title": {
+        "en": "An anonymous life",
+        "es": "Una vida anónima",
+        "ru": "Анонимная жизнь"
+      },
+      "text": {
+        "en": "Your sister gets away. You lose your official name and the tower survives the scandal. The proof you saved becomes the first page of a new investigation.",
+        "es": "Tu hermana logra escapar. Pierdes tu nombre oficial y la torre sobrevive al escándalo. Las pruebas que salvaste serán la primera página de otra investigación.",
+        "ru": "Сестра спасается. Ты лишаешься официального имени, а башня переживает скандал. Сохранённые улики станут первой страницей нового расследования."
+      },
+      "kind": "ending",
+      "grade": "B",
+      "tag": "UNRESOLVED",
+      "act": 3,
+      "chapter": 16,
+      "choices": []
+    },
+    "bad": {
+      "title": {
+        "en": "An official death",
+        "es": "Una muerte oficial",
+        "ru": "Официальная смерть"
+      },
+      "text": {
+        "en": "The tower accepts your accusation and quietly erases the disputed record. On the way home your sister no longer recognizes you. The obituary is waiting on the kitchen table.",
+        "es": "La torre acepta tu acusación y borra discretamente el registro disputado. Al volver, tu hermana ya no te reconoce. La esquela espera sobre la mesa.",
+        "ru": "Башня принимает обвинение и тихо стирает спорную запись. По пути домой сестра больше тебя не узнаёт. Некролог ждёт на кухонном столе."
+      },
+      "kind": "ending",
+      "grade": "D",
+      "tag": "COMPROMISED",
+      "act": 3,
+      "chapter": 16,
+      "choices": []
+    }
+  }
+}
