@@ -1,0 +1,2263 @@
+{
+  "id": "londonink",
+  "world": "london",
+  "title": {
+    "en": "The Black Ledger",
+    "es": "El libro negro",
+    "ru": "Чёрная книга"
+  },
+  "genre": {
+    "en": "Victorian noir",
+    "es": "Noir victoriano",
+    "ru": "Викторианский нуар"
+  },
+  "hook": {
+    "en": "A newspaper prints tomorrow’s verdict tonight.",
+    "es": "Un periódico imprime mañana el veredicto esta noche.",
+    "ru": "Газета сегодня печатает завтрашний приговор."
+  },
+  "price": 299,
+  "icon": "L/88",
+  "related": null,
+  "theme": "amber",
+  "minutes": null,
+  "chapters": 12,
+  "paywallChapter": 4,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "warning": {
+    "en": "Fictional psychological tension",
+    "es": "Tensión psicológica ficticia",
+    "ru": "Вымышленное психологическое напряжение"
+  },
+  "clues": {
+    "c0a": {
+      "en": "The verdict was typeset before witnesses testified.",
+      "es": "El veredicto se compuso antes de declarar los testigos.",
+      "ru": "Приговор набрали до показаний свидетелей."
+    },
+    "c0b": {
+      "en": "Ada says an unsigned order came from the charitable trust.",
+      "es": "Ada dice que llegó una orden sin firma del patronato benéfico.",
+      "ru": "Ада говорит, распоряжение без подписи пришло из попечительского фонда."
+    },
+    "v0": {
+      "en": "Cross-checked: Tomorrow’s edition",
+      "es": "Contrastado: La edición de mañana",
+      "ru": "Проверено: Завтрашний выпуск"
+    },
+    "c1a": {
+      "en": "The same blot appears in three supposedly independent signatures.",
+      "es": "La misma mancha aparece en tres firmas supuestamente independientes.",
+      "ru": "Одинаковая клякса есть на трёх якобы независимых подписях."
+    },
+    "c1b": {
+      "en": "The clerk remembers being told to accept copied vouchers.",
+      "es": "El cajero recuerda que le ordenaron aceptar vales copiados.",
+      "ru": "Кассиру велели принимать скопированные расписки."
+    },
+    "v1": {
+      "en": "Cross-checked: A borrowed signature",
+      "es": "Contrastado: Una firma prestada",
+      "ru": "Проверено: Чужая подпись"
+    },
+    "c2a": {
+      "en": "The carriage was hired under the trust's account.",
+      "es": "El carruaje se alquiló a cuenta del patronato.",
+      "ru": "Экипаж нанят за счёт фонда."
+    },
+    "c2b": {
+      "en": "The woman got into it voluntarily, carrying a document case.",
+      "es": "La mujer subió por voluntad propia con una cartera de documentos.",
+      "ru": "Женщина села в него добровольно, с папкой документов."
+    },
+    "v2": {
+      "en": "Cross-checked: Gaslight",
+      "es": "Contrastado: Luz de gas",
+      "ru": "Проверено: Газовый фонарь"
+    },
+    "c3a": {
+      "en": "The inventory lists two volumes, not one.",
+      "es": "El inventario enumera dos tomos, no uno.",
+      "ru": "В описи два тома, а не один."
+    },
+    "c3b": {
+      "en": "Ada's colleague remembers a second volume with different totals.",
+      "es": "Su colega recuerda un segundo tomo con totales distintos.",
+      "ru": "Коллега Ады помнит второй том с другими суммами."
+    },
+    "v3": {
+      "en": "Cross-checked: The locked archive",
+      "es": "Contrastado: El archivo cerrado",
+      "ru": "Проверено: Запертый архив"
+    },
+    "c4a": {
+      "en": "The admission time conflicts with the alleged withdrawal.",
+      "es": "La hora de ingreso contradice la retirada atribuida.",
+      "ru": "Время поступления противоречит предполагаемому списанию."
+    },
+    "c4b": {
+      "en": "The nurse offers to contact the woman with her consent.",
+      "es": "La enfermera ofrece contactar con ella si consiente.",
+      "ru": "Медсестра предлагает связаться с женщиной с её согласия."
+    },
+    "v4": {
+      "en": "Cross-checked: A patient without a name",
+      "es": "Contrastado: Una paciente sin nombre",
+      "ru": "Проверено: Пациентка без имени"
+    },
+    "c5a": {
+      "en": "The paper belongs to the trust, not the court.",
+      "es": "El papel es del patronato, no del juzgado.",
+      "ru": "Бумага фонда, не суда."
+    },
+    "c5b": {
+      "en": "The messenger collected other print proofs for the trustees.",
+      "es": "El mensajero recogió otras pruebas para los patronos.",
+      "ru": "Посыльный забирал другие гранки для попечителей."
+    },
+    "v5": {
+      "en": "Cross-checked: The printer’s account",
+      "es": "Contrastado: La cuenta del impresor",
+      "ru": "Проверено: Счёт печатника"
+    },
+    "c6a": {
+      "en": "The discrepancy existed before the woman's employment.",
+      "es": "La discrepancia existía antes de contratarla.",
+      "ru": "Расхождение существовало до её найма."
+    },
+    "c6b": {
+      "en": "The trustees ordered an adjustment without supporting vouchers.",
+      "es": "Los patronos ordenaron un ajuste sin justificantes.",
+      "ru": "Попечители распорядились внести корректировку без документов."
+    },
+    "v6": {
+      "en": "Cross-checked: Two totals",
+      "es": "Contrastado: Dos totales",
+      "ru": "Проверено: Две суммы"
+    },
+    "c7a": {
+      "en": "The number matches the earlier hire register.",
+      "es": "El número coincide con el registro anterior.",
+      "ru": "Номер совпадает с прежним журналом найма."
+    },
+    "c7b": {
+      "en": "Ada agrees to testify if others keep copies.",
+      "es": "Ada acepta declarar si otros conservan copias.",
+      "ru": "Ада согласна свидетельствовать, если копии останутся у других."
+    },
+    "v7": {
+      "en": "Cross-checked: A witness in the fog",
+      "es": "Contrastado: Un testigo en la niebla",
+      "ru": "Проверено: Свидетель в тумане"
+    },
+    "c8a": {
+      "en": "A postmark independently dates the complaint.",
+      "es": "Un matasellos fecha la denuncia de forma independiente.",
+      "ru": "Почтовый штемпель независимо датирует жалобу."
+    },
+    "c8b": {
+      "en": "She permits disclosure of the accounts, not her location.",
+      "es": "Permite divulgar las cuentas, no su ubicación.",
+      "ru": "Она разрешает раскрыть счета, но не её местонахождение."
+    },
+    "v8": {
+      "en": "Cross-checked: The woman speaks",
+      "es": "Contrastado: Habla la mujer",
+      "ru": "Проверено: Женщина говорит"
+    },
+    "c9a": {
+      "en": "The change followed the trust's private petition.",
+      "es": "El cambio siguió a la petición privada del patronato.",
+      "ru": "Изменение последовало после частного ходатайства фонда."
+    },
+    "c9b": {
+      "en": "The clerk confirms no testimony has been heard yet.",
+      "es": "El secretario confirma que aún no hubo declaraciones.",
+      "ru": "Секретарь подтверждает, показаний ещё не было."
+    },
+    "v9": {
+      "en": "Cross-checked: The courtroom list",
+      "es": "Contrastado: La lista del juzgado",
+      "ru": "Проверено: Список суда"
+    },
+    "c10a": {
+      "en": "The original withdrawals benefited the trustees' private accounts.",
+      "es": "Las retiradas originales beneficiaron a cuentas privadas de los patronos.",
+      "ru": "Исходные списания поступили на личные счета попечителей."
+    },
+    "c10b": {
+      "en": "The solicitor accepts copies without revealing the woman's address.",
+      "es": "El abogado acepta copias sin divulgar su dirección.",
+      "ru": "Адвокат принимает копии без раскрытия адреса женщины."
+    },
+    "v10": {
+      "en": "Cross-checked: The second volume",
+      "es": "Contrastado: El segundo tomo",
+      "ru": "Проверено: Второй том"
+    },
+    "c11a": {
+      "en": "The ledger, complaint and print order establish a coherent timeline.",
+      "es": "Libro, denuncia y orden de impresión forman una cronología coherente.",
+      "ru": "Книга, жалоба и заказ печати составляют единую хронологию."
+    },
+    "c11b": {
+      "en": "The correction distinguishes established evidence from allegations.",
+      "es": "La corrección separa pruebas de acusaciones.",
+      "ru": "Опровержение отделяет доказательства от обвинений."
+    },
+    "v11": {
+      "en": "Cross-checked: The morning edition",
+      "es": "Contrastado: La edición matutina",
+      "ru": "Проверено: Утренний выпуск"
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "Tomorrow’s edition",
+        "es": "La edición de mañana",
+        "ru": "Завтрашний выпуск"
+      },
+      "text": {
+        "en": "The printer hands you a proof declaring a missing woman guilty of theft. Her hearing is tomorrow. The typesetter Ada begs you to keep her name out of it.",
+        "es": "El impresor te entrega una prueba que declara culpable a una desaparecida. Su vista es mañana. La tipógrafa Ada pide anonimato.",
+        "ru": "Печатник даёт гранку, объявляющую пропавшую женщину виновной. Заседание завтра. Наборщица Ада просит не называть её имя."
+      },
+      "chapter": 1,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect the proof",
+            "es": "Examinar la prueba",
+            "ru": "Изучить гранку"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c0a"
+          }
+        },
+        {
+          "label": {
+            "en": "Hear Ada",
+            "es": "Escuchar a Ada",
+            "ru": "Выслушать Аду"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c0b",
+            "flag": "heard_partner"
+          }
+        }
+      ]
+    },
+    "c0a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The verdict was typeset before witnesses testified.",
+        "es": "El veredicto se compuso antes de declarar los testigos.",
+        "ru": "Приговор набрали до показаний свидетелей."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c0b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Ada says an unsigned order came from the charitable trust.",
+        "es": "Ada dice que llegó una orden sin firma del patronato benéfico.",
+        "ru": "Ада говорит, распоряжение без подписи пришло из попечительского фонда."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1": {
+      "title": {
+        "en": "A borrowed signature",
+        "es": "Una firma prestada",
+        "ru": "Чужая подпись"
+      },
+      "text": {
+        "en": "A donation ledger carries the missing woman's signature next to a withdrawal. The bank clerk looks frightened.",
+        "es": "Un libro de donaciones tiene su firma junto a una retirada. El cajero parece asustado.",
+        "ru": "В книге пожертвований подпись пропавшей стоит рядом со списанием. Кассир напуган."
+      },
+      "chapter": 2,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare signatures",
+            "es": "Comparar firmas",
+            "ru": "Сопоставить подписи"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c1a"
+          }
+        },
+        {
+          "label": {
+            "en": "Question the clerk",
+            "es": "Preguntar al cajero",
+            "ru": "Расспросить кассира"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c1b"
+          }
+        }
+      ]
+    },
+    "c1a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The same blot appears in three supposedly independent signatures.",
+        "es": "La misma mancha aparece en tres firmas supuestamente independientes.",
+        "ru": "Одинаковая клякса есть на трёх якобы независимых подписях."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clerk remembers being told to accept copied vouchers.",
+        "es": "El cajero recuerda que le ordenaron aceptar vales copiados.",
+        "ru": "Кассиру велели принимать скопированные расписки."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2": {
+      "title": {
+        "en": "Gaslight",
+        "es": "Luz de gas",
+        "ru": "Газовый фонарь"
+      },
+      "text": {
+        "en": "Outside the trust's office a lamp lighter offers a note he found in a gutter. It lists a carriage number.",
+        "es": "Fuera del patronato un farolero ofrece una nota hallada en la cuneta. Tiene un número de carruaje.",
+        "ru": "У фонда фонарщик отдаёт записку из канавы. В ней номер экипажа."
+      },
+      "chapter": 3,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Read the carriage register",
+            "es": "Leer el registro de carruajes",
+            "ru": "Прочитать журнал экипажей"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c2a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the lamp lighter",
+            "es": "Preguntar al farolero",
+            "ru": "Расспросить фонарщика"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c2b"
+          }
+        }
+      ]
+    },
+    "c2a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The carriage was hired under the trust's account.",
+        "es": "El carruaje se alquiló a cuenta del patronato.",
+        "ru": "Экипаж нанят за счёт фонда."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The woman got into it voluntarily, carrying a document case.",
+        "es": "La mujer subió por voluntad propia con una cartera de documentos.",
+        "ru": "Женщина села в него добровольно, с папкой документов."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3": {
+      "title": {
+        "en": "The locked archive",
+        "es": "El archivo cerrado",
+        "ru": "Запертый архив"
+      },
+      "text": {
+        "en": "A solicitor says the original ledger is sealed until tomorrow. Ada knows someone who saw it before it was sealed.",
+        "es": "Un abogado dice que el original está sellado hasta mañana. Ada conoce a quien lo vio antes.",
+        "ru": "Адвокат говорит, оригинал опечатан до завтра. Ада знает человека, видевшего его до опечатывания."
+      },
+      "chapter": 4,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Request an inventory",
+            "es": "Pedir inventario",
+            "ru": "Запросить опись"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c3a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Ada for an introduction",
+            "es": "Pedir una presentación a Ada",
+            "ru": "Попросить Аду познакомить"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c3b"
+          }
+        }
+      ]
+    },
+    "c3a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The inventory lists two volumes, not one.",
+        "es": "El inventario enumera dos tomos, no uno.",
+        "ru": "В описи два тома, а не один."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Ada's colleague remembers a second volume with different totals.",
+        "es": "Su colega recuerda un segundo tomo con totales distintos.",
+        "ru": "Коллега Ады помнит второй том с другими суммами."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4": {
+      "title": {
+        "en": "A patient without a name",
+        "es": "Una paciente sin nombre",
+        "ru": "Пациентка без имени"
+      },
+      "text": {
+        "en": "A nurse at a charitable infirmary recognizes the woman's photograph but refuses to disclose patients' names.",
+        "es": "Una enfermera reconoce la foto pero no revela nombres de pacientes.",
+        "ru": "Медсестра узнаёт фото, но отказывается разглашать имена пациентов."
+      },
+      "chapter": 5,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Ask for nonidentifying dates",
+            "es": "Pedir fechas anónimas",
+            "ru": "Запросить даты без имён"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c4a"
+          }
+        },
+        {
+          "label": {
+            "en": "Respect the nurse's conditions",
+            "es": "Respetar sus condiciones",
+            "ru": "Уважить условия медсестры"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c4b"
+          }
+        }
+      ]
+    },
+    "c4a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The admission time conflicts with the alleged withdrawal.",
+        "es": "La hora de ingreso contradice la retirada atribuida.",
+        "ru": "Время поступления противоречит предполагаемому списанию."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The nurse offers to contact the woman with her consent.",
+        "es": "La enfermera ofrece contactar con ella si consiente.",
+        "ru": "Медсестра предлагает связаться с женщиной с её согласия."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5": {
+      "title": {
+        "en": "The printer’s account",
+        "es": "La cuenta del impresor",
+        "ru": "Счёт печатника"
+      },
+      "text": {
+        "en": "The printer insists he was paid to produce a legal notice, not a newspaper. The receipt is folded around a scrap of official letterhead.",
+        "es": "El impresor insiste en que le pagaron por un aviso legal. El recibo envuelve un membrete.",
+        "ru": "Печатник утверждает, что заказали юридическое объявление. Квитанция завёрнута в бланк."
+      },
+      "chapter": 6,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the letterhead",
+            "es": "Comparar membretes",
+            "ru": "Сопоставить бланки"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c5a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask who delivered payment",
+            "es": "Preguntar quién pagó",
+            "ru": "Спросить, кто принёс оплату"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c5b"
+          }
+        }
+      ]
+    },
+    "c5a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The paper belongs to the trust, not the court.",
+        "es": "El papel es del patronato, no del juzgado.",
+        "ru": "Бумага фонда, не суда."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The messenger collected other print proofs for the trustees.",
+        "es": "El mensajero recogió otras pruebas para los patronos.",
+        "ru": "Посыльный забирал другие гранки для попечителей."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6": {
+      "title": {
+        "en": "Two totals",
+        "es": "Dos totales",
+        "ru": "Две суммы"
+      },
+      "text": {
+        "en": "A retired accountant brings a draft balance sheet. It differs from the published report by the value of the alleged theft.",
+        "es": "Un contable jubilado trae un borrador cuyo total difiere por el importe del robo.",
+        "ru": "Бывший бухгалтер приносит черновой баланс. Разница с отчётом равна сумме кражи."
+      },
+      "chapter": 7,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Reconcile totals",
+            "es": "Conciliar totales",
+            "ru": "Сверить суммы"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c6a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask about amendments",
+            "es": "Preguntar por cambios",
+            "ru": "Расспросить об исправлениях"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c6b"
+          }
+        }
+      ]
+    },
+    "c6a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The discrepancy existed before the woman's employment.",
+        "es": "La discrepancia existía antes de contratarla.",
+        "ru": "Расхождение существовало до её найма."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The trustees ordered an adjustment without supporting vouchers.",
+        "es": "Los patronos ordenaron un ajuste sin justificantes.",
+        "ru": "Попечители распорядились внести корректировку без документов."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7": {
+      "title": {
+        "en": "A witness in the fog",
+        "es": "Un testigo en la niebla",
+        "ru": "Свидетель в тумане"
+      },
+      "text": {
+        "en": "Ada spots a familiar carriage outside her boarding house. She says she can no longer go home tonight.",
+        "es": "Ada ve un carruaje conocido frente a su pensión. No puede volver esta noche.",
+        "ru": "Ада замечает знакомый экипаж у пансиона. Говорит, сегодня не может вернуться домой."
+      },
+      "chapter": 8,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Record the carriage number",
+            "es": "Anotar el número",
+            "ru": "Записать номер"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c7a"
+          }
+        },
+        {
+          "label": {
+            "en": "Arrange a public meeting",
+            "es": "Concertar reunión pública",
+            "ru": "Договориться о публичной встрече"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c7b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "ada",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "ada": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "ada",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Ada: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Ada: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Ada: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "ada",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Ada: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Ada: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Ada: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c7a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The number matches the earlier hire register.",
+        "es": "El número coincide con el registro anterior.",
+        "ru": "Номер совпадает с прежним журналом найма."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Ada agrees to testify if others keep copies.",
+        "es": "Ada acepta declarar si otros conservan copias.",
+        "ru": "Ада согласна свидетельствовать, если копии останутся у других."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8": {
+      "title": {
+        "en": "The woman speaks",
+        "es": "Habla la mujer",
+        "ru": "Женщина говорит"
+      },
+      "text": {
+        "en": "The nurse brings a letter from the missing woman. She says she reported the false accounts before she was accused.",
+        "es": "La enfermera trae una carta: la mujer denunció cuentas falsas antes de ser acusada.",
+        "ru": "Медсестра приносит письмо: женщина сообщила о ложной отчётности до обвинения."
+      },
+      "chapter": 9,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Verify its date",
+            "es": "Verificar la fecha",
+            "ru": "Проверить дату"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c8a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask for consent to disclose",
+            "es": "Pedir permiso para divulgar",
+            "ru": "Запросить согласие на раскрытие"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c8b"
+          }
+        }
+      ]
+    },
+    "c8a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "A postmark independently dates the complaint.",
+        "es": "Un matasellos fecha la denuncia de forma independiente.",
+        "ru": "Почтовый штемпель независимо датирует жалобу."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "She permits disclosure of the accounts, not her location.",
+        "es": "Permite divulgar las cuentas, no su ubicación.",
+        "ru": "Она разрешает раскрыть счета, но не её местонахождение."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9": {
+      "title": {
+        "en": "The courtroom list",
+        "es": "La lista del juzgado",
+        "ru": "Список суда"
+      },
+      "text": {
+        "en": "The solicitor finds the hearing list. The accused woman's name has been moved from witness to defendant.",
+        "es": "El abogado ve que pasó de testigo a acusada en la lista.",
+        "ru": "Адвокат видит, что женщину переместили из свидетелей в обвиняемые."
+      },
+      "chapter": 10,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare earlier list",
+            "es": "Comparar lista anterior",
+            "ru": "Сравнить ранний список"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c9a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the court clerk",
+            "es": "Preguntar al secretario",
+            "ru": "Спросить секретаря суда"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c9b"
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The change followed the trust's private petition.",
+        "es": "El cambio siguió a la petición privada del patronato.",
+        "ru": "Изменение последовало после частного ходатайства фонда."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clerk confirms no testimony has been heard yet.",
+        "es": "El secretario confirma que aún no hubo declaraciones.",
+        "ru": "Секретарь подтверждает, показаний ещё не было."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10": {
+      "title": {
+        "en": "The second volume",
+        "es": "El segundo tomo",
+        "ru": "Второй том"
+      },
+      "text": {
+        "en": "A duplicate of the ledger arrives with a note: return it and the accusation will disappear. Ada waits for your response.",
+        "es": "Llega un duplicado con una nota: devuélvelo y desaparecerá la acusación. Ada espera.",
+        "ru": "Приходит дубликат книги с запиской: верни его, обвинение исчезнет. Ада ждёт."
+      },
+      "chapter": 11,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the vouchers",
+            "es": "Comparar justificantes",
+            "ru": "Сверить расписки"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c10a"
+          }
+        },
+        {
+          "label": {
+            "en": "Request independent custody",
+            "es": "Pedir custodia independiente",
+            "ru": "Запросить независимое хранение"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c10b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "ada",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "ada": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "ada",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Ada: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Ada: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Ada: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "ada",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Ada: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Ada: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Ada: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c10a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The original withdrawals benefited the trustees' private accounts.",
+        "es": "Las retiradas originales beneficiaron a cuentas privadas de los patronos.",
+        "ru": "Исходные списания поступили на личные счета попечителей."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The solicitor accepts copies without revealing the woman's address.",
+        "es": "El abogado acepta copias sin divulgar su dirección.",
+        "ru": "Адвокат принимает копии без раскрытия адреса женщины."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11": {
+      "title": {
+        "en": "The morning edition",
+        "es": "La edición matutina",
+        "ru": "Утренний выпуск"
+      },
+      "text": {
+        "en": "The press is ready. Tomorrow's false verdict is still on the forme. You have the documents and the woman's consent.",
+        "es": "La prensa está lista. El falso veredicto sigue compuesto. Tienes los documentos y el consentimiento.",
+        "ru": "Печатный станок готов. Ложный приговор всё ещё набран. У тебя документы и согласие женщины."
+      },
+      "chapter": 12,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit originals to the court",
+            "es": "Entregar originales al juzgado",
+            "ru": "Передать оригиналы суду"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c11a"
+          }
+        },
+        {
+          "label": {
+            "en": "Publish a verified correction",
+            "es": "Publicar corrección verificada",
+            "ru": "Опубликовать проверенное опровержение"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "ada": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c11b"
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The ledger, complaint and print order establish a coherent timeline.",
+        "es": "Libro, denuncia y orden de impresión forman una cronología coherente.",
+        "ru": "Книга, жалоба и заказ печати составляют единую хронологию."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The correction distinguishes established evidence from allegations.",
+        "es": "La corrección separa pruebas de acusaciones.",
+        "ru": "Опровержение отделяет доказательства от обвинений."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the timeline",
+        "es": "Reconstruir cronología",
+        "ru": "Восстановить хронологию"
+      },
+      "text": {
+        "en": "Why was the verdict prepared before the hearing?",
+        "es": "¿Por qué prepararon el veredicto antes de la vista?",
+        "ru": "Зачем приговор подготовили до заседания?"
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "The court had already heard all witnesses",
+            "es": "El juzgado ya había oído a todos",
+            "ru": "Суд уже заслушал всех свидетелей"
+          },
+          "to": "verdict",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "To conceal missing trust funds by blaming the whistleblower",
+            "es": "Para ocultar fondos y culpar a la denunciante",
+            "ru": "Чтобы скрыть пропажу денег и обвинить заявительницу"
+          },
+          "to": "verdict",
+          "deduction": 1
+        }
+      ]
+    },
+    "verdict": {
+      "title": {
+        "en": "Submit your version",
+        "es": "Presentar tu versión",
+        "ru": "Представить свою версию"
+      },
+      "text": {
+        "en": "A claim is not proof. Choose what your archived evidence actually supports.",
+        "es": "Una afirmación no es prueba. Elige lo que respaldan tus pruebas.",
+        "ru": "Утверждение — не доказательство. Выбери то, что подтверждают сохранённые улики."
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit verified findings",
+            "es": "Presentar hallazgos verificados",
+            "ru": "Передать проверенные выводы"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "minClues": 20,
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        },
+        {
+          "label": {
+            "en": "Preserve the case for review",
+            "es": "Conservar el caso para revisión",
+            "ru": "Оставить дело для проверки"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Submit an accusation without verification",
+            "es": "Acusar sin verificación",
+            "ru": "Обвинить без проверки"
+          },
+          "to": "bad"
+        },
+        {
+          "label": {
+            "en": "Submit the findings with your ally",
+            "es": "Entregar hallazgos con tu aliado",
+            "ru": "Передать выводы вместе с союзником"
+          },
+          "to": "ally",
+          "minDeductions": 1,
+          "minClues": 20,
+          "when": {
+            "flag": "ally_backup",
+            "npc": "ada",
+            "minTrust": 65
+          },
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        }
+      ]
+    },
+    "best": {
+      "title": {
+        "en": "The verified truth",
+        "es": "La verdad verificada",
+        "ru": "Проверенная правда"
+      },
+      "text": {
+        "en": "The court receives the originals. The newspaper prints a correction. Ada hands you a new proof: the trustees were not the only recipients.",
+        "es": "El juzgado recibe originales. El periódico rectifica. Ada entrega otra prueba: los patronos no eran los únicos beneficiarios.",
+        "ru": "Суд получает оригиналы. Газета печатает опровержение. Ада приносит новую гранку: попечители были не единственными получателями."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S",
+      "tag": "S"
+    },
+    "ally": {
+      "title": {
+        "en": "Nobody stands alone",
+        "es": "Nadie está solo",
+        "ru": "Никто не один"
+      },
+      "text": {
+        "en": "The court receives the originals. The newspaper prints a correction. Ada hands you a new proof: the trustees were not the only recipients. Ada preserves a second copy, so neither of you has to carry the truth alone.",
+        "es": "El juzgado recibe originales. El periódico rectifica. Ada entrega otra prueba: los patronos no eran los únicos beneficiarios. Ada conserva otra copia: ninguno lleva la verdad a solas.",
+        "ru": "Суд получает оригиналы. Газета печатает опровержение. Ада приносит новую гранку: попечители были не единственными получателями. Ada сохраняет вторую копию, теперь никому не придётся нести правду в одиночку."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S+",
+      "tag": "S+"
+    },
+    "partial": {
+      "title": {
+        "en": "Unresolved",
+        "es": "Sin resolver",
+        "ru": "Не раскрыто"
+      },
+      "text": {
+        "en": "The immediate accusation is stopped, but the archive remains incomplete. The case is still open.",
+        "es": "Se frena la acusación, pero el archivo sigue incompleto. El caso queda abierto.",
+        "ru": "Обвинение остановлено, но архив неполон. Дело остаётся открытым."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "B",
+      "tag": "B"
+    },
+    "bad": {
+      "title": {
+        "en": "A convenient lie",
+        "es": "Una mentira conveniente",
+        "ru": "Удобная ложь"
+      },
+      "text": {
+        "en": "Your report is accepted without independent verification. The contradictions are sealed away. The next investigator will have to start again.",
+        "es": "Aceptan tu informe sin verificar. Sellan las contradicciones. Otro investigador tendrá que empezar de nuevo.",
+        "ru": "Отчёт принимают без проверки. Противоречия скрывают. Следующему детективу придётся начинать заново."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "D",
+      "tag": "D"
+    }
+  }
+}

@@ -1,0 +1,2263 @@
+{
+  "id": "midnightfile",
+  "world": "midnight",
+  "title": {
+    "en": "The Missing Hour",
+    "es": "La hora perdida",
+    "ru": "Пропавший час"
+  },
+  "genre": {
+    "en": "Psychological crime",
+    "es": "Crimen psicológico",
+    "ru": "Психологический криминал"
+  },
+  "hook": {
+    "en": "The hotel camera shows you leaving a room you have never entered.",
+    "es": "La cámara te muestra saliendo de una habitación que nunca visitaste.",
+    "ru": "Камера показывает, как ты выходишь из номера, в котором никогда не был."
+  },
+  "price": 299,
+  "icon": "M/03",
+  "related": null,
+  "theme": "red",
+  "minutes": null,
+  "chapters": 12,
+  "paywallChapter": 4,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "warning": {
+    "en": "Fictional psychological tension",
+    "es": "Tensión psicológica ficticia",
+    "ru": "Вымышленное психологическое напряжение"
+  },
+  "clues": {
+    "c0a": {
+      "en": "The displayed date is a caption, not part of the original file.",
+      "es": "La fecha es un rótulo, no parte del archivo original.",
+      "ru": "Дата — наложенная подпись, не часть исходного файла."
+    },
+    "c0b": {
+      "en": "Eva saw the coat at the lost property desk days earlier.",
+      "es": "Eva vio el abrigo en objetos perdidos días antes.",
+      "ru": "Ева видела пальто в бюро находок несколько дней назад."
+    },
+    "v0": {
+      "en": "Cross-checked: 03:07",
+      "es": "Contrastado: 03:07",
+      "ru": "Проверено: 03:07"
+    },
+    "c1a": {
+      "en": "The card was issued after the alleged incident.",
+      "es": "La tarjeta se emitió después del supuesto incidente.",
+      "ru": "Карту выпустили после предполагаемого происшествия."
+    },
+    "c1b": {
+      "en": "A worker remembers a photographer requesting the room.",
+      "es": "Un trabajador recuerda a un fotógrafo solicitando la habitación.",
+      "ru": "Рабочий помнит фотографа, попросившего открыть номер."
+    },
+    "v1": {
+      "en": "Cross-checked: The room key",
+      "es": "Contrastado: La llave",
+      "ru": "Проверено: Ключ от номера"
+    },
+    "c2a": {
+      "en": "The clock in the clip belongs to the old interior.",
+      "es": "El reloj del vídeo pertenece al interior antiguo.",
+      "ru": "Часы на записи относятся к старому интерьеру."
+    },
+    "c2b": {
+      "en": "The receipt dates the replacement before the claimed recording.",
+      "es": "El recibo fecha el cambio antes de la supuesta grabación.",
+      "ru": "Квитанция подтверждает замену до даты записи."
+    },
+    "v2": {
+      "en": "Cross-checked: The lobby clock",
+      "es": "Contrastado: El reloj del vestíbulo",
+      "ru": "Проверено: Часы в холле"
+    },
+    "c3a": {
+      "en": "The threat references a draft that was never published.",
+      "es": "La amenaza menciona un borrador nunca publicado.",
+      "ru": "Угроза ссылается на неопубликованный черновик."
+    },
+    "c3b": {
+      "en": "Eva says the night manager had access to every statement.",
+      "es": "Eva dice que el gerente nocturno tenía acceso a todas las declaraciones.",
+      "ru": "Ева говорит, ночной менеджер имел доступ ко всем показаниям."
+    },
+    "v3": {
+      "en": "Cross-checked: A witness disappears",
+      "es": "Contrastado: Desaparece un testigo",
+      "ru": "Проверено: Исчезает свидетель"
+    },
+    "c4a": {
+      "en": "The collection signature is not yours.",
+      "es": "La firma de recogida no es tuya.",
+      "ru": "Подпись о получении не твоя."
+    },
+    "c4b": {
+      "en": "The cleaner saw the person meet the night manager.",
+      "es": "La limpiadora vio a esa persona reunirse con el gerente.",
+      "ru": "Уборщица видела встречу этого человека с менеджером."
+    },
+    "v4": {
+      "en": "Cross-checked: The borrowed coat",
+      "es": "Contrastado: El abrigo prestado",
+      "ru": "Проверено: Одолженное пальто"
+    },
+    "c5a": {
+      "en": "The recipient's provider records the same call.",
+      "es": "El operador del destinatario registra la misma llamada.",
+      "ru": "Оператор собеседника фиксирует тот же звонок."
+    },
+    "c5b": {
+      "en": "The recipient recalls a detail confirmed by a separate receipt.",
+      "es": "El destinatario recuerda un detalle confirmado por otro recibo.",
+      "ru": "Собеседник помнит деталь, подтверждённую другой квитанцией."
+    },
+    "v5": {
+      "en": "Cross-checked: A missing call",
+      "es": "Contrastado: Una llamada perdida",
+      "ru": "Проверено: Пропущенный звонок"
+    },
+    "c6a": {
+      "en": "The carpets were installed weeks apart.",
+      "es": "Las alfombras se instalaron con semanas de diferencia.",
+      "ru": "Ковры уложены с разницей в несколько недель."
+    },
+    "c6b": {
+      "en": "The archivist received an instruction to merge the exports.",
+      "es": "El archivero recibió una orden de unir las exportaciones.",
+      "ru": "Архивариус получил распоряжение объединить выгрузки."
+    },
+    "v6": {
+      "en": "Cross-checked: Two recordings",
+      "es": "Contrastado: Dos grabaciones",
+      "ru": "Проверено: Две записи"
+    },
+    "c7a": {
+      "en": "The envelope contains a dated version of the corridor export.",
+      "es": "El sobre contiene una versión fechada del archivo del pasillo.",
+      "ru": "В конверте датированная версия выгрузки коридора."
+    },
+    "c7b": {
+      "en": "The witness confirms the envelope existed before the current accusation.",
+      "es": "El testigo confirma que el sobre existía antes de la acusación.",
+      "ru": "Свидетель подтверждает, что конверт был до обвинения."
+    },
+    "v7": {
+      "en": "Cross-checked: The envelope",
+      "es": "Contrastado: El sobre",
+      "ru": "Проверено: Конверт"
+    },
+    "c8a": {
+      "en": "Both clips share a frame that supposedly occurred on different nights.",
+      "es": "Ambos vídeos comparten un fotograma de noches supuestamente distintas.",
+      "ru": "У обоих видео общий кадр, якобы снятый в разные ночи."
+    },
+    "c8b": {
+      "en": "She recalls pressure to accept a settlement before seeing the originals.",
+      "es": "Recuerda presiones para aceptar un acuerdo antes de ver originales.",
+      "ru": "Она помнит давление с целью принять соглашение до просмотра оригиналов."
+    },
+    "v8": {
+      "en": "Cross-checked: The other victim",
+      "es": "Contrastado: La otra víctima",
+      "ru": "Проверено: Другая жертва"
+    },
+    "c9a": {
+      "en": "The manager refuses any terms involving independent review.",
+      "es": "El gerente rechaza condiciones con revisión independiente.",
+      "ru": "Менеджер отказывается от независимой проверки."
+    },
+    "c9b": {
+      "en": "Eva remembers an identical offer made to the previous guest.",
+      "es": "Eva recuerda una oferta idéntica a la huésped anterior.",
+      "ru": "Ева помнит такое же предложение предыдущей гостье."
+    },
+    "v9": {
+      "en": "Cross-checked: The manager's offer",
+      "es": "Contrastado: La oferta del gerente",
+      "ru": "Проверено: Предложение менеджера"
+    },
+    "c10a": {
+      "en": "The independent records cannot fit the hotel's proposed timeline.",
+      "es": "Los registros independientes no encajan con la cronología del hotel.",
+      "ru": "Независимые записи не укладываются в хронологию отеля."
+    },
+    "c10b": {
+      "en": "The clean clip lacks the original camera's metadata.",
+      "es": "Al vídeo limpio le faltan metadatos de la cámara.",
+      "ru": "У чистой записи нет исходных метаданных камеры."
+    },
+    "v10": {
+      "en": "Cross-checked: The original timeline",
+      "es": "Contrastado: La cronología original",
+      "ru": "Проверено: Исходная хронология"
+    },
+    "c11a": {
+      "en": "The forged chronology is contradicted by three independent sources.",
+      "es": "Tres fuentes independientes contradicen la cronología falsa.",
+      "ru": "Поддельной хронологии противоречат три независимых источника."
+    },
+    "c11b": {
+      "en": "Eva's statement corroborates, but does not replace, the original records.",
+      "es": "La declaración de Eva corrobora los originales, no los sustituye.",
+      "ru": "Показания Евы подтверждают оригиналы, но не заменяют их."
+    },
+    "v11": {
+      "en": "Cross-checked: The last hour",
+      "es": "Contrastado: La última hora",
+      "ru": "Проверено: Последний час"
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "03:07",
+        "es": "03:07",
+        "ru": "03:07"
+      },
+      "text": {
+        "en": "A detective shows you footage from a hotel. The person is wearing your coat. Eva, a receptionist, refuses to confirm the date.",
+        "es": "Un detective te muestra una grabación. La persona lleva tu abrigo. Eva, recepcionista, no confirma la fecha.",
+        "ru": "Следователь показывает запись. На человеке твоё пальто. Администратор Ева отказывается подтвердить дату."
+      },
+      "chapter": 1,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Examine the clip",
+            "es": "Examinar el vídeo",
+            "ru": "Изучить видео"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c0a"
+          }
+        },
+        {
+          "label": {
+            "en": "Hear Eva out",
+            "es": "Escuchar a Eva",
+            "ru": "Выслушать Еву"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c0b",
+            "flag": "heard_partner"
+          }
+        }
+      ]
+    },
+    "c0a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The displayed date is a caption, not part of the original file.",
+        "es": "La fecha es un rótulo, no parte del archivo original.",
+        "ru": "Дата — наложенная подпись, не часть исходного файла."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c0b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Eva saw the coat at the lost property desk days earlier.",
+        "es": "Eva vio el abrigo en objetos perdidos días antes.",
+        "ru": "Ева видела пальто в бюро находок несколько дней назад."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1": {
+      "title": {
+        "en": "The room key",
+        "es": "La llave",
+        "ru": "Ключ от номера"
+      },
+      "text": {
+        "en": "A keycard with your initials appears in an envelope. The room was listed as closed for repairs.",
+        "es": "Una tarjeta con tus iniciales aparece en un sobre. La habitación constaba cerrada por obras.",
+        "ru": "В конверте карта с твоими инициалами. Номер числился закрытым на ремонт."
+      },
+      "chapter": 2,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Check access records",
+            "es": "Revisar accesos",
+            "ru": "Проверить журнал доступа"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c1a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask maintenance",
+            "es": "Preguntar a mantenimiento",
+            "ru": "Спросить ремонтников"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c1b"
+          }
+        }
+      ]
+    },
+    "c1a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The card was issued after the alleged incident.",
+        "es": "La tarjeta se emitió después del supuesto incidente.",
+        "ru": "Карту выпустили после предполагаемого происшествия."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "A worker remembers a photographer requesting the room.",
+        "es": "Un trabajador recuerda a un fotógrafo solicitando la habitación.",
+        "ru": "Рабочий помнит фотографа, попросившего открыть номер."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2": {
+      "title": {
+        "en": "The lobby clock",
+        "es": "El reloj del vestíbulo",
+        "ru": "Часы в холле"
+      },
+      "text": {
+        "en": "The recording shows midnight. The wall clock in its reflection reads eleven. Eva says the clock was replaced last month.",
+        "es": "La grabación indica medianoche. El reloj reflejado marca las once. Eva dice que lo cambiaron el mes pasado.",
+        "ru": "Запись показывает полночь. Отражение настенных часов — одиннадцать. Ева говорит, часы заменили в прошлом месяце."
+      },
+      "chapter": 3,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare photographs",
+            "es": "Comparar fotos",
+            "ru": "Сравнить фотографии"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c2a"
+          }
+        },
+        {
+          "label": {
+            "en": "Find the repair receipt",
+            "es": "Buscar el recibo",
+            "ru": "Найти квитанцию"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c2b"
+          }
+        }
+      ]
+    },
+    "c2a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clock in the clip belongs to the old interior.",
+        "es": "El reloj del vídeo pertenece al interior antiguo.",
+        "ru": "Часы на записи относятся к старому интерьеру."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The receipt dates the replacement before the claimed recording.",
+        "es": "El recibo fecha el cambio antes de la supuesta grabación.",
+        "ru": "Квитанция подтверждает замену до даты записи."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3": {
+      "title": {
+        "en": "A witness disappears",
+        "es": "Desaparece un testigo",
+        "ru": "Исчезает свидетель"
+      },
+      "text": {
+        "en": "Eva receives a message telling her to withdraw her statement. She asks you not to expose her name.",
+        "es": "Eva recibe un mensaje para que retire su declaración. Te pide que no reveles su nombre.",
+        "ru": "Ева получает сообщение с требованием отозвать показания. Просит не раскрывать её имя."
+      },
+      "chapter": 4,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the message",
+            "es": "Conservar el mensaje",
+            "ru": "Сохранить сообщение"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c3a"
+          }
+        },
+        {
+          "label": {
+            "en": "Agree to protect her name",
+            "es": "Proteger su nombre",
+            "ru": "Согласиться защитить её имя"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c3b"
+          }
+        }
+      ]
+    },
+    "c3a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The threat references a draft that was never published.",
+        "es": "La amenaza menciona un borrador nunca publicado.",
+        "ru": "Угроза ссылается на неопубликованный черновик."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Eva says the night manager had access to every statement.",
+        "es": "Eva dice que el gerente nocturno tenía acceso a todas las declaraciones.",
+        "ru": "Ева говорит, ночной менеджер имел доступ ко всем показаниям."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4": {
+      "title": {
+        "en": "The borrowed coat",
+        "es": "El abrigo prestado",
+        "ru": "Одолженное пальто"
+      },
+      "text": {
+        "en": "A cleaner recognizes the coat but says the person who collected it wore a different badge.",
+        "es": "Una limpiadora reconoce el abrigo, pero quien lo recogió llevaba otra acreditación.",
+        "ru": "Уборщица узнаёт пальто, но у забравшего его человека был другой пропуск."
+      },
+      "chapter": 5,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Check the property receipt",
+            "es": "Revisar el recibo",
+            "ru": "Проверить квитанцию"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c4a"
+          }
+        },
+        {
+          "label": {
+            "en": "Interview the cleaner",
+            "es": "Hablar con la limpiadora",
+            "ru": "Опросить уборщицу"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c4b"
+          }
+        }
+      ]
+    },
+    "c4a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The collection signature is not yours.",
+        "es": "La firma de recogida no es tuya.",
+        "ru": "Подпись о получении не твоя."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The cleaner saw the person meet the night manager.",
+        "es": "La limpiadora vio a esa persona reunirse con el gerente.",
+        "ru": "Уборщица видела встречу этого человека с менеджером."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5": {
+      "title": {
+        "en": "A missing call",
+        "es": "Una llamada perdida",
+        "ru": "Пропущенный звонок"
+      },
+      "text": {
+        "en": "Your phone bill shows a call at the supposed time of the incident. The detective says records can be faked.",
+        "es": "Tu factura muestra una llamada a la hora del incidente. El detective dice que los registros pueden falsificarse.",
+        "ru": "В счёте телефона звонок в предполагаемое время происшествия. Следователь говорит, записи можно подделать."
+      },
+      "chapter": 6,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Find independent call records",
+            "es": "Buscar registros independientes",
+            "ru": "Найти независимые записи звонка"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c5a"
+          }
+        },
+        {
+          "label": {
+            "en": "Interview the recipient",
+            "es": "Entrevistar al destinatario",
+            "ru": "Опросить собеседника"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c5b"
+          }
+        }
+      ]
+    },
+    "c5a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The recipient's provider records the same call.",
+        "es": "El operador del destinatario registra la misma llamada.",
+        "ru": "Оператор собеседника фиксирует тот же звонок."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The recipient recalls a detail confirmed by a separate receipt.",
+        "es": "El destinatario recuerda un detalle confirmado por otro recibo.",
+        "ru": "Собеседник помнит деталь, подтверждённую другой квитанцией."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6": {
+      "title": {
+        "en": "Two recordings",
+        "es": "Dos grabaciones",
+        "ru": "Две записи"
+      },
+      "text": {
+        "en": "A hotel server contains two files of the same corridor. One shows a different carpet. Both claim the same date.",
+        "es": "El servidor contiene dos archivos del mismo pasillo. Uno muestra otra alfombra. Ambos tienen la misma fecha.",
+        "ru": "На сервере два файла одного коридора. На одном другой ковёр. Дата одна."
+      },
+      "chapter": 7,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare renovations",
+            "es": "Comparar reformas",
+            "ru": "Сравнить ремонт"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c6a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the archivist",
+            "es": "Preguntar al archivero",
+            "ru": "Спросить архивариуса"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c6b"
+          }
+        }
+      ]
+    },
+    "c6a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The carpets were installed weeks apart.",
+        "es": "Las alfombras se instalaron con semanas de diferencia.",
+        "ru": "Ковры уложены с разницей в несколько недель."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The archivist received an instruction to merge the exports.",
+        "es": "El archivero recibió una orden de unir las exportaciones.",
+        "ru": "Архивариус получил распоряжение объединить выгрузки."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7": {
+      "title": {
+        "en": "The envelope",
+        "es": "El sobre",
+        "ru": "Конверт"
+      },
+      "text": {
+        "en": "Eva offers a sealed envelope left by the former manager. She wants a witness present before it is opened.",
+        "es": "Eva ofrece un sobre del antiguo gerente. Quiere un testigo antes de abrirlo.",
+        "ru": "Ева предлагает конверт от бывшего менеджера. Хочет присутствия свидетеля при вскрытии."
+      },
+      "chapter": 8,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Record the handover",
+            "es": "Registrar la entrega",
+            "ru": "Зафиксировать передачу"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c7a"
+          }
+        },
+        {
+          "label": {
+            "en": "Find an independent witness",
+            "es": "Buscar un testigo independiente",
+            "ru": "Найти независимого свидетеля"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c7b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "eva",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "eva": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "eva",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Eva: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Eva: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Eva: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "eva",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Eva: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Eva: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Eva: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c7a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The envelope contains a dated version of the corridor export.",
+        "es": "El sobre contiene una versión fechada del archivo del pasillo.",
+        "ru": "В конверте датированная версия выгрузки коридора."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The witness confirms the envelope existed before the current accusation.",
+        "es": "El testigo confirma que el sobre existía antes de la acusación.",
+        "ru": "Свидетель подтверждает, что конверт был до обвинения."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8": {
+      "title": {
+        "en": "The other victim",
+        "es": "La otra víctima",
+        "ru": "Другая жертва"
+      },
+      "text": {
+        "en": "A previous guest was accused using a similar clip. She lost her job before the hotel withdrew its complaint.",
+        "es": "Una huésped anterior fue acusada con un vídeo similar. Perdió su trabajo antes de que retiraran la denuncia.",
+        "ru": "Другую гостью обвинили по похожей записи. Она потеряла работу до отзыва жалобы."
+      },
+      "chapter": 9,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare case files",
+            "es": "Comparar expedientes",
+            "ru": "Сравнить дела"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c8a"
+          }
+        },
+        {
+          "label": {
+            "en": "Hear her account",
+            "es": "Escuchar su versión",
+            "ru": "Выслушать её"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c8b"
+          }
+        }
+      ]
+    },
+    "c8a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Both clips share a frame that supposedly occurred on different nights.",
+        "es": "Ambos vídeos comparten un fotograma de noches supuestamente distintas.",
+        "ru": "У обоих видео общий кадр, якобы снятый в разные ночи."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "She recalls pressure to accept a settlement before seeing the originals.",
+        "es": "Recuerda presiones para aceptar un acuerdo antes de ver originales.",
+        "ru": "Она помнит давление с целью принять соглашение до просмотра оригиналов."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9": {
+      "title": {
+        "en": "The manager's offer",
+        "es": "La oferta del gerente",
+        "ru": "Предложение менеджера"
+      },
+      "text": {
+        "en": "The night manager promises to clear your name if you return the envelope. Eva waits by the door.",
+        "es": "El gerente promete limpiar tu nombre si devuelves el sobre. Eva espera junto a la puerta.",
+        "ru": "Менеджер обещает очистить твоё имя в обмен на конверт. Ева ждёт у двери."
+      },
+      "chapter": 10,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Ask for written terms",
+            "es": "Pedir condiciones escritas",
+            "ru": "Попросить письменные условия"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c9a"
+          }
+        },
+        {
+          "label": {
+            "en": "Consult Eva",
+            "es": "Consultar a Eva",
+            "ru": "Посоветоваться с Евой"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c9b"
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The manager refuses any terms involving independent review.",
+        "es": "El gerente rechaza condiciones con revisión independiente.",
+        "ru": "Менеджер отказывается от независимой проверки."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Eva remembers an identical offer made to the previous guest.",
+        "es": "Eva recuerda una oferta idéntica a la huésped anterior.",
+        "ru": "Ева помнит такое же предложение предыдущей гостье."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10": {
+      "title": {
+        "en": "The original timeline",
+        "es": "La cronología original",
+        "ru": "Исходная хронология"
+      },
+      "text": {
+        "en": "At the station a detective asks you to reconcile the room card, camera dates and call records. The hotel submits a new clean clip.",
+        "es": "En la comisaría te piden conciliar tarjeta, fechas y llamadas. El hotel entrega un vídeo nuevo.",
+        "ru": "В участке следователь просит сопоставить карту, даты видео и звонки. Отель приносит новую чистую запись."
+      },
+      "chapter": 11,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare independent dates",
+            "es": "Comparar fechas independientes",
+            "ru": "Сопоставить независимые даты"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c10a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask for the original export",
+            "es": "Pedir la exportación original",
+            "ru": "Потребовать исходную выгрузку"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c10b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "eva",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "eva": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "eva",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Eva: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Eva: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Eva: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "eva",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Eva: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Eva: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Eva: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c10a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The independent records cannot fit the hotel's proposed timeline.",
+        "es": "Los registros independientes no encajan con la cronología del hotel.",
+        "ru": "Независимые записи не укладываются в хронологию отеля."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clean clip lacks the original camera's metadata.",
+        "es": "Al vídeo limpio le faltan metadatos de la cámara.",
+        "ru": "У чистой записи нет исходных метаданных камеры."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11": {
+      "title": {
+        "en": "The last hour",
+        "es": "La última hora",
+        "ru": "Последний час"
+      },
+      "text": {
+        "en": "The investigator must decide whether to keep the accusation open. Eva is willing to testify if her statement is preserved independently.",
+        "es": "El investigador decide si mantiene la acusación. Eva declarará si su testimonio se conserva de forma independiente.",
+        "ru": "Следователь решает, оставлять ли обвинение. Ева готова дать показания при независимой фиксации."
+      },
+      "chapter": 12,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit the evidence chronology",
+            "es": "Entregar la cronología",
+            "ru": "Передать хронологию улик"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c11a"
+          }
+        },
+        {
+          "label": {
+            "en": "Arrange protected testimony",
+            "es": "Organizar declaración protegida",
+            "ru": "Организовать защищённые показания"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "eva": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c11b"
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The forged chronology is contradicted by three independent sources.",
+        "es": "Tres fuentes independientes contradicen la cronología falsa.",
+        "ru": "Поддельной хронологии противоречат три независимых источника."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Eva's statement corroborates, but does not replace, the original records.",
+        "es": "La declaración de Eva corrobora los originales, no los sustituye.",
+        "ru": "Показания Евы подтверждают оригиналы, но не заменяют их."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the timeline",
+        "es": "Reconstruir cronología",
+        "ru": "Восстановить хронологию"
+      },
+      "text": {
+        "en": "What happened to the recording?",
+        "es": "¿Qué pasó con la grabación?",
+        "ru": "Что произошло с записью?"
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "The displayed date proves the event happened that night",
+            "es": "La fecha mostrada prueba que ocurrió esa noche",
+            "ru": "Отображённая дата доказывает событие той ночью"
+          },
+          "to": "verdict",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "It combines footage from different dates",
+            "es": "Combina imágenes de fechas distintas",
+            "ru": "Она объединяет кадры разных дат"
+          },
+          "to": "verdict",
+          "deduction": 1
+        }
+      ]
+    },
+    "verdict": {
+      "title": {
+        "en": "Submit your version",
+        "es": "Presentar tu versión",
+        "ru": "Представить свою версию"
+      },
+      "text": {
+        "en": "A claim is not proof. Choose what your archived evidence actually supports.",
+        "es": "Una afirmación no es prueba. Elige lo que respaldan tus pruebas.",
+        "ru": "Утверждение — не доказательство. Выбери то, что подтверждают сохранённые улики."
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit verified findings",
+            "es": "Presentar hallazgos verificados",
+            "ru": "Передать проверенные выводы"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "minClues": 20,
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        },
+        {
+          "label": {
+            "en": "Preserve the case for review",
+            "es": "Conservar el caso para revisión",
+            "ru": "Оставить дело для проверки"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Submit an accusation without verification",
+            "es": "Acusar sin verificación",
+            "ru": "Обвинить без проверки"
+          },
+          "to": "bad"
+        },
+        {
+          "label": {
+            "en": "Submit the findings with your ally",
+            "es": "Entregar hallazgos con tu aliado",
+            "ru": "Передать выводы вместе с союзником"
+          },
+          "to": "ally",
+          "minDeductions": 1,
+          "minClues": 20,
+          "when": {
+            "flag": "ally_backup",
+            "npc": "eva",
+            "minTrust": 65
+          },
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        }
+      ]
+    },
+    "best": {
+      "title": {
+        "en": "The verified truth",
+        "es": "La verdad verificada",
+        "ru": "Проверенная правда"
+      },
+      "text": {
+        "en": "The independent originals break the accusation. Eva leaves a second file on the table. Your name is clear. Hers is next.",
+        "es": "Los originales desmontan la acusación. Eva deja otro expediente. Tu nombre queda limpio. Ahora le toca a ella.",
+        "ru": "Оригиналы разрушают обвинение. Ева оставляет второе дело. Твоё имя очищено. Теперь очередь её имени."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S",
+      "tag": "S"
+    },
+    "ally": {
+      "title": {
+        "en": "Nobody stands alone",
+        "es": "Nadie está solo",
+        "ru": "Никто не один"
+      },
+      "text": {
+        "en": "The independent originals break the accusation. Eva leaves a second file on the table. Your name is clear. Hers is next. Eva preserves a second copy, so neither of you has to carry the truth alone.",
+        "es": "Los originales desmontan la acusación. Eva deja otro expediente. Tu nombre queda limpio. Ahora le toca a ella. Eva conserva otra copia: ninguno lleva la verdad a solas.",
+        "ru": "Оригиналы разрушают обвинение. Ева оставляет второе дело. Твоё имя очищено. Теперь очередь её имени. Eva сохраняет вторую копию, теперь никому не придётся нести правду в одиночку."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S+",
+      "tag": "S+"
+    },
+    "partial": {
+      "title": {
+        "en": "Unresolved",
+        "es": "Sin resolver",
+        "ru": "Не раскрыто"
+      },
+      "text": {
+        "en": "The immediate accusation is stopped, but the archive remains incomplete. The case is still open.",
+        "es": "Se frena la acusación, pero el archivo sigue incompleto. El caso queda abierto.",
+        "ru": "Обвинение остановлено, но архив неполон. Дело остаётся открытым."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "B",
+      "tag": "B"
+    },
+    "bad": {
+      "title": {
+        "en": "A convenient lie",
+        "es": "Una mentira conveniente",
+        "ru": "Удобная ложь"
+      },
+      "text": {
+        "en": "Your report is accepted without independent verification. The contradictions are sealed away. The next investigator will have to start again.",
+        "es": "Aceptan tu informe sin verificar. Sellan las contradicciones. Otro investigador tendrá que empezar de nuevo.",
+        "ru": "Отчёт принимают без проверки. Противоречия скрывают. Следующему детективу придётся начинать заново."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "D",
+      "tag": "D"
+    }
+  }
+}

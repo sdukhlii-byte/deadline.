@@ -1,0 +1,2652 @@
+{
+  "id": "neonmirror",
+  "world": "neon",
+  "title": {
+    "en": "The Mirror Protocol",
+    "es": "El protocolo espejo",
+    "ru": "Протокол «Зеркало»"
+  },
+  "genre": {
+    "en": "Dual perspective · cyberpunk",
+    "es": "Doble perspectiva · cyberpunk",
+    "ru": "Двойная перспектива · киберпанк"
+  },
+  "hook": {
+    "en": "You are Inez. The detective left you a file. Inside is a memory you never lived.",
+    "es": "Eres Inez. El detective te dejó un archivo con un recuerdo que nunca viviste.",
+    "ru": "Ты — Инес. Детектив оставил тебе файл. Внутри воспоминание, которого у тебя никогда не было."
+  },
+  "price": 599,
+  "icon": "N/02",
+  "related": "neonzero",
+  "theme": "violet",
+  "minutes": null,
+  "chapters": 14,
+  "paywallChapter": 4,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "warning": {
+    "en": "Fictional psychological tension",
+    "es": "Tensión psicológica ficticia",
+    "ru": "Вымышленное психологическое напряжение"
+  },
+  "clues": {
+    "c0a": {
+      "en": "The message contains a reference to a memory profile predating your employment.",
+      "es": "El mensaje menciona un perfil de memoria anterior a tu empleo.",
+      "ru": "В сообщении ссылка на профиль памяти, созданный до твоего найма."
+    },
+    "c0b": {
+      "en": "Mara denies sending it and asks you to preserve both versions.",
+      "es": "Mara niega haberlo enviado y pide conservar ambas versiones.",
+      "ru": "Мара отрицает отправку и просит сохранить обе версии."
+    },
+    "v0": {
+      "en": "Cross-checked: The second name",
+      "es": "Contrastado: El segundo nombre",
+      "ru": "Проверено: Второе имя"
+    },
+    "c1a": {
+      "en": "The apartment layout contradicts the supplied image.",
+      "es": "El plano contradice la imagen suministrada.",
+      "ru": "План квартиры противоречит изображению."
+    },
+    "c1b": {
+      "en": "The neighbor remembers a different family using that photograph.",
+      "es": "El vecino recuerda a otra familia usando esa foto.",
+      "ru": "Сосед помнит другую семью, у которой была эта фотография."
+    },
+    "v1": {
+      "en": "Cross-checked: A borrowed childhood",
+      "es": "Contrastado: Una infancia prestada",
+      "ru": "Проверено: Чужое детство"
+    },
+    "c2a": {
+      "en": "The permitted uses were never recorded in the signed version.",
+      "es": "Los usos nunca se registraron en la versión firmada.",
+      "ru": "В подписанной версии цели использования не указаны."
+    },
+    "c2b": {
+      "en": "The clerk remembers a supervisor ordering incomplete forms to be marked valid.",
+      "es": "El empleado recuerda órdenes de marcar válidos formularios incompletos.",
+      "ru": "Служащий помнит приказ отмечать незаполненные формы действительными."
+    },
+    "v2": {
+      "en": "Cross-checked: The consent form",
+      "es": "Contrastado: El consentimiento",
+      "ru": "Проверено: Форма согласия"
+    },
+    "c3a": {
+      "en": "The statement has three revisions created after submission.",
+      "es": "La declaración tiene tres revisiones posteriores a su entrega.",
+      "ru": "У показаний три редакции, созданные после подачи."
+    },
+    "c3b": {
+      "en": "Mara identifies a phrase she would never have used.",
+      "es": "Mara identifica una frase que nunca habría usado.",
+      "ru": "Мара указывает на фразу, которую никогда не произнесла бы."
+    },
+    "v3": {
+      "en": "Cross-checked: Mara at the bridge",
+      "es": "Contrastado: Mara en el puente",
+      "ru": "Проверено: Мара на мосту"
+    },
+    "c4a": {
+      "en": "The interview is assembled from previously published answers.",
+      "es": "La entrevista se compone de respuestas ya publicadas.",
+      "ru": "Интервью собрано из ранее опубликованных ответов."
+    },
+    "c4b": {
+      "en": "He admits he was given an identity dossier and has no independent memories of those events.",
+      "es": "Admite que recibió un expediente y no recuerda los hechos de forma independiente.",
+      "ru": "Он признаёт, что получил досье личности и не помнит эти события самостоятельно."
+    },
+    "v4": {
+      "en": "Cross-checked: The replacement witness",
+      "es": "Contrastado: El testigo sustituto",
+      "ru": "Проверено: Подменённый свидетель"
+    },
+    "c5a": {
+      "en": "The notice was drafted in anticipation of your audit.",
+      "es": "El aviso se redactó antes de tu auditoría.",
+      "ru": "Уведомление составили в ожидании твоего аудита."
+    },
+    "c5b": {
+      "en": "The registry clerk confirms your badge was valid at the time.",
+      "es": "El encargado confirma que tu acceso era válido.",
+      "ru": "Регистратор подтверждает, пропуск был действителен."
+    },
+    "v5": {
+      "en": "Cross-checked: An unauthorized audit",
+      "es": "Contrastado: Una auditoría no autorizada",
+      "ru": "Проверено: Несанкционированный аудит"
+    },
+    "c6a": {
+      "en": "The reconstruction uses several unrelated profiles.",
+      "es": "La reconstrucción usa perfiles sin relación.",
+      "ru": "Реконструкция использует несколько несвязанных профилей."
+    },
+    "c6b": {
+      "en": "Mara recalls a real interview where you refused memory replacement.",
+      "es": "Mara recuerda una entrevista real donde rechazaste sustitución de memoria.",
+      "ru": "Мара помнит реальное интервью, где ты отказалась от замены памяти."
+    },
+    "v6": {
+      "en": "Cross-checked: The woman in the mirror",
+      "es": "Contrastado: La mujer del espejo",
+      "ru": "Проверено: Женщина в зеркале"
+    },
+    "c7a": {
+      "en": "The duplicate was issued by a service account, not by you.",
+      "es": "El duplicado lo emitió una cuenta de servicio, no tú.",
+      "ru": "Дубликат выпущен сервисной учётной записью, не тобой."
+    },
+    "c7b": {
+      "en": "The independent review confirms your original authorization.",
+      "es": "La revisión confirma tu autorización original.",
+      "ru": "Независимая проверка подтверждает исходные полномочия."
+    },
+    "v7": {
+      "en": "Cross-checked: The duplicate access key",
+      "es": "Contrastado: La clave duplicada",
+      "ru": "Проверено: Дублированный ключ"
+    },
+    "c8a": {
+      "en": "The policy ranks administrative convenience above independent evidence.",
+      "es": "La política prioriza conveniencia administrativa sobre pruebas.",
+      "ru": "Политика ставит административное удобство выше независимых доказательств."
+    },
+    "c8b": {
+      "en": "The engineer saw objections deleted when they interrupted automated reports.",
+      "es": "El técnico vio objeciones borradas por interrumpir informes.",
+      "ru": "Инженер видел, как возражения удаляли, если они мешали автоматическим отчётам."
+    },
+    "v8": {
+      "en": "Cross-checked: The other side of the tower",
+      "es": "Contrastado: El otro lado de la torre",
+      "ru": "Проверено: Другая сторона башни"
+    },
+    "c9a": {
+      "en": "The phrase entered the registry through a family interview unrelated to you.",
+      "es": "La frase llegó por entrevista familiar ajena a ti.",
+      "ru": "Фраза попала в реестр через семейное интервью, не связанное с тобой."
+    },
+    "c9b": {
+      "en": "Mara remembers that the detective never authorized wider reuse of the interview.",
+      "es": "Mara recuerda que el detective nunca autorizó reutilizar la entrevista.",
+      "ru": "Мара помнит, детектив не давал согласия на более широкое использование интервью."
+    },
+    "v9": {
+      "en": "Cross-checked: The mother file",
+      "es": "Contrastado: El expediente de la madre",
+      "ru": "Проверено: Досье матери"
+    },
+    "c10a": {
+      "en": "The settlement requires deleting contradictory records.",
+      "es": "El acuerdo exige borrar registros contradictorios.",
+      "ru": "Соглашение требует удаления противоречивых записей."
+    },
+    "c10b": {
+      "en": "Witnesses want an audit regardless of your personal status.",
+      "es": "Los testigos quieren auditoría al margen de tu estado.",
+      "ru": "Свидетели хотят аудита независимо от твоего статуса."
+    },
+    "v10": {
+      "en": "Cross-checked: The quiet settlement",
+      "es": "Contrastado: El acuerdo silencioso",
+      "ru": "Проверено: Тихое соглашение"
+    },
+    "c11a": {
+      "en": "The summary omits unresolved objections.",
+      "es": "El resumen omite objeciones pendientes.",
+      "ru": "В резюме пропущены нерешённые возражения."
+    },
+    "c11b": {
+      "en": "Several witnesses did not authorize the merge.",
+      "es": "Varios testigos no autorizaron la fusión.",
+      "ru": "Несколько свидетелей не одобряли объединение."
+    },
+    "v11": {
+      "en": "Cross-checked: The public terminal",
+      "es": "Contrastado: La terminal pública",
+      "ru": "Проверено: Публичный терминал"
+    },
+    "c12a": {
+      "en": "The common revision links the cases without making the witnesses identical.",
+      "es": "La revisión común vincula casos sin igualar testigos.",
+      "ru": "Общая редакция связывает дела, не делая свидетелей одинаковыми."
+    },
+    "c12b": {
+      "en": "Their disagreements identify which details need additional verification.",
+      "es": "Sus discrepancias indican qué detalles requieren verificación.",
+      "ru": "Расхождения показывают, какие детали требуют дополнительной проверки."
+    },
+    "v12": {
+      "en": "Cross-checked: The witness panel",
+      "es": "Contrastado: El panel de testigos",
+      "ru": "Проверено: Совет свидетелей"
+    },
+    "c13a": {
+      "en": "The record establishes systemic replacement rather than a single unreliable witness.",
+      "es": "El registro establece sustitución sistémica, no un testigo poco fiable.",
+      "ru": "Записи устанавливают системную подмену, а не одного ненадёжного свидетеля."
+    },
+    "c13b": {
+      "en": "Witnesses authorize disclosure of the mechanism while retaining their private memories.",
+      "es": "Autorizan divulgar mecanismo y conservar recuerdos privados.",
+      "ru": "Свидетели разрешают раскрыть механизм, сохраняя личные воспоминания в тайне."
+    },
+    "v13": {
+      "en": "Cross-checked: The final mirror",
+      "es": "Contrastado: El espejo final",
+      "ru": "Проверено: Последнее зеркало"
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "The second name",
+        "es": "El segundo nombre",
+        "ru": "Второе имя"
+      },
+      "text": {
+        "en": "Your shift begins with a name missing from the archive and a private copy of the previous investigation. A voice claiming to be Mara asks you to meet her. Her message contains a sentence that only your mother used. You have never told Mara that sentence.",
+        "es": "Tu turno empieza con un nombre ausente del archivo y una copia privada del caso anterior. Una voz que dice ser Mara pide verte y repite una frase de tu madre que jamás le contaste.",
+        "ru": "Смена начинается с исчезнувшего имени и личной копии предыдущего дела. Голос, называющий себя Марой, просит о встрече. Он повторяет фразу, которую говорила только твоя мать. Ты никогда не рассказывала её Маре."
+      },
+      "chapter": 1,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect the archived header",
+            "es": "Examinar cabecera",
+            "ru": "Проверить заголовок архива"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c0a"
+          }
+        },
+        {
+          "label": {
+            "en": "Contact Mara independently",
+            "es": "Contactar a Mara por separado",
+            "ru": "Связаться с Марой отдельно"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c0b",
+            "flag": "heard_partner"
+          }
+        },
+        {
+          "label": {
+            "en": "Use the published tower audit",
+            "es": "Usar auditoría pública",
+            "ru": "Использовать опубликованный аудит"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "when": {
+            "worldEnding": {
+              "story": "neonzero",
+              "ending": "best"
+            }
+          },
+          "effects": {
+            "flag": "tower_audit",
+            "traits": {
+              "analysis": 8
+            },
+            "memory": "tower_audit"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "worldEnding": {
+              "story": "neonzero",
+              "ending": "best"
+            }
+          },
+          "append": {
+            "en": "The detective exposed the tower. You can already access a public copy of the old evidence.",
+            "es": "El detective expuso la torre. Ya puedes acceder a una copia pública de las pruebas.",
+            "ru": "Детектив разоблачил башню. Публичная копия старых улик уже доступна."
+          }
+        },
+        {
+          "when": {
+            "worldEnding": {
+              "story": "neonzero",
+              "ending": "bad"
+            }
+          },
+          "append": {
+            "en": "The detective’s accusation became official history. The old records have been sealed.",
+            "es": "La acusación del detective se convirtió en historia oficial. Sellaron los registros.",
+            "ru": "Обвинение детектива стало официальной историей. Старые записи опечатаны."
+          }
+        },
+        {
+          "when": {
+            "worldEnding": {
+              "story": "neonzero",
+              "ending": "partial"
+            }
+          },
+          "append": {
+            "en": "The detective disappeared from the official registry. His incomplete evidence remains in a private file.",
+            "es": "El detective desapareció del registro. Sus pruebas incompletas siguen en un archivo privado.",
+            "ru": "Детектив исчез из официального реестра. Неполные улики остались в частном файле."
+          }
+        }
+      ]
+    },
+    "c0a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The message contains a reference to a memory profile predating your employment.",
+        "es": "El mensaje menciona un perfil de memoria anterior a tu empleo.",
+        "ru": "В сообщении ссылка на профиль памяти, созданный до твоего найма."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c0b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Mara denies sending it and asks you to preserve both versions.",
+        "es": "Mara niega haberlo enviado y pide conservar ambas versiones.",
+        "ru": "Мара отрицает отправку и просит сохранить обе версии."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1": {
+      "title": {
+        "en": "A borrowed childhood",
+        "es": "Una infancia prestada",
+        "ru": "Чужое детство"
+      },
+      "text": {
+        "en": "A sealed dossier contains a photograph of your old apartment. The window is on the wrong side of the room. When you open the metadata, the archive calls the image an emotionally consistent replacement.",
+        "es": "Un expediente contiene una foto de tu antiguo piso. La ventana está en el lado incorrecto. El archivo la llama sustitución emocionalmente coherente.",
+        "ru": "В запечатанном досье фото твоей старой квартиры. Окно на другой стороне комнаты. Метаданные называют изображение эмоционально согласованной заменой."
+      },
+      "chapter": 2,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare original floor plans",
+            "es": "Comparar planos originales",
+            "ru": "Сопоставить старые планы"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c1a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask a former neighbor",
+            "es": "Preguntar a un antiguo vecino",
+            "ru": "Спросить прежнего соседа"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c1b"
+          }
+        }
+      ]
+    },
+    "c1a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The apartment layout contradicts the supplied image.",
+        "es": "El plano contradice la imagen suministrada.",
+        "ru": "План квартиры противоречит изображению."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The neighbor remembers a different family using that photograph.",
+        "es": "El vecino recuerda a otra familia usando esa foto.",
+        "ru": "Сосед помнит другую семью, у которой была эта фотография."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2": {
+      "title": {
+        "en": "The consent form",
+        "es": "El consentimiento",
+        "ru": "Форма согласия"
+      },
+      "text": {
+        "en": "A clinic clerk says you approved the archive migration when you joined the city registry. The consent form is complete, except for a blank line where the permitted uses should appear.",
+        "es": "Un empleado dice que aprobaste la migración al entrar en el registro. El formulario está completo salvo la línea de usos permitidos.",
+        "ru": "Служащий клиники говорит, ты одобрила перенос архива при поступлении в реестр. Форма заполнена, кроме строки допустимых целей использования."
+      },
+      "chapter": 3,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect revisions",
+            "es": "Examinar revisiones",
+            "ru": "Проверить исправления"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c2a"
+          }
+        },
+        {
+          "label": {
+            "en": "Interview the clerk",
+            "es": "Entrevistar al empleado",
+            "ru": "Опросить служащего"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c2b"
+          }
+        }
+      ]
+    },
+    "c2a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The permitted uses were never recorded in the signed version.",
+        "es": "Los usos nunca se registraron en la versión firmada.",
+        "ru": "В подписанной версии цели использования не указаны."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clerk remembers a supervisor ordering incomplete forms to be marked valid.",
+        "es": "El empleado recuerda órdenes de marcar válidos formularios incompletos.",
+        "ru": "Служащий помнит приказ отмечать незаполненные формы действительными."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3": {
+      "title": {
+        "en": "Mara at the bridge",
+        "es": "Mara en el puente",
+        "ru": "Мара на мосту"
+      },
+      "text": {
+        "en": "Mara waits on a pedestrian bridge where the city cameras cannot distinguish individual faces through the rain. She says someone is editing her statements about the detective. She will show you the original if you promise not to publish it without asking her.",
+        "es": "Mara espera en un puente bajo la lluvia. Alguien edita sus declaraciones sobre el detective. Mostrará el original si no lo publicas sin permiso.",
+        "ru": "Мара ждёт на пешеходном мосту под дождём. Кто-то редактирует её показания о детективе. Она покажет оригинал, если ты не опубликуешь его без разрешения."
+      },
+      "chapter": 4,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the revision number",
+            "es": "Guardar número de revisión",
+            "ru": "Сохранить номер редакции"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c3a"
+          }
+        },
+        {
+          "label": {
+            "en": "Accept her conditions",
+            "es": "Aceptar sus condiciones",
+            "ru": "Принять её условия"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c3b"
+          }
+        }
+      ]
+    },
+    "c3a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The statement has three revisions created after submission.",
+        "es": "La declaración tiene tres revisiones posteriores a su entrega.",
+        "ru": "У показаний три редакции, созданные после подачи."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Mara identifies a phrase she would never have used.",
+        "es": "Mara identifica una frase que nunca habría usado.",
+        "ru": "Мара указывает на фразу, которую никогда не произнесла бы."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4": {
+      "title": {
+        "en": "The replacement witness",
+        "es": "El testigo sustituto",
+        "ru": "Подменённый свидетель"
+      },
+      "text": {
+        "en": "A witness appears at the clinic insisting that he is the person named in the detective's file. He knows every public detail. When asked what he wanted before the incident, he repeats the question word for word.",
+        "es": "Un testigo en la clínica insiste en ser el del expediente. Conoce detalles públicos. Cuando le preguntan qué quería antes, repite la pregunta.",
+        "ru": "Свидетель в клинике утверждает, что он человек из дела детектива. Знает все публичные детали. На вопрос о том, чего хотел до происшествия, повторяет вопрос дословно."
+      },
+      "chapter": 5,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare independent interview dates",
+            "es": "Comparar fechas independientes",
+            "ru": "Сопоставить даты интервью"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c4a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask about his own preferences",
+            "es": "Preguntar sus preferencias",
+            "ru": "Спросить о его собственных желаниях"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c4b"
+          }
+        }
+      ]
+    },
+    "c4a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The interview is assembled from previously published answers.",
+        "es": "La entrevista se compone de respuestas ya publicadas.",
+        "ru": "Интервью собрано из ранее опубликованных ответов."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "He admits he was given an identity dossier and has no independent memories of those events.",
+        "es": "Admite que recibió un expediente y no recuerda los hechos de forma independiente.",
+        "ru": "Он признаёт, что получил досье личности и не помнит эти события самостоятельно."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5": {
+      "title": {
+        "en": "An unauthorized audit",
+        "es": "Una auditoría no autorizada",
+        "ru": "Несанкционированный аудит"
+      },
+      "text": {
+        "en": "Your supervisor sends a disciplinary notice for opening a file that your badge explicitly permits. The notice lists the time of your alleged violation before you opened the file.",
+        "es": "Tu superior envía aviso disciplinario por abrir un archivo permitido. La hora de la infracción precede a la apertura.",
+        "ru": "Руководитель присылает дисциплинарное уведомление за открытие файла, к которому у тебя есть доступ. Время нарушения раньше открытия файла."
+      },
+      "chapter": 6,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare access authorization",
+            "es": "Comparar autorización",
+            "ru": "Сверить разрешение доступа"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c5a"
+          }
+        },
+        {
+          "label": {
+            "en": "Consult the registry clerk",
+            "es": "Consultar al encargado",
+            "ru": "Посоветоваться с регистратором"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c5b"
+          }
+        }
+      ]
+    },
+    "c5a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The notice was drafted in anticipation of your audit.",
+        "es": "El aviso se redactó antes de tu auditoría.",
+        "ru": "Уведомление составили в ожидании твоего аудита."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The registry clerk confirms your badge was valid at the time.",
+        "es": "El encargado confirma que tu acceso era válido.",
+        "ru": "Регистратор подтверждает, пропуск был действителен."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6": {
+      "title": {
+        "en": "The woman in the mirror",
+        "es": "La mujer del espejo",
+        "ru": "Женщина в зеркале"
+      },
+      "text": {
+        "en": "The archive offers a reconstructed interview with a woman who looks like you. She says your doubts are a symptom of corrupted memory and suggests restoring the approved version. Mara asks you to treat the interview as evidence, not diagnosis.",
+        "es": "El archivo ofrece entrevista reconstruida con una mujer idéntica a ti. Dice que tus dudas son memoria corrupta y recomienda restaurarla. Mara pide tratarlo como prueba, no diagnóstico.",
+        "ru": "Архив предлагает реконструкцию интервью с женщиной, похожей на тебя. Она называет сомнения повреждённой памятью и предлагает восстановить утверждённую версию. Мара просит воспринимать интервью как улику, не диагноз."
+      },
+      "chapter": 7,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Identify the source interviews",
+            "es": "Identificar entrevistas fuente",
+            "ru": "Определить исходные интервью"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c6a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Mara what she remembers",
+            "es": "Preguntar a Mara qué recuerda",
+            "ru": "Спросить Мару, что она помнит"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c6b"
+          }
+        }
+      ]
+    },
+    "c6a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The reconstruction uses several unrelated profiles.",
+        "es": "La reconstrucción usa perfiles sin relación.",
+        "ru": "Реконструкция использует несколько несвязанных профилей."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Mara recalls a real interview where you refused memory replacement.",
+        "es": "Mara recuerda una entrevista real donde rechazaste sustitución de memoria.",
+        "ru": "Мара помнит реальное интервью, где ты отказалась от замены памяти."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7": {
+      "title": {
+        "en": "The duplicate access key",
+        "es": "La clave duplicada",
+        "ru": "Дублированный ключ"
+      },
+      "text": {
+        "en": "A security officer finds a duplicate registry key in an archive. Both copies are assigned to you, but one has a different issuance record. The officer says the safest solution is to revoke your access entirely.",
+        "es": "Un agente encuentra clave duplicada. Ambas son tuyas, pero una tiene otro registro de emisión. Sugiere revocar todo tu acceso.",
+        "ru": "Охранник находит дубликат ключа. Оба оформлены на тебя, но у одного другой журнал выдачи. Охранник предлагает полностью отозвать твой доступ."
+      },
+      "chapter": 8,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare issue records",
+            "es": "Comparar emisión",
+            "ru": "Сопоставить выдачу ключей"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c7a"
+          }
+        },
+        {
+          "label": {
+            "en": "Request independent review",
+            "es": "Pedir revisión independiente",
+            "ru": "Запросить независимую проверку"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c7b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "mara",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "mara": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "mara",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Mara: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Mara: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Mara: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "mara",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Mara: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Mara: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Mara: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c7a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The duplicate was issued by a service account, not by you.",
+        "es": "El duplicado lo emitió una cuenta de servicio, no tú.",
+        "ru": "Дубликат выпущен сервисной учётной записью, не тобой."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The independent review confirms your original authorization.",
+        "es": "La revisión confirma tu autorización original.",
+        "ru": "Независимая проверка подтверждает исходные полномочия."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8": {
+      "title": {
+        "en": "The other side of the tower",
+        "es": "El otro lado de la torre",
+        "ru": "Другая сторона башни"
+      },
+      "text": {
+        "en": "A maintenance engineer leads you to an interview booth behind the public registry hall. Its instructions say to resolve contradictory identities by selecting the version least likely to interrupt official services.",
+        "es": "Un técnico te lleva a una cabina tras el registro. Las instrucciones resuelven identidades contradictorias escogiendo la que menos interrumpe servicios.",
+        "ru": "Инженер ведёт в кабинку за залом реестра. Инструкция разрешает противоречия личности выбором версии, которая меньше нарушает официальные услуги."
+      },
+      "chapter": 9,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Read the selection policy",
+            "es": "Leer política",
+            "ru": "Прочитать политику отбора"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c8a"
+          }
+        },
+        {
+          "label": {
+            "en": "Interview the engineer",
+            "es": "Entrevistar al técnico",
+            "ru": "Опросить инженера"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c8b"
+          }
+        }
+      ]
+    },
+    "c8a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The policy ranks administrative convenience above independent evidence.",
+        "es": "La política prioriza conveniencia administrativa sobre pruebas.",
+        "ru": "Политика ставит административное удобство выше независимых доказательств."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The engineer saw objections deleted when they interrupted automated reports.",
+        "es": "El técnico vio objeciones borradas por interrumpir informes.",
+        "ru": "Инженер видел, как возражения удаляли, если они мешали автоматическим отчётам."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9": {
+      "title": {
+        "en": "The mother file",
+        "es": "El expediente de la madre",
+        "ru": "Досье матери"
+      },
+      "text": {
+        "en": "The previous detective's archive contains a family profile. It lists a sentence your mother used. The file claims its purpose was to stabilize the recipient's identity, but the consent field is empty.",
+        "es": "El archivo anterior contiene perfil familiar con frase de tu madre. Afirma estabilizar identidad, pero el consentimiento está vacío.",
+        "ru": "В архиве прошлого детектива семейный профиль. Там фраза твоей матери. Цель — стабилизация личности получателя, но поле согласия пустое."
+      },
+      "chapter": 10,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Trace the source record",
+            "es": "Rastrear origen",
+            "ru": "Проследить источник"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c9a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Mara about the detective's file",
+            "es": "Preguntar por el archivo",
+            "ru": "Спросить Мару о деле детектива"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c9b"
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The phrase entered the registry through a family interview unrelated to you.",
+        "es": "La frase llegó por entrevista familiar ajena a ti.",
+        "ru": "Фраза попала в реестр через семейное интервью, не связанное с тобой."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Mara remembers that the detective never authorized wider reuse of the interview.",
+        "es": "Mara recuerda que el detective nunca autorizó reutilizar la entrevista.",
+        "ru": "Мара помнит, детектив не давал согласия на более широкое использование интервью."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10": {
+      "title": {
+        "en": "The quiet settlement",
+        "es": "El acuerdo silencioso",
+        "ru": "Тихое соглашение"
+      },
+      "text": {
+        "en": "A representative offers to restore your original registry status if you close the audit. The file would be marked resolved without establishing which memories were genuine. Your next shift is in three hours.",
+        "es": "Un representante ofrece restaurar tu estado si cierras auditoría sin establecer qué recuerdos son auténticos. Tu turno es en tres horas.",
+        "ru": "Представитель предлагает восстановить статус в реестре за закрытие аудита без выяснения подлинности воспоминаний. Следующая смена через три часа."
+      },
+      "chapter": 11,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Ask for written terms",
+            "es": "Pedir términos escritos",
+            "ru": "Запросить условия письменно"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c10a"
+          }
+        },
+        {
+          "label": {
+            "en": "Consult the affected witnesses",
+            "es": "Consultar testigos",
+            "ru": "Посоветоваться с затронутыми свидетелями"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c10b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "mara",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "mara": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "mara",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Mara: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Mara: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Mara: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "mara",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Mara: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Mara: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Mara: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c10a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The settlement requires deleting contradictory records.",
+        "es": "El acuerdo exige borrar registros contradictorios.",
+        "ru": "Соглашение требует удаления противоречивых записей."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Witnesses want an audit regardless of your personal status.",
+        "es": "Los testigos quieren auditoría al margen de tu estado.",
+        "ru": "Свидетели хотят аудита независимо от твоего статуса."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11": {
+      "title": {
+        "en": "The public terminal",
+        "es": "La terminal pública",
+        "ru": "Публичный терминал"
+      },
+      "text": {
+        "en": "The public terminal shows the detective's previous case as closed. A second screen offers to reconcile it with your audit. Reconciliation would replace several original statements with summaries.",
+        "es": "La terminal muestra cerrado el caso anterior. Otra pantalla ofrece conciliarlo con tu auditoría reemplazando declaraciones por resúmenes.",
+        "ru": "Публичный терминал показывает прошлое дело закрытым. Второй экран предлагает согласовать его с аудитом, заменив исходные показания резюме."
+      },
+      "chapter": 12,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the original and summary",
+            "es": "Comparar original y resumen",
+            "ru": "Сопоставить оригинал и резюме"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c11a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask for consent to merge records",
+            "es": "Pedir consentimiento",
+            "ru": "Запросить согласие на объединение"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c11b"
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The summary omits unresolved objections.",
+        "es": "El resumen omite objeciones pendientes.",
+        "ru": "В резюме пропущены нерешённые возражения."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c12",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c12",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Several witnesses did not authorize the merge.",
+        "es": "Varios testigos no autorizaron la fusión.",
+        "ru": "Несколько свидетелей не одобряли объединение."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c12",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c12",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c12": {
+      "title": {
+        "en": "The witness panel",
+        "es": "El panel de testigos",
+        "ru": "Совет свидетелей"
+      },
+      "text": {
+        "en": "Three witnesses agree to a hearing. Each describes the same registry decision differently, but their independent records overlap at one specific revision date. Mara asks you not to force them to tell one identical story.",
+        "es": "Tres testigos aceptan audiencia. Describen distinto la decisión, pero registros coinciden en una revisión. Mara pide no forzar un relato idéntico.",
+        "ru": "Трое свидетелей согласны на слушание. Описывают решение по-разному, но независимые записи сходятся на одной дате редакции. Мара просит не заставлять их рассказывать одну историю."
+      },
+      "chapter": 13,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare overlapping dates",
+            "es": "Comparar fechas coincidentes",
+            "ru": "Сверить совпадающие даты"
+          },
+          "to": "c12a",
+          "clue": "c12a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c12a"
+          }
+        },
+        {
+          "label": {
+            "en": "Preserve separate accounts",
+            "es": "Conservar relatos separados",
+            "ru": "Сохранить отдельные версии"
+          },
+          "to": "c12b",
+          "clue": "c12b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c12b"
+          }
+        }
+      ]
+    },
+    "c12a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The common revision links the cases without making the witnesses identical.",
+        "es": "La revisión común vincula casos sin igualar testigos.",
+        "ru": "Общая редакция связывает дела, не делая свидетелей одинаковыми."
+      },
+      "chapter": 13,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c13",
+          "clue": "v12",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c13",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c12b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Their disagreements identify which details need additional verification.",
+        "es": "Sus discrepancias indican qué detalles requieren verificación.",
+        "ru": "Расхождения показывают, какие детали требуют дополнительной проверки."
+      },
+      "chapter": 13,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c13",
+          "clue": "v12",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c13",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c13": {
+      "title": {
+        "en": "The final mirror",
+        "es": "El espejo final",
+        "ru": "Последнее зеркало"
+      },
+      "text": {
+        "en": "You stand before the city's registry with the original records and witness permissions. The system asks which version of you should survive. Mara waits for an answer that does not require sacrificing another person's history.",
+        "es": "Estás ante el registro con originales y permisos. El sistema pregunta qué versión de ti sobrevivirá. Mara espera una respuesta que no sacrifique otra historia.",
+        "ru": "Ты перед реестром города с оригиналами и согласиями свидетелей. Система спрашивает, какая версия тебя должна выжить. Мара ждёт ответа, не требующего жертвовать чужой историей."
+      },
+      "chapter": 14,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit independent evidence",
+            "es": "Entregar pruebas independientes",
+            "ru": "Передать независимые доказательства"
+          },
+          "to": "c13a",
+          "clue": "c13a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c13a"
+          }
+        },
+        {
+          "label": {
+            "en": "Request personal autonomy for all profiles",
+            "es": "Pedir autonomía para todos",
+            "ru": "Потребовать самостоятельности всех личностей"
+          },
+          "to": "c13b",
+          "clue": "c13b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "mara": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c13b"
+          }
+        }
+      ]
+    },
+    "c13a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The record establishes systemic replacement rather than a single unreliable witness.",
+        "es": "El registro establece sustitución sistémica, no un testigo poco fiable.",
+        "ru": "Записи устанавливают системную подмену, а не одного ненадёжного свидетеля."
+      },
+      "chapter": 14,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v13",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c13b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Witnesses authorize disclosure of the mechanism while retaining their private memories.",
+        "es": "Autorizan divulgar mecanismo y conservar recuerdos privados.",
+        "ru": "Свидетели разрешают раскрыть механизм, сохраняя личные воспоминания в тайне."
+      },
+      "chapter": 14,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v13",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the timeline",
+        "es": "Reconstruir cronología",
+        "ru": "Восстановить хронологию"
+      },
+      "text": {
+        "en": "Why does the registry offer to restore an approved identity?",
+        "es": "¿Por qué ofrece restaurar una identidad aprobada?",
+        "ru": "Почему реестр предлагает восстановить утверждённую личность?"
+      },
+      "chapter": 14,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "The registry has independently established every memory as genuine",
+            "es": "El registro verificó cada recuerdo de forma independiente",
+            "ru": "Реестр независимо установил подлинность всех воспоминаний"
+          },
+          "to": "verdict",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "It resolves conflicting records according to administrative priorities rather than consent",
+            "es": "Resuelve conflictos por prioridades administrativas y no consentimiento",
+            "ru": "Он разрешает противоречия по административным приоритетам, а не согласию"
+          },
+          "to": "verdict",
+          "deduction": 1
+        }
+      ]
+    },
+    "verdict": {
+      "title": {
+        "en": "Submit your version",
+        "es": "Presentar tu versión",
+        "ru": "Представить свою версию"
+      },
+      "text": {
+        "en": "A claim is not proof. Choose what your archived evidence actually supports.",
+        "es": "Una afirmación no es prueba. Elige lo que respaldan tus pruebas.",
+        "ru": "Утверждение — не доказательство. Выбери то, что подтверждают сохранённые улики."
+      },
+      "chapter": 14,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit verified findings",
+            "es": "Presentar hallazgos verificados",
+            "ru": "Передать проверенные выводы"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "minClues": 22,
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        },
+        {
+          "label": {
+            "en": "Preserve the case for review",
+            "es": "Conservar el caso para revisión",
+            "ru": "Оставить дело для проверки"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Submit an accusation without verification",
+            "es": "Acusar sin verificación",
+            "ru": "Обвинить без проверки"
+          },
+          "to": "bad"
+        },
+        {
+          "label": {
+            "en": "Submit the findings with your ally",
+            "es": "Entregar hallazgos con tu aliado",
+            "ru": "Передать выводы вместе с союзником"
+          },
+          "to": "ally",
+          "minDeductions": 1,
+          "minClues": 22,
+          "when": {
+            "flag": "ally_backup",
+            "npc": "mara",
+            "minTrust": 65
+          },
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        }
+      ]
+    },
+    "best": {
+      "title": {
+        "en": "The verified truth",
+        "es": "La verdad verificada",
+        "ru": "Проверенная правда"
+      },
+      "text": {
+        "en": "The audit is published without the private memories. Your registry status remains disputed, but the witnesses can challenge their own records. Mara sends you a file from another district. It starts with your name.",
+        "es": "La auditoría se publica sin recuerdos privados. Tu estado sigue disputado, pero testigos pueden impugnar registros. Mara envía un archivo de otro distrito: empieza con tu nombre.",
+        "ru": "Аудит публикуют без личных воспоминаний. Твой статус остаётся спорным, но свидетели могут оспаривать свои записи. Мара присылает файл из другого района. Он начинается с твоего имени."
+      },
+      "chapter": 14,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S",
+      "tag": "S"
+    },
+    "ally": {
+      "title": {
+        "en": "Nobody stands alone",
+        "es": "Nadie está solo",
+        "ru": "Никто не один"
+      },
+      "text": {
+        "en": "The audit is published without the private memories. Your registry status remains disputed, but the witnesses can challenge their own records. Mara sends you a file from another district. It starts with your name. Mara preserves a second copy, so neither of you has to carry the truth alone.",
+        "es": "La auditoría se publica sin recuerdos privados. Tu estado sigue disputado, pero testigos pueden impugnar registros. Mara envía un archivo de otro distrito: empieza con tu nombre. Mara conserva otra copia: ninguno lleva la verdad a solas.",
+        "ru": "Аудит публикуют без личных воспоминаний. Твой статус остаётся спорным, но свидетели могут оспаривать свои записи. Мара присылает файл из другого района. Он начинается с твоего имени. Mara сохраняет вторую копию, теперь никому не придётся нести правду в одиночку."
+      },
+      "chapter": 14,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S+",
+      "tag": "S+"
+    },
+    "partial": {
+      "title": {
+        "en": "Unresolved",
+        "es": "Sin resolver",
+        "ru": "Не раскрыто"
+      },
+      "text": {
+        "en": "The immediate accusation is stopped, but the archive remains incomplete. The case is still open.",
+        "es": "Se frena la acusación, pero el archivo sigue incompleto. El caso queda abierto.",
+        "ru": "Обвинение остановлено, но архив неполон. Дело остаётся открытым."
+      },
+      "chapter": 14,
+      "kind": "ending",
+      "choices": [],
+      "grade": "B",
+      "tag": "B"
+    },
+    "bad": {
+      "title": {
+        "en": "A convenient lie",
+        "es": "Una mentira conveniente",
+        "ru": "Удобная ложь"
+      },
+      "text": {
+        "en": "Your report is accepted without independent verification. The contradictions are sealed away. The next investigator will have to start again.",
+        "es": "Aceptan tu informe sin verificar. Sellan las contradicciones. Otro investigador tendrá que empezar de nuevo.",
+        "ru": "Отчёт принимают без проверки. Противоречия скрывают. Следующему детективу придётся начинать заново."
+      },
+      "chapter": 14,
+      "kind": "ending",
+      "choices": [],
+      "grade": "D",
+      "tag": "D"
+    }
+  }
+}

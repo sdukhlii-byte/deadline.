@@ -1,24 +1,89 @@
-# DEADLINE. — Narrative RPG prototype
+# DEADLINE. — Cinematic Narrative RPG (v0.2 closed alpha)
 
-**Status:** runnable local prototype, not a production release. One free 16-chapter cyberpunk story with 53 scene nodes, 3 endings, three languages (EN/ES/RU), deterministic character memory and gated choices. Five other worlds are placeholders. Story duration has not been measured. No finished paid stories, subscription, wallet, push scheduler, video exports, or affiliate engine yet.
+**THE WORLD REMEMBERS WHAT YOU DO.**
 
-## Run locally
-Requires Node.js 22+. No dependencies needed for local demo.
+Рабочая сборка для локального тестирования и закрытого альфа-запуска на Railway. Не коммерческий релиз: сценарии требуют редакторского расширения до обещанной длительности, а реальные платежи и Telegram/ PostgreSQL ещё не проверены end-to-end. По умолчанию реальные платежи и CRM отключены.
+
+## Что внутри
+
+- 6 вселенных: Neon City, Deep Space, After Midnight, Victorian London, White Silence, Nowhere.
+- 7 расследований, 90 глав, 311 узлов сюжетного графа и 27 концовок (суммарно по альтернативным маршрутам; это не количество сцен одного прохождения). Длина прохождения не измерена. Новый контент — компактная альфа, не многочасовые премиальные кампании.
+- Полностью вымышленные истории, EN / ES / RU для текстов, выборов, улик и большей части интерфейса. Некоторые серверные ошибки, служебные команды и декоративные надписи остаются на английском или русском; нативная редактура переводов ещё нужна.
+- Серверный движок: накопительные характеристики, доверие/страх NPC, память о поступках, условные реплики, скрытые действия, проверки улик, сохранение ревизии, профиль завершённых дел. В Neon City реализован пример переноса исхода между делами: `neonzero` → `neonmirror`. Изменение старого прохождения не переписывает уже начатое новое дело.
+- Мобильный интерфейс с CSS-стилизованными карточками, свайпом и альтернативой нажатия кнопок, архивом улик, сохранением состояния, звуковым сигналом и Telegram haptic feedback, магазином и экспортом PNG 1080×1920 без спойлеров. Экспорт видео / кинематографичные иллюстрации и полноценное звуковое оформление ещё не готовы.
+- Telegram Stars: одноразовые покупки дела, фиксированного набора из трёх дел, Black Access на 30 дней без автопродления. Без внутреннего кошелька и без платных правильных ответов. Серверное подтверждение платежа, повторная обработка без повторного начисления, проверка суммы/покупателя/валюты, обработка возвратов и срока доступа. Это реализация, но не подтверждение успешной реальной покупки.
+- Добровольная CRM: welcome/resume/locked, отложенные отправки с ограничением частоты, отключение в профиле или `/stop`, отдельные стилизованные превью закрытого архива, deeplink к нужному делу. Превью — вымышленная абстрактная иллюстрация, не фотография настоящего происшествия. Доставка сообщений не протестирована через настоящий бот. Реализован at-most-once claim, без очереди повторной доставки; при сбое уведомление может быть пропущено.
+- Атрибуция приглашений `startapp=ref_<telegram_id>`, админская агрегированная статистика покупок, языка и событий. Нет автоматического начисления партнёрских комиссий или реферальных бонусов; нативная программа Telegram включается отдельно.
+- PostgreSQL в production, локальный in-memory demo, Dockerfile, Railway health check, скрипт подключения webhook.
+
+## Локальный запуск (без Telegram, без денег)
+
+Требуется Node.js 22+. Из корня проекта:
 
 ```sh
 npm test
 npm run dev
 ```
 
-Open http://localhost:3000. Demo progress lives in server memory and disappears after restart. Never enable DEMO_MODE on a public deployment.
+Открой http://localhost:3000 в обычном браузере. В демо магазин симулирует платежи, не списывает Stars. Прогресс хранится до перезапуска процесса. Локальный демо-идентификатор не предназначен для защиты аккаунта. Никогда не включать `DEMO_MODE=true` на публичном сервере.
 
-## Story editing
-Edit `content/neonzero.{en,es,ru}.txt` and `content/build.mjs`, then `node content/build.mjs`. Each row contains seven pipe-delimited fields. Story IDs, chapter IDs, clue IDs and conditions are language-independent. The current build skips incomplete source sets. `rpg.js` implements traits, NPC trust/fear, memory flags, danger, deduction and conditions. The authored examples include Mara remembering an early call and Inez offering a choice based on the courier encounter.
+Проверенный HTTP-тест: каталог → 6 решений → paywall → симулированная покупка → разблокировка → смена языка → сохранение прогресса → изоляция другого пользователя → покупка пропуска. 14 автоматических тестов. Реальный браузерный UI-тест в текущей среде блокировался политикой браузера (ERR_BLOCKED_BY_ADMINISTRATOR), поэтому визуальная проверка свайпов, звука, экспорта и mobile WebView остаётся обязательной.
 
-## Railway / Telegram preparation (not live-tested)
-1. Create a private GitHub repository and upload this directory. Create Railway project with app service from the repo and a PostgreSQL service. Use the Dockerfile; expose the app via a public HTTPS domain.
-2. Create bot with BotFather. Configure Mini App / menu button URL to that domain. Set Railway environment variables based on `.env.example`, including `DATABASE_URL` referencing PostgreSQL. `DEMO_MODE=false`. Do not commit credentials.
-3. Set webhook using Telegram Bot API `setWebhook` to `https://YOUR_DOMAIN/telegram/webhook` with `secret_token` equal to `WEBHOOK_SECRET` and allowed updates `message`, `pre_checkout_query`. Use secure shell variables rather than publishing your token.
-4. Check `/healthz`; launch from Telegram. Test initData authentication, real PostgreSQL transactions, successful_payment and refund handling in Telegram's test environment before accepting money. Current published case is free; existing single-case invoice backend is scaffolding only, not a validated commercial flow. UI strings and bot commands need more complete localization. Production requires privacy/terms, support, backups, observability and security review.
+## Railway: закрытая альфа
 
-Official docs: https://core.telegram.org/bots/webapps ; https://core.telegram.org/bots/payments-stars ; https://docs.railway.com/databases/postgresql
+1. Создай приватный GitHub-репозиторий. Загрузи **содержимое** этой папки в корень репозитория. Не загружай `.env`, токены и пароли. Railway → New Project → Deploy from GitHub repo. Добавь PostgreSQL в тот же проект.
+2. Для сервиса приложения создай public HTTPS domain. Railway использует `Dockerfile`; процесс слушает `0.0.0.0:$PORT`; healthcheck `/healthz` задан в `railway.json`.
+3. В BotFather создай бота, скопируй токен в секреты Railway. Включи Main Mini App с HTTPS URL приложения, чтобы работали ссылки `https://t.me/BOT_USERNAME?startapp=case_spaceecho`. Настрой bot profile / описание и иконку.
+4. Укажи переменные сервиса:
+
+| Variable | Value |
+|---|---|
+| `DEMO_MODE` | `false` |
+| `BOT_TOKEN` | BotFather token, secret |
+| `BOT_USERNAME` | username without @ |
+| `APP_URL` | public HTTPS Railway domain without trailing slash |
+| `DATABASE_URL` | Railway reference `${{Postgres.DATABASE_URL}}` (замени `Postgres` на фактическое имя сервиса) |
+| `WEBHOOK_SECRET` | random secret, 16–256 chars, A–Z/a–z/0–9/_/- |
+| `SUPPORT_CONTACT` | реальный контакт поддержки |
+| `ADMIN_IDS` | comma-separated numeric Telegram user IDs |
+| `CRM_ENABLED` | `false` on initial launch |
+| `PAYMENTS_ENABLED` | `false` on initial launch |
+| `TELEGRAM_TEST` | `false` in production, `true` for separate Telegram test environment |
+
+Generate webhook secret locally: `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`.
+
+5. Запусти скрипт настройки после deployment, в локальной папке с секретным `.env` или в окружении с нужными переменными (скрипт вызывает Telegram Bot API):
+
+```sh
+npm run telegram:setup
+```
+
+Он регистрирует webhook, menu button и команды. Main Mini App настраивается отдельно через BotFather. Проверь `/healthz`, `/start`, переход в Mini App. Обычный браузер показывает публичную витрину с кнопкой перехода в Telegram; отдельной веб-регистрации пока нет.
+
+## Проверка до реальных денег
+
+- Telegram test environment: отдельный тестовый bot token, правильная Bot API configuration; установи `TELEGRAM_TEST=true` в отдельном staging-окружении (в том числе для setup-скрипта), используй отдельную БД и включи `PAYMENTS_ENABLED=true` только там; затем проверь подписанный initData, pre_checkout, successful_payment, повтор webhook, refund и payment pending. Не используй demo в качестве доказательства работы настоящих платежей.
+- Добавь функциональные тесты PostgreSQL, резервное копирование и восстановление, мониторинг webhook и логов, rate limiting на уровне инфраструктуры, review безопасности и повторные проверки мобильного WebView на Android/iOS/Desktop.
+- Проверь тексты, локализации, UX, доступность и длительность на реальных игроках. Не рекламируй 2–4 часа или 20–30 минут пролога, пока не измеришь. Не включай магазин до достаточной ценности платного контента и готовности поддержки.
+- Подготовь условия пользования, политику конфиденциальности, возвраты, процедуру удаления данных и возрастной рейтинг для целевых стран; текущие команды — технические заглушки для дальнейшей редакции, не юридические документы.
+- Для CRM отдельно протестируй opt-in/write access, отправку текста и `sendPhoto`, deeplink, opt-out, частотный лимит и доставку при сбоях. Только после проверки включи `CRM_ENABLED=true`. Для Stars включай `PAYMENTS_ENABLED=true` после проверки и контентной приёмки.
+- Включи нативную affiliate-программу Telegram отдельно через поддерживаемые Telegram настройки; атрибуция в приложении сама по себе не выплачивает комиссии.
+
+## Цены (тестовые, не окончательные)
+
+`commerce.js` определяет продукты. `stories/*.json` содержат цены отдельных дел. Набор `collection` — The Black Ledger, The Missing Hour и The Seventh Voice. Black Access — 1499 XTR на 30 дней, без автоматического списания. 299 / 399 / 599 XTR за платные дела. Главы 1–3 бесплатны; The Unperson полностью бесплатен. Не менять существующие цены/наборы с активными заказами без версионирования продуктов. Сервер не доверяет цене из клиента.
+
+## Сценарный пайплайн
+
+- `content/neonzero.{en,es,ru}.txt`, `content/build.mjs` — исходная бесплатная история.
+- `content/cases.mjs` — шесть новых историй, три языка, авторские главы и сборка графа.
+- `npm run content:build` — регенерирует JSON в `stories/`; `npm test` проверяет валидность графа, локализации и доступность финалов.
+- `engine.js` — серверные сцены, переходы, улики, ревизии и состояние мира.
+- `rpg.js` — характеристики, NPC trust/fear, memory flags и проверки условий.
+- `commerce.js` — каталог продуктов и entitlement; `crm.js` — условия и планировщик.
+- `store.js` — PostgreSQL с блокировкой строки на транзакцию; демо-хранилище. Для масштабирования до большой аудитории потребуется нормализовать покупки/события, оптимизировать отчёты и CRM, добавить полноценный worker/outbox и наблюдаемость.
+- `server.js` — HTTP API, Telegram auth, webhook и админ-команды.
+- `public/` — UI и оригинальные графические заглушки.
+- `test/` — модульные и HTTP-тесты.
+
+Official docs: https://core.telegram.org/bots/webapps ; https://core.telegram.org/bots/payments-stars ; https://core.telegram.org/bots/api ; https://docs.railway.com/databases/postgresql ; https://docs.railway.com/deployments/healthchecks

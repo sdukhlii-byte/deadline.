@@ -1,0 +1,2263 @@
+{
+  "id": "whitesignal",
+  "world": "white",
+  "title": {
+    "en": "White Silence",
+    "es": "Silencio blanco",
+    "ru": "Белая тишина"
+  },
+  "genre": {
+    "en": "Isolation thriller",
+    "es": "Thriller de aislamiento",
+    "ru": "Триллер изоляции"
+  },
+  "hook": {
+    "en": "The storm cut off the station. The missing scientist is still sending reports.",
+    "es": "La tormenta aisló la estación. El científico desaparecido sigue enviando informes.",
+    "ru": "Буря отрезала станцию. Пропавший учёный продолжает отправлять отчёты."
+  },
+  "price": 399,
+  "icon": "W/34",
+  "related": null,
+  "theme": "ice",
+  "minutes": null,
+  "chapters": 12,
+  "paywallChapter": 4,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "warning": {
+    "en": "Fictional psychological tension",
+    "es": "Tensión psicológica ficticia",
+    "ru": "Вымышленное психологическое напряжение"
+  },
+  "clues": {
+    "c0a": {
+      "en": "The signature belongs to an old report template.",
+      "es": "La firma pertenece a una plantilla antigua.",
+      "ru": "Подпись взята из старого шаблона."
+    },
+    "c0b": {
+      "en": "Liv last heard Holm ask for independent copies of samples.",
+      "es": "Liv oyó a Holm pedir copias independientes de muestras.",
+      "ru": "Лив слышала, как Хольм просил независимые копии образцов."
+    },
+    "v0": {
+      "en": "Cross-checked: The last shift",
+      "es": "Contrastado: El último turno",
+      "ru": "Проверено: Последняя смена"
+    },
+    "c1a": {
+      "en": "The missing sample was photographed before the disappearance.",
+      "es": "La muestra ausente se fotografió antes de la desaparición.",
+      "ru": "Пропавший образец фотографировали до исчезновения."
+    },
+    "c1b": {
+      "en": "The technician was told to report duplicate sample identifiers.",
+      "es": "Ordenaron al técnico informar identificadores duplicados.",
+      "ru": "Технику велели указывать повторяющиеся идентификаторы."
+    },
+    "v1": {
+      "en": "Cross-checked: The empty laboratory",
+      "es": "Contrastado: El laboratorio vacío",
+      "ru": "Проверено: Пустая лаборатория"
+    },
+    "c2a": {
+      "en": "The shape coincides with a maintenance heater switching on.",
+      "es": "Coincide con un calentador de mantenimiento.",
+      "ru": "Фигура совпадает с включением обогревателя."
+    },
+    "c2b": {
+      "en": "The chief has only a processed screenshot, not the original.",
+      "es": "El jefe solo tiene una captura procesada.",
+      "ru": "У начальника лишь обработанный скриншот."
+    },
+    "v2": {
+      "en": "Cross-checked: Heat signature",
+      "es": "Contrastado: Firma térmica",
+      "ru": "Проверено: Тепловой след"
+    },
+    "c3a": {
+      "en": "The draft concerns sample substitution, not an approaching storm.",
+      "es": "El borrador trata de sustitución de muestras, no de la tormenta.",
+      "ru": "Черновик касается подмены образцов, не бури."
+    },
+    "c3b": {
+      "en": "Liv remembers Holm questioning the research sponsor's target figures.",
+      "es": "Liv recuerda que Holm cuestionó las cifras del patrocinador.",
+      "ru": "Лив помнит, Хольм сомневался в целевых показателях спонсора."
+    },
+    "v3": {
+      "en": "Cross-checked: A private transmission",
+      "es": "Contrastado: Transmisión privada",
+      "ru": "Проверено: Личная передача"
+    },
+    "c4a": {
+      "en": "The boxes were moved, not destroyed.",
+      "es": "Las cajas se trasladaron, no destruyeron.",
+      "ru": "Ящики переместили, а не уничтожили."
+    },
+    "c4b": {
+      "en": "The quartermaster was instructed not to update the inventory.",
+      "es": "Le ordenaron no actualizar inventario.",
+      "ru": "Завхозу велели не обновлять опись."
+    },
+    "v4": {
+      "en": "Cross-checked: The supply list",
+      "es": "Contrastado: La lista de suministros",
+      "ru": "Проверено: Список снабжения"
+    },
+    "c5a": {
+      "en": "The chart differs from the sponsor's published results.",
+      "es": "La gráfica difiere de los resultados publicados.",
+      "ru": "График отличается от опубликованных результатов спонсора."
+    },
+    "c5b": {
+      "en": "Holm requested independent custody of the sample records.",
+      "es": "Holm pidió custodia independiente de registros.",
+      "ru": "Хольм запросил независимое хранение записей об образцах."
+    },
+    "v5": {
+      "en": "Cross-checked: The annex",
+      "es": "Contrastado: El anexo",
+      "ru": "Проверено: Пристрой"
+    },
+    "c6a": {
+      "en": "The voice identifies a discrepancy only Holm and the technician knew.",
+      "es": "La voz identifica una discrepancia conocida por Holm y el técnico.",
+      "ru": "Голос называет расхождение, известное Хольму и технику."
+    },
+    "c6b": {
+      "en": "An emergency contact independently confirms Holm requested protection.",
+      "es": "Un contacto confirma que Holm pidió protección.",
+      "ru": "Аварийный контакт независимо подтверждает запрос Хольма о защите."
+    },
+    "v6": {
+      "en": "Cross-checked: A call through snow",
+      "es": "Contrastado: Una llamada entre nieve",
+      "ru": "Проверено: Звонок сквозь снег"
+    },
+    "c7a": {
+      "en": "The funding depends on a result, not a transparent method.",
+      "es": "Los fondos dependen del resultado, no del método.",
+      "ru": "Финансирование зависит от результата, не метода."
+    },
+    "c7b": {
+      "en": "The chief refuses review before the certification deadline.",
+      "es": "El jefe rechaza revisión previa.",
+      "ru": "Начальник отказывается от проверки до срока сертификации."
+    },
+    "v7": {
+      "en": "Cross-checked: The sponsor’s message",
+      "es": "Contrastado: Mensaje del patrocinador",
+      "ru": "Проверено: Сообщение спонсора"
+    },
+    "c8a": {
+      "en": "The dramatic change follows a change of sample identifier.",
+      "es": "El salto sigue a un cambio de identificador.",
+      "ru": "Скачок следует за сменой идентификатора образца."
+    },
+    "c8b": {
+      "en": "The analyst used the sponsor's cleaned dataset.",
+      "es": "El analista usó datos depurados por el patrocinador.",
+      "ru": "Аналитик использовал очищенный спонсором набор данных."
+    },
+    "v8": {
+      "en": "Cross-checked: Two temperatures",
+      "es": "Contrastado: Dos temperaturas",
+      "ru": "Проверено: Две температуры"
+    },
+    "c9a": {
+      "en": "The statement is independently authenticated.",
+      "es": "La declaración se autentica de forma independiente.",
+      "ru": "Подлинность заявления подтверждена независимо."
+    },
+    "c9b": {
+      "en": "He wants the sample audit published, not his exact location.",
+      "es": "Quiere publicar la auditoría, no su ubicación.",
+      "ru": "Он хочет публикации аудита, не своего точного местонахождения."
+    },
+    "v9": {
+      "en": "Cross-checked: The missing witness",
+      "es": "Contrastado: El testigo ausente",
+      "ru": "Проверено: Пропавший свидетель"
+    },
+    "c10a": {
+      "en": "The sample chain and timestamps establish the substitution.",
+      "es": "La cadena de muestras y fechas establecen la sustitución.",
+      "ru": "Цепочка образцов и отметки времени устанавливают подмену."
+    },
+    "c10b": {
+      "en": "The rescue team agrees to contact Holm independently.",
+      "es": "El rescate acepta contactar a Holm independientemente.",
+      "ru": "Спасатели согласны связаться с Хольмом независимо."
+    },
+    "v10": {
+      "en": "Cross-checked: The weather clears",
+      "es": "Contrastado: Escampa",
+      "ru": "Проверено: Буря стихает"
+    },
+    "c11a": {
+      "en": "The altered report conceals substitution, not a supernatural event.",
+      "es": "El informe oculta sustitución, no un suceso sobrenatural.",
+      "ru": "Изменённый отчёт скрывает подмену, а не сверхъестественное событие."
+    },
+    "c11b": {
+      "en": "Holm authorizes the audit and withholds private details.",
+      "es": "Holm autoriza la auditoría y reserva datos privados.",
+      "ru": "Хольм разрешает аудит и сохраняет личные данные в тайне."
+    },
+    "v11": {
+      "en": "Cross-checked: The white archive",
+      "es": "Contrastado: El archivo blanco",
+      "ru": "Проверено: Белый архив"
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "The last shift",
+        "es": "El último turno",
+        "ru": "Последняя смена"
+      },
+      "text": {
+        "en": "A scientist named Holm is missing. A fresh report signed by him arrives while the storm closes the airstrip. Liv, the radio operator, says it is impossible.",
+        "es": "Holm ha desaparecido. Llega un informe firmado por él mientras la tormenta cierra la pista. Liv dice que es imposible.",
+        "ru": "Учёный Хольм пропал. Приходит свежий отчёт с его подписью, буря закрывает полосу. Радистка Лив говорит, это невозможно."
+      },
+      "chapter": 1,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Check the report metadata",
+            "es": "Revisar metadatos",
+            "ru": "Проверить метаданные"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c0a"
+          }
+        },
+        {
+          "label": {
+            "en": "Hear Liv",
+            "es": "Escuchar a Liv",
+            "ru": "Выслушать Лив"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c0b",
+            "flag": "heard_partner"
+          }
+        }
+      ]
+    },
+    "c0a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The signature belongs to an old report template.",
+        "es": "La firma pertenece a una plantilla antigua.",
+        "ru": "Подпись взята из старого шаблона."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c0b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Liv last heard Holm ask for independent copies of samples.",
+        "es": "Liv oyó a Holm pedir copias independientes de muestras.",
+        "ru": "Лив слышала, как Хольм просил независимые копии образцов."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1": {
+      "title": {
+        "en": "The empty laboratory",
+        "es": "El laboratorio vacío",
+        "ru": "Пустая лаборатория"
+      },
+      "text": {
+        "en": "The laboratory is tidy. A sample rack has one missing vial, but the outgoing list says all samples are present.",
+        "es": "El laboratorio está ordenado. Falta un vial, pero el inventario dice que están todos.",
+        "ru": "Лаборатория чиста. Одной пробирки нет, но по списку все образцы на месте."
+      },
+      "chapter": 2,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare rack photographs",
+            "es": "Comparar fotos",
+            "ru": "Сравнить фотографии"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c1a"
+          }
+        },
+        {
+          "label": {
+            "en": "Interview the technician",
+            "es": "Entrevistar al técnico",
+            "ru": "Опросить техника"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c1b"
+          }
+        }
+      ]
+    },
+    "c1a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The missing sample was photographed before the disappearance.",
+        "es": "La muestra ausente se fotografió antes de la desaparición.",
+        "ru": "Пропавший образец фотографировали до исчезновения."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The technician was told to report duplicate sample identifiers.",
+        "es": "Ordenaron al técnico informar identificadores duplicados.",
+        "ru": "Технику велели указывать повторяющиеся идентификаторы."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2": {
+      "title": {
+        "en": "Heat signature",
+        "es": "Firma térmica",
+        "ru": "Тепловой след"
+      },
+      "text": {
+        "en": "An automatic camera records a warm shape near an empty annex. The station chief calls it an animal.",
+        "es": "Una cámara registra una figura cálida cerca del anexo. El jefe dice que es un animal.",
+        "ru": "Камера фиксирует тёплую фигуру у пустого пристроя. Начальник говорит, это животное."
+      },
+      "chapter": 3,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare sensor logs",
+            "es": "Comparar sensores",
+            "ru": "Сопоставить датчики"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c2a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the chief for the raw file",
+            "es": "Pedir archivo original",
+            "ru": "Запросить у начальника оригинал"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c2b"
+          }
+        }
+      ]
+    },
+    "c2a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The shape coincides with a maintenance heater switching on.",
+        "es": "Coincide con un calentador de mantenimiento.",
+        "ru": "Фигура совпадает с включением обогревателя."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The chief has only a processed screenshot, not the original.",
+        "es": "El jefe solo tiene una captura procesada.",
+        "ru": "У начальника лишь обработанный скриншот."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3": {
+      "title": {
+        "en": "A private transmission",
+        "es": "Transmisión privada",
+        "ru": "Личная передача"
+      },
+      "text": {
+        "en": "Liv shows you a draft distress message Holm never sent. She asks that you keep a copy before confronting the chief.",
+        "es": "Liv muestra un borrador de socorro nunca enviado. Pide guardar copia antes de confrontar al jefe.",
+        "ru": "Лив показывает черновик сигнала бедствия, который Хольм не отправил. Просит сохранить копию до разговора с начальником."
+      },
+      "chapter": 4,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the draft",
+            "es": "Guardar el borrador",
+            "ru": "Сохранить черновик"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c3a"
+          }
+        },
+        {
+          "label": {
+            "en": "Arrange a witnessed conversation",
+            "es": "Concertar charla con testigo",
+            "ru": "Организовать разговор при свидетеле"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c3b"
+          }
+        }
+      ]
+    },
+    "c3a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The draft concerns sample substitution, not an approaching storm.",
+        "es": "El borrador trata de sustitución de muestras, no de la tormenta.",
+        "ru": "Черновик касается подмены образцов, не бури."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Liv remembers Holm questioning the research sponsor's target figures.",
+        "es": "Liv recuerda que Holm cuestionó las cifras del patrocinador.",
+        "ru": "Лив помнит, Хольм сомневался в целевых показателях спонсора."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4": {
+      "title": {
+        "en": "The supply list",
+        "es": "La lista de suministros",
+        "ru": "Список снабжения"
+      },
+      "text": {
+        "en": "Two boxes are listed as destroyed. Their labels appear on a photo from yesterday, stacked beside new research supplies.",
+        "es": "Dos cajas constan destruidas, pero aparecen en una foto de ayer junto a suministros nuevos.",
+        "ru": "Два ящика числятся уничтоженными, но на вчерашнем фото стоят у новых материалов."
+      },
+      "chapter": 5,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Read shipping records",
+            "es": "Leer envíos",
+            "ru": "Прочитать журнал поставок"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c4a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the quartermaster",
+            "es": "Preguntar al responsable",
+            "ru": "Расспросить завхоза"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c4b"
+          }
+        }
+      ]
+    },
+    "c4a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The boxes were moved, not destroyed.",
+        "es": "Las cajas se trasladaron, no destruyeron.",
+        "ru": "Ящики переместили, а не уничтожили."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The quartermaster was instructed not to update the inventory.",
+        "es": "Le ordenaron no actualizar inventario.",
+        "ru": "Завхозу велели не обновлять опись."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5": {
+      "title": {
+        "en": "The annex",
+        "es": "El anexo",
+        "ru": "Пристрой"
+      },
+      "text": {
+        "en": "The annex is warm enough for someone to shelter. A cup and a handwritten chart lie beside a spare radio.",
+        "es": "El anexo está templado. Hay una taza, una gráfica manuscrita y una radio de repuesto.",
+        "ru": "В пристрое достаточно тепло. Рядом с запасной рацией кружка и график от руки."
+      },
+      "chapter": 6,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the handwritten chart",
+            "es": "Comparar gráfica",
+            "ru": "Сравнить график"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c5a"
+          }
+        },
+        {
+          "label": {
+            "en": "Check the emergency log",
+            "es": "Revisar registro de emergencia",
+            "ru": "Проверить аварийный журнал"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c5b"
+          }
+        }
+      ]
+    },
+    "c5a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The chart differs from the sponsor's published results.",
+        "es": "La gráfica difiere de los resultados publicados.",
+        "ru": "График отличается от опубликованных результатов спонсора."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Holm requested independent custody of the sample records.",
+        "es": "Holm pidió custodia independiente de registros.",
+        "ru": "Хольм запросил независимое хранение записей об образцах."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6": {
+      "title": {
+        "en": "A call through snow",
+        "es": "Una llamada entre nieve",
+        "ru": "Звонок сквозь снег"
+      },
+      "text": {
+        "en": "A weak radio signal says Holm is safe. The chief insists the voice is fake. Liv asks to authenticate it without announcing his location.",
+        "es": "Una señal débil dice que Holm está a salvo. El jefe dice que es falsa. Liv pide verificar sin revelar su ubicación.",
+        "ru": "Слабый сигнал сообщает, что Хольм в безопасности. Начальник считает голос поддельным. Лив просит проверить, не раскрывая местонахождение."
+      },
+      "chapter": 7,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Ask a case-specific question",
+            "es": "Hacer pregunta específica",
+            "ru": "Задать вопрос по делу"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c6a"
+          }
+        },
+        {
+          "label": {
+            "en": "Verify through independent channel",
+            "es": "Verificar por canal independiente",
+            "ru": "Проверить независимым каналом"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c6b"
+          }
+        }
+      ]
+    },
+    "c6a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The voice identifies a discrepancy only Holm and the technician knew.",
+        "es": "La voz identifica una discrepancia conocida por Holm y el técnico.",
+        "ru": "Голос называет расхождение, известное Хольму и технику."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "An emergency contact independently confirms Holm requested protection.",
+        "es": "Un contacto confirma que Holm pidió protección.",
+        "ru": "Аварийный контакт независимо подтверждает запрос Хольма о защите."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7": {
+      "title": {
+        "en": "The sponsor’s message",
+        "es": "Mensaje del patrocinador",
+        "ru": "Сообщение спонсора"
+      },
+      "text": {
+        "en": "A message promises extra funding if the station certifies its data before the next flight. The chief asks you to sign.",
+        "es": "Un mensaje promete fondos si certifican datos antes del vuelo. El jefe pide tu firma.",
+        "ru": "Сообщение обещает финансирование, если станция подтвердит данные до следующего рейса. Начальник просит подписать."
+      },
+      "chapter": 8,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare contractual criteria",
+            "es": "Comparar criterios",
+            "ru": "Сопоставить условия"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c7a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask for independent review",
+            "es": "Pedir revisión independiente",
+            "ru": "Запросить независимую проверку"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c7b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "liv",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "liv": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "liv",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Liv: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Liv: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Liv: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "liv",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Liv: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Liv: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Liv: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c7a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The funding depends on a result, not a transparent method.",
+        "es": "Los fondos dependen del resultado, no del método.",
+        "ru": "Финансирование зависит от результата, не метода."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The chief refuses review before the certification deadline.",
+        "es": "El jefe rechaza revisión previa.",
+        "ru": "Начальник отказывается от проверки до срока сертификации."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8": {
+      "title": {
+        "en": "Two temperatures",
+        "es": "Dos temperaturas",
+        "ru": "Две температуры"
+      },
+      "text": {
+        "en": "The published chart shows a dramatic change. A handwritten record shows only a gradual shift. The automatic report calls them identical.",
+        "es": "La gráfica publicada muestra un cambio brusco; el registro manual, gradual. El informe los llama idénticos.",
+        "ru": "Опубликованный график показывает резкий скачок, рукописный — плавный. Автоотчёт считает их одинаковыми."
+      },
+      "chapter": 9,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare original calibration",
+            "es": "Comparar calibración",
+            "ru": "Сверить калибровку"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c8a"
+          }
+        },
+        {
+          "label": {
+            "en": "Question the analyst",
+            "es": "Preguntar al analista",
+            "ru": "Опросить аналитика"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c8b"
+          }
+        }
+      ]
+    },
+    "c8a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The dramatic change follows a change of sample identifier.",
+        "es": "El salto sigue a un cambio de identificador.",
+        "ru": "Скачок следует за сменой идентификатора образца."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The analyst used the sponsor's cleaned dataset.",
+        "es": "El analista usó datos depurados por el patrocinador.",
+        "ru": "Аналитик использовал очищенный спонсором набор данных."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9": {
+      "title": {
+        "en": "The missing witness",
+        "es": "El testigo ausente",
+        "ru": "Пропавший свидетель"
+      },
+      "text": {
+        "en": "Holm sends a statement. He withdrew to an emergency shelter after threats but does not accuse anyone of physical violence.",
+        "es": "Holm envía declaración: se refugió tras amenazas, sin acusar de violencia física.",
+        "ru": "Хольм присылает заявление: укрылся после угроз, не обвиняет никого в физическом насилии."
+      },
+      "chapter": 10,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Confirm the statement's origin",
+            "es": "Confirmar origen",
+            "ru": "Подтвердить происхождение"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c9a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask what he wants disclosed",
+            "es": "Preguntar qué divulgar",
+            "ru": "Спросить, что он хочет раскрыть"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c9b"
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The statement is independently authenticated.",
+        "es": "La declaración se autentica de forma independiente.",
+        "ru": "Подлинность заявления подтверждена независимо."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "He wants the sample audit published, not his exact location.",
+        "es": "Quiere publicar la auditoría, no su ubicación.",
+        "ru": "Он хочет публикации аудита, не своего точного местонахождения."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10": {
+      "title": {
+        "en": "The weather clears",
+        "es": "Escampa",
+        "ru": "Буря стихает"
+      },
+      "text": {
+        "en": "A rescue aircraft is ready. The chief requests a final clean report before it lands. Liv has the original files.",
+        "es": "Un avión de rescate está listo. El jefe pide un informe limpio antes del aterrizaje. Liv tiene originales.",
+        "ru": "Спасательный самолёт готов. Начальник требует чистый отчёт до посадки. У Лив оригиналы."
+      },
+      "chapter": 11,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Prepare independent audit",
+            "es": "Preparar auditoría",
+            "ru": "Подготовить независимый аудит"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c10a"
+          }
+        },
+        {
+          "label": {
+            "en": "Arrange safe witness contact",
+            "es": "Organizar contacto seguro",
+            "ru": "Организовать безопасный контакт"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c10b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "liv",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "liv": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "liv",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Liv: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Liv: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Liv: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "liv",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Liv: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Liv: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Liv: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c10a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The sample chain and timestamps establish the substitution.",
+        "es": "La cadena de muestras y fechas establecen la sustitución.",
+        "ru": "Цепочка образцов и отметки времени устанавливают подмену."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The rescue team agrees to contact Holm independently.",
+        "es": "El rescate acepta contactar a Holm independientemente.",
+        "ru": "Спасатели согласны связаться с Хольмом независимо."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11": {
+      "title": {
+        "en": "The white archive",
+        "es": "El archivo blanco",
+        "ru": "Белый архив"
+      },
+      "text": {
+        "en": "You must choose what to certify. The false report promises a quiet return home. The originals will force an investigation.",
+        "es": "Debes elegir qué certificar. El informe falso promete un regreso tranquilo. Los originales obligarán a investigar.",
+        "ru": "Ты выбираешь, что заверить. Ложный отчёт обещает спокойное возвращение. Оригиналы вызовут расследование."
+      },
+      "chapter": 12,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare all independent records",
+            "es": "Comparar todos los originales",
+            "ru": "Сопоставить все независимые записи"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c11a"
+          }
+        },
+        {
+          "label": {
+            "en": "Keep the witness in control",
+            "es": "Mantener el control del testigo",
+            "ru": "Оставить решение за свидетелем"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "liv": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c11b"
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The altered report conceals substitution, not a supernatural event.",
+        "es": "El informe oculta sustitución, no un suceso sobrenatural.",
+        "ru": "Изменённый отчёт скрывает подмену, а не сверхъестественное событие."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Holm authorizes the audit and withholds private details.",
+        "es": "Holm autoriza la auditoría y reserva datos privados.",
+        "ru": "Хольм разрешает аудит и сохраняет личные данные в тайне."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the timeline",
+        "es": "Reconstruir cronología",
+        "ru": "Восстановить хронологию"
+      },
+      "text": {
+        "en": "Why were the reports still signed by Holm?",
+        "es": "¿Por qué seguían firmados por Holm?",
+        "ru": "Почему отчёты продолжали подписывать именем Хольма?"
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "His signature proves he was in the laboratory",
+            "es": "Su firma prueba que estaba allí",
+            "ru": "Подпись доказывает, что он был в лаборатории"
+          },
+          "to": "verdict",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "Old templates concealed altered sample results",
+            "es": "Plantillas antiguas ocultaban datos alterados",
+            "ru": "Старые шаблоны скрывали подменённые результаты"
+          },
+          "to": "verdict",
+          "deduction": 1
+        }
+      ]
+    },
+    "verdict": {
+      "title": {
+        "en": "Submit your version",
+        "es": "Presentar tu versión",
+        "ru": "Представить свою версию"
+      },
+      "text": {
+        "en": "A claim is not proof. Choose what your archived evidence actually supports.",
+        "es": "Una afirmación no es prueba. Elige lo que respaldan tus pruebas.",
+        "ru": "Утверждение — не доказательство. Выбери то, что подтверждают сохранённые улики."
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit verified findings",
+            "es": "Presentar hallazgos verificados",
+            "ru": "Передать проверенные выводы"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "minClues": 20,
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        },
+        {
+          "label": {
+            "en": "Preserve the case for review",
+            "es": "Conservar el caso para revisión",
+            "ru": "Оставить дело для проверки"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Submit an accusation without verification",
+            "es": "Acusar sin verificación",
+            "ru": "Обвинить без проверки"
+          },
+          "to": "bad"
+        },
+        {
+          "label": {
+            "en": "Submit the findings with your ally",
+            "es": "Entregar hallazgos con tu aliado",
+            "ru": "Передать выводы вместе с союзником"
+          },
+          "to": "ally",
+          "minDeductions": 1,
+          "minClues": 20,
+          "when": {
+            "flag": "ally_backup",
+            "npc": "liv",
+            "minTrust": 65
+          },
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        }
+      ]
+    },
+    "best": {
+      "title": {
+        "en": "The verified truth",
+        "es": "La verdad verificada",
+        "ru": "Проверенная правда"
+      },
+      "text": {
+        "en": "The audit leaves the station aboard the rescue aircraft. Liv receives a message from another base: they have the same sample numbers.",
+        "es": "La auditoría sale en el avión. Liv recibe un mensaje de otra base: tienen los mismos números.",
+        "ru": "Аудит покидает станцию на самолёте. Лив получает сообщение с другой базы: у них те же номера образцов."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S",
+      "tag": "S"
+    },
+    "ally": {
+      "title": {
+        "en": "Nobody stands alone",
+        "es": "Nadie está solo",
+        "ru": "Никто не один"
+      },
+      "text": {
+        "en": "The audit leaves the station aboard the rescue aircraft. Liv receives a message from another base: they have the same sample numbers. Liv preserves a second copy, so neither of you has to carry the truth alone.",
+        "es": "La auditoría sale en el avión. Liv recibe un mensaje de otra base: tienen los mismos números. Liv conserva otra copia: ninguno lleva la verdad a solas.",
+        "ru": "Аудит покидает станцию на самолёте. Лив получает сообщение с другой базы: у них те же номера образцов. Liv сохраняет вторую копию, теперь никому не придётся нести правду в одиночку."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S+",
+      "tag": "S+"
+    },
+    "partial": {
+      "title": {
+        "en": "Unresolved",
+        "es": "Sin resolver",
+        "ru": "Не раскрыто"
+      },
+      "text": {
+        "en": "The immediate accusation is stopped, but the archive remains incomplete. The case is still open.",
+        "es": "Se frena la acusación, pero el archivo sigue incompleto. El caso queda abierto.",
+        "ru": "Обвинение остановлено, но архив неполон. Дело остаётся открытым."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "B",
+      "tag": "B"
+    },
+    "bad": {
+      "title": {
+        "en": "A convenient lie",
+        "es": "Una mentira conveniente",
+        "ru": "Удобная ложь"
+      },
+      "text": {
+        "en": "Your report is accepted without independent verification. The contradictions are sealed away. The next investigator will have to start again.",
+        "es": "Aceptan tu informe sin verificar. Sellan las contradicciones. Otro investigador tendrá que empezar de nuevo.",
+        "ru": "Отчёт принимают без проверки. Противоречия скрывают. Следующему детективу придётся начинать заново."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "D",
+      "tag": "D"
+    }
+  }
+}

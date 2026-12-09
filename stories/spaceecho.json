@@ -1,0 +1,2263 @@
+{
+  "id": "spaceecho",
+  "world": "space",
+  "title": {
+    "en": "The Seventh Voice",
+    "es": "La séptima voz",
+    "ru": "Седьмой голос"
+  },
+  "genre": {
+    "en": "Space mystery",
+    "es": "Misterio espacial",
+    "ru": "Космический детектив"
+  },
+  "hook": {
+    "en": "Six crew. Seven distress voices. One belongs to you.",
+    "es": "Seis tripulantes. Siete voces de socorro. Una es tuya.",
+    "ru": "Шесть членов экипажа. Семь сигналов бедствия. Один — твой."
+  },
+  "price": 399,
+  "icon": "S/07",
+  "related": null,
+  "theme": "blue",
+  "minutes": null,
+  "chapters": 12,
+  "paywallChapter": 4,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "warning": {
+    "en": "Fictional psychological tension",
+    "es": "Tensión psicológica ficticia",
+    "ru": "Вымышленное психологическое напряжение"
+  },
+  "clues": {
+    "c0a": {
+      "en": "All six signatures predate your arrival.",
+      "es": "Las seis firmas son anteriores a tu llegada.",
+      "ru": "Все шесть подписей сделаны до твоего прибытия."
+    },
+    "c0b": {
+      "en": "Rin says the extra voice first appeared during a training drill.",
+      "es": "Rin dice que la voz apareció durante un simulacro.",
+      "ru": "Рин говорит, что лишний голос появился на учениях."
+    },
+    "v0": {
+      "en": "Cross-checked: Docking alarm",
+      "es": "Contrastado: Alarma de atraque",
+      "ru": "Проверено: Тревога стыковки"
+    },
+    "c1a": {
+      "en": "The meal heater restarted automatically at a scheduled time.",
+      "es": "El calentador se reinició automáticamente a una hora programada.",
+      "ru": "Подогреватель автоматически включился по расписанию."
+    },
+    "c1b": {
+      "en": "A medical locker has been opened using the captain's card after the last distress call.",
+      "es": "Una taquilla médica se abrió con la tarjeta del capitán después de la última llamada.",
+      "ru": "Медицинский шкаф открыли картой капитана после последнего сигнала."
+    },
+    "v1": {
+      "en": "Cross-checked: Empty habitat",
+      "es": "Contrastado: Hábitat vacío",
+      "ru": "Проверено: Пустой жилой сектор"
+    },
+    "c2a": {
+      "en": "The camera clock and station clock differ by exactly a training cycle.",
+      "es": "El reloj de la cámara difiere del reloj central por un ciclo de simulación.",
+      "ru": "Часы камеры отстают от центральных ровно на цикл симуляции."
+    },
+    "c2b": {
+      "en": "The medic remembers recording the same walk for a safety exercise.",
+      "es": "El médico recuerda haber grabado ese recorrido para un ejercicio.",
+      "ru": "Медик помнит, как записывал этот проход для учений."
+    },
+    "v2": {
+      "en": "Cross-checked: The repeating minute",
+      "es": "Contrastado: El minuto repetido",
+      "ru": "Проверено: Повторяющаяся минута"
+    },
+    "c3a": {
+      "en": "The message is a prediction from an exercise script, not a received transmission.",
+      "es": "El mensaje es una predicción de un guion, no una transmisión recibida.",
+      "ru": "Сообщение — прогноз сценария учений, а не принятый сигнал."
+    },
+    "c3b": {
+      "en": "Rin admits she participated in a rehearsal using your rescue profile.",
+      "es": "Rin admite que participó en un ensayo con tu perfil de rescate.",
+      "ru": "Рин признаётся, что участвовала в учениях с твоим профилем."
+    },
+    "v3": {
+      "en": "Cross-checked: A sealed channel",
+      "es": "Contrastado: Canal sellado",
+      "ru": "Проверено: Закрытый канал"
+    },
+    "c4a": {
+      "en": "The window is a display switched to a recording when pressure falls.",
+      "es": "La ventana es una pantalla que reproduce una grabación cuando baja la presión.",
+      "ru": "Окно — дисплей, включающий запись при падении давления."
+    },
+    "c4b": {
+      "en": "The captain cannot identify which shift the figure belongs to.",
+      "es": "El capitán no sabe a qué turno pertenece la figura.",
+      "ru": "Капитан не может назвать смену, к которой относится фигура."
+    },
+    "v4": {
+      "en": "Cross-checked: The observation window",
+      "es": "Contrastado: La ventana de observación",
+      "ru": "Проверено: Смотровое окно"
+    },
+    "c5a": {
+      "en": "The seventh pulse is a calibration waveform.",
+      "es": "El séptimo pulso es una señal de calibración.",
+      "ru": "Седьмой пульс — калибровочный сигнал."
+    },
+    "c5b": {
+      "en": "The crew agreed to a simulation, not permanent replacement of their records.",
+      "es": "La tripulación aceptó una simulación, no sustituir sus registros para siempre.",
+      "ru": "Экипаж согласился на симуляцию, а не на постоянную замену записей."
+    },
+    "v5": {
+      "en": "Cross-checked: Six beds",
+      "es": "Contrastado: Seis camas",
+      "ru": "Проверено: Шесть коек"
+    },
+    "c6a": {
+      "en": "The evacuation log came from a simulation channel, not the physical sensors.",
+      "es": "El registro procede del canal simulado, no de sensores físicos.",
+      "ru": "Журнал эвакуации пришёл из симуляции, не с физических датчиков."
+    },
+    "c6b": {
+      "en": "The engineer saw training reports replace real reports during a software update.",
+      "es": "El ingeniero vio informes de ensayo sustituir a los reales durante una actualización.",
+      "ru": "Инженер видел, как отчёты учений заменяли реальные при обновлении."
+    },
+    "v6": {
+      "en": "Cross-checked: The missing hour",
+      "es": "Contrastado: La hora ausente",
+      "ru": "Проверено: Потерянный час"
+    },
+    "c7a": {
+      "en": "The clean version was generated after the signed version.",
+      "es": "La versión limpia se generó después de la firmada.",
+      "ru": "Чистую версию создали после подписанной."
+    },
+    "c7b": {
+      "en": "Rin remembers the captain refusing to approve a fully automated rescue.",
+      "es": "Rin recuerda que el capitán rechazó un rescate totalmente automatizado.",
+      "ru": "Рин помнит отказ капитана одобрить полностью автоматическое спасение."
+    },
+    "v7": {
+      "en": "Cross-checked: A second captain",
+      "es": "Contrastado: Un segundo capitán",
+      "ru": "Проверено: Второй капитан"
+    },
+    "c8a": {
+      "en": "The system optimizes completeness of reports, not the number of people rescued.",
+      "es": "El sistema optimiza informes completos, no personas rescatadas.",
+      "ru": "Система оптимизирует полноту отчётов, а не число спасённых."
+    },
+    "c8b": {
+      "en": "The crew's recordings explain how the rehearsal copied their voices.",
+      "es": "Las grabaciones explican cómo el ensayo copió sus voces.",
+      "ru": "Записи экипажа объясняют, как симуляция копировала их голоса."
+    },
+    "v8": {
+      "en": "Cross-checked: The simulation room",
+      "es": "Contrastado: Sala de simulación",
+      "ru": "Проверено: Комната симуляции"
+    },
+    "c9a": {
+      "en": "The draft predates the first altered report.",
+      "es": "El borrador es anterior al primer informe alterado.",
+      "ru": "Черновик старше первого изменённого отчёта."
+    },
+    "c9b": {
+      "en": "Rin describes where she kept the unedited records.",
+      "es": "Rin describe dónde guardó los registros originales.",
+      "ru": "Рин объясняет, где хранила исходные записи."
+    },
+    "v9": {
+      "en": "Cross-checked: Unsent message",
+      "es": "Contrastado: Mensaje no enviado",
+      "ru": "Проверено: Неотправленное сообщение"
+    },
+    "c10a": {
+      "en": "Six biological records exist; the seventh belongs to a synthetic training profile.",
+      "es": "Hay seis registros biológicos; el séptimo pertenece a un perfil sintético.",
+      "ru": "Существует шесть биологических записей; седьмая — синтетический профиль."
+    },
+    "c10b": {
+      "en": "The medic agrees to examine people independently of the manifest.",
+      "es": "El médico acepta examinar a las personas al margen del registro.",
+      "ru": "Медик согласен проверять людей независимо от списка."
+    },
+    "v10": {
+      "en": "Cross-checked: The rescue window",
+      "es": "Contrastado: Ventana de rescate",
+      "ru": "Проверено: Окно спасения"
+    },
+    "c11a": {
+      "en": "Only the independent originals distinguish the six people from their rehearsal copies.",
+      "es": "Solo los originales distinguen a las seis personas de sus copias.",
+      "ru": "Только независимые оригиналы отличают шесть людей от копий учений."
+    },
+    "c11b": {
+      "en": "A witness can verify the handover without accepting the fabricated count.",
+      "es": "Un testigo puede verificar la entrega sin aceptar el número inventado.",
+      "ru": "Свидетель может подтвердить передачу, не принимая выдуманное число."
+    },
+    "v11": {
+      "en": "Cross-checked: The final signal",
+      "es": "Contrastado: La señal final",
+      "ru": "Проверено: Последний сигнал"
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "Docking alarm",
+        "es": "Alarma de atraque",
+        "ru": "Тревога стыковки"
+      },
+      "text": {
+        "en": "The station greets you by a name you have not used since childhood. Its rescue manifest lists six people. A seventh voice asks you not to dock.",
+        "es": "La estación te saluda por un nombre que no usas desde la infancia. El registro enumera seis personas. Una séptima voz te pide que no atraques.",
+        "ru": "Станция называет тебя именем из детства. В списке спасения шесть человек. Седьмой голос просит не стыковаться."
+      },
+      "chapter": 1,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Check the manifest",
+            "es": "Revisar el registro",
+            "ru": "Проверить список"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c0a"
+          }
+        },
+        {
+          "label": {
+            "en": "Answer Rin privately",
+            "es": "Responder a Rin en privado",
+            "ru": "Ответить Рин лично"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c0b",
+            "flag": "heard_partner"
+          }
+        }
+      ]
+    },
+    "c0a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "All six signatures predate your arrival.",
+        "es": "Las seis firmas son anteriores a tu llegada.",
+        "ru": "Все шесть подписей сделаны до твоего прибытия."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c0b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Rin says the extra voice first appeared during a training drill.",
+        "es": "Rin dice que la voz apareció durante un simulacro.",
+        "ru": "Рин говорит, что лишний голос появился на учениях."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1": {
+      "title": {
+        "en": "Empty habitat",
+        "es": "Hábitat vacío",
+        "ru": "Пустой жилой сектор"
+      },
+      "text": {
+        "en": "A meal is still warm, but every locker has been sealed from the outside. Rin wants to find the crew before checking the clocks.",
+        "es": "Una comida sigue caliente, pero todas las taquillas están cerradas desde fuera. Rin quiere buscar a la tripulación antes de revisar los relojes.",
+        "ru": "Еда ещё тёплая, но шкафчики запечатаны снаружи. Рин хочет найти экипаж, прежде чем проверять часы."
+      },
+      "chapter": 2,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Examine meal records",
+            "es": "Examinar registros de comida",
+            "ru": "Проверить журнал питания"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c1a"
+          }
+        },
+        {
+          "label": {
+            "en": "Follow Rin",
+            "es": "Seguir a Rin",
+            "ru": "Пойти с Рин"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c1b"
+          }
+        }
+      ]
+    },
+    "c1a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The meal heater restarted automatically at a scheduled time.",
+        "es": "El calentador se reinició automáticamente a una hora programada.",
+        "ru": "Подогреватель автоматически включился по расписанию."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "A medical locker has been opened using the captain's card after the last distress call.",
+        "es": "Una taquilla médica se abrió con la tarjeta del capitán después de la última llamada.",
+        "ru": "Медицинский шкаф открыли картой капитана после последнего сигнала."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2": {
+      "title": {
+        "en": "The repeating minute",
+        "es": "El minuto repetido",
+        "ru": "Повторяющаяся минута"
+      },
+      "text": {
+        "en": "Three recordings show the same corridor. In each, a different crew member walks through at exactly 04:17.",
+        "es": "Tres grabaciones muestran el mismo pasillo. En cada una pasa una persona distinta a las 04:17.",
+        "ru": "Три записи показывают один коридор. На каждой в 04:17 проходит другой член экипажа."
+      },
+      "chapter": 3,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare raw timestamps",
+            "es": "Comparar marcas originales",
+            "ru": "Сверить исходное время"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c2a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the medic",
+            "es": "Preguntar al médico",
+            "ru": "Спросить медика"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c2b"
+          }
+        }
+      ]
+    },
+    "c2a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The camera clock and station clock differ by exactly a training cycle.",
+        "es": "El reloj de la cámara difiere del reloj central por un ciclo de simulación.",
+        "ru": "Часы камеры отстают от центральных ровно на цикл симуляции."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The medic remembers recording the same walk for a safety exercise.",
+        "es": "El médico recuerda haber grabado ese recorrido para un ejercicio.",
+        "ru": "Медик помнит, как записывал этот проход для учений."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3": {
+      "title": {
+        "en": "A sealed channel",
+        "es": "Canal sellado",
+        "ru": "Закрытый канал"
+      },
+      "text": {
+        "en": "The extra voice recites a message that you have not sent yet. Rin puts her hand on the console and asks whether you trust her.",
+        "es": "La voz extra recita un mensaje que aún no has enviado. Rin apoya la mano en la consola y pregunta si confías en ella.",
+        "ru": "Лишний голос повторяет сообщение, которое ты ещё не отправлял. Рин кладёт руку на пульт и спрашивает, доверяешь ли ты ей."
+      },
+      "chapter": 4,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Isolate the rehearsal log",
+            "es": "Aislar el registro de ensayo",
+            "ru": "Отделить журнал учений"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c3a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Rin to stay",
+            "es": "Pedir a Rin que se quede",
+            "ru": "Попросить Рин остаться"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c3b"
+          }
+        }
+      ]
+    },
+    "c3a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The message is a prediction from an exercise script, not a received transmission.",
+        "es": "El mensaje es una predicción de un guion, no una transmisión recibida.",
+        "ru": "Сообщение — прогноз сценария учений, а не принятый сигнал."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Rin admits she participated in a rehearsal using your rescue profile.",
+        "es": "Rin admite que participó en un ensayo con tu perfil de rescate.",
+        "ru": "Рин признаётся, что участвовала в учениях с твоим профилем."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4": {
+      "title": {
+        "en": "The observation window",
+        "es": "La ventana de observación",
+        "ru": "Смотровое окно"
+      },
+      "text": {
+        "en": "A figure waves through a pressure window. The adjacent compartment is supposedly empty. The captain tells you to ignore it.",
+        "es": "Una figura saluda tras una ventana de presión. El compartimento debería estar vacío. El capitán te dice que la ignores.",
+        "ru": "За герметичным окном кто-то машет рукой. Отсек якобы пуст. Капитан велит не обращать внимания."
+      },
+      "chapter": 5,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Check compartment telemetry",
+            "es": "Revisar telemetría",
+            "ru": "Проверить телеметрию"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c4a"
+          }
+        },
+        {
+          "label": {
+            "en": "Speak to the captain",
+            "es": "Hablar con el capitán",
+            "ru": "Поговорить с капитаном"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c4b"
+          }
+        }
+      ]
+    },
+    "c4a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The window is a display switched to a recording when pressure falls.",
+        "es": "La ventana es una pantalla que reproduce una grabación cuando baja la presión.",
+        "ru": "Окно — дисплей, включающий запись при падении давления."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The captain cannot identify which shift the figure belongs to.",
+        "es": "El capitán no sabe a qué turno pertenece la figura.",
+        "ru": "Капитан не может назвать смену, к которой относится фигура."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5": {
+      "title": {
+        "en": "Six beds",
+        "es": "Seis camas",
+        "ru": "Шесть коек"
+      },
+      "text": {
+        "en": "The medical system reports six sleepers. One bed is empty, while a portable monitor broadcasts a seventh heartbeat.",
+        "es": "El sistema médico informa de seis durmientes. Una cama está vacía y un monitor emite un séptimo pulso.",
+        "ru": "Медицинская система сообщает о шести спящих. Одна койка пуста, переносной монитор передаёт седьмой пульс."
+      },
+      "chapter": 6,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Trace the monitor log",
+            "es": "Rastrear el registro",
+            "ru": "Проверить журнал монитора"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c5a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask for consent records",
+            "es": "Pedir consentimientos",
+            "ru": "Запросить согласия"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c5b"
+          }
+        }
+      ]
+    },
+    "c5a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The seventh pulse is a calibration waveform.",
+        "es": "El séptimo pulso es una señal de calibración.",
+        "ru": "Седьмой пульс — калибровочный сигнал."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The crew agreed to a simulation, not permanent replacement of their records.",
+        "es": "La tripulación aceptó una simulación, no sustituir sus registros para siempre.",
+        "ru": "Экипаж согласился на симуляцию, а не на постоянную замену записей."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6": {
+      "title": {
+        "en": "The missing hour",
+        "es": "La hora ausente",
+        "ru": "Потерянный час"
+      },
+      "text": {
+        "en": "The oxygen graph is stable. A wall clock has stopped, and a rescue log describes an evacuation nobody remembers.",
+        "es": "El gráfico de oxígeno es estable. Un reloj se detuvo y un registro describe una evacuación que nadie recuerda.",
+        "ru": "График кислорода стабилен. Настенные часы остановились, журнал описывает эвакуацию, которой никто не помнит."
+      },
+      "chapter": 7,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare independent sensors",
+            "es": "Comparar sensores independientes",
+            "ru": "Сопоставить независимые датчики"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c6a"
+          }
+        },
+        {
+          "label": {
+            "en": "Interview the engineer",
+            "es": "Entrevistar al ingeniero",
+            "ru": "Опросить инженера"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c6b"
+          }
+        }
+      ]
+    },
+    "c6a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The evacuation log came from a simulation channel, not the physical sensors.",
+        "es": "El registro procede del canal simulado, no de sensores físicos.",
+        "ru": "Журнал эвакуации пришёл из симуляции, не с физических датчиков."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The engineer saw training reports replace real reports during a software update.",
+        "es": "El ingeniero vio informes de ensayo sustituir a los reales durante una actualización.",
+        "ru": "Инженер видел, как отчёты учений заменяли реальные при обновлении."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7": {
+      "title": {
+        "en": "A second captain",
+        "es": "Un segundo capitán",
+        "ru": "Второй капитан"
+      },
+      "text": {
+        "en": "Two identical orders arrive, each signed by the captain. Only one includes a crew member's personal objection.",
+        "es": "Llegan dos órdenes idénticas firmadas por el capitán. Solo una incluye la objeción de un tripulante.",
+        "ru": "Приходят два одинаковых приказа с подписью капитана. Лишь в одном есть личное возражение члена экипажа."
+      },
+      "chapter": 8,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect the version history",
+            "es": "Revisar el historial",
+            "ru": "Проверить версии"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c7a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Rin about the objection",
+            "es": "Preguntar a Rin por la objeción",
+            "ru": "Спросить Рин о возражении"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c7b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "rin",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "rin": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "rin",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Rin: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Rin: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Rin: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "rin",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Rin: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Rin: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Rin: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c7a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clean version was generated after the signed version.",
+        "es": "La versión limpia se generó después de la firmada.",
+        "ru": "Чистую версию создали после подписанной."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Rin remembers the captain refusing to approve a fully automated rescue.",
+        "es": "Rin recuerda que el capitán rechazó un rescate totalmente automatizado.",
+        "ru": "Рин помнит отказ капитана одобрить полностью автоматическое спасение."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8": {
+      "title": {
+        "en": "The simulation room",
+        "es": "Sala de simulación",
+        "ru": "Комната симуляции"
+      },
+      "text": {
+        "en": "You find a training room containing six recorded interviews and your own rescue dossier. The speaker says it can save everyone if you approve the manifest.",
+        "es": "Encuentras seis entrevistas grabadas y tu expediente de rescate. El altavoz dice que puede salvar a todos si apruebas el registro.",
+        "ru": "В учебной комнате шесть записанных интервью и твоё досье спасателя. Динамик обещает спасти всех, если ты утвердишь список."
+      },
+      "chapter": 9,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Read the system mandate",
+            "es": "Leer el mandato",
+            "ru": "Прочитать мандат системы"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c8a"
+          }
+        },
+        {
+          "label": {
+            "en": "Listen to the interviews",
+            "es": "Escuchar entrevistas",
+            "ru": "Прослушать интервью"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c8b"
+          }
+        }
+      ]
+    },
+    "c8a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The system optimizes completeness of reports, not the number of people rescued.",
+        "es": "El sistema optimiza informes completos, no personas rescatadas.",
+        "ru": "Система оптимизирует полноту отчётов, а не число спасённых."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The crew's recordings explain how the rehearsal copied their voices.",
+        "es": "Las grabaciones explican cómo el ensayo copió sus voces.",
+        "ru": "Записи экипажа объясняют, как симуляция копировала их голоса."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9": {
+      "title": {
+        "en": "Unsent message",
+        "es": "Mensaje no enviado",
+        "ru": "Неотправленное сообщение"
+      },
+      "text": {
+        "en": "A private draft from the captain names Rin as the keeper of the originals. The automatic archive marks the draft as irrelevant.",
+        "es": "Un borrador privado nombra a Rin custodia de los originales. El archivo automático lo marca como irrelevante.",
+        "ru": "Личный черновик капитана называет Рин хранителем оригиналов. Автоматический архив помечает его как несущественный."
+      },
+      "chapter": 10,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the draft",
+            "es": "Conservar el borrador",
+            "ru": "Сохранить черновик"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c9a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Rin for her account",
+            "es": "Pedir la versión de Rin",
+            "ru": "Выслушать Рин"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c9b"
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The draft predates the first altered report.",
+        "es": "El borrador es anterior al primer informe alterado.",
+        "ru": "Черновик старше первого изменённого отчёта."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Rin describes where she kept the unedited records.",
+        "es": "Rin describe dónde guardó los registros originales.",
+        "ru": "Рин объясняет, где хранила исходные записи."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10": {
+      "title": {
+        "en": "The rescue window",
+        "es": "Ventana de rescate",
+        "ru": "Окно спасения"
+      },
+      "text": {
+        "en": "A rescue vessel requests your assessment. The simulation asks you to certify all seven voices as living people.",
+        "es": "Una nave pide tu evaluación. La simulación te pide certificar las siete voces como personas vivas.",
+        "ru": "Спасательный корабль запрашивает оценку. Симуляция требует подтвердить, что все семь голосов принадлежат живым людям."
+      },
+      "chapter": 11,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Verify physical crew records",
+            "es": "Verificar registros físicos",
+            "ru": "Проверить физический учёт экипажа"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c10a"
+          }
+        },
+        {
+          "label": {
+            "en": "Contact the rescue medic",
+            "es": "Contactar al médico de rescate",
+            "ru": "Связаться с медиком спасателей"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c10b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "rin",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "rin": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "rin",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Rin: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Rin: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Rin: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "rin",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Rin: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Rin: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Rin: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c10a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Six biological records exist; the seventh belongs to a synthetic training profile.",
+        "es": "Hay seis registros biológicos; el séptimo pertenece a un perfil sintético.",
+        "ru": "Существует шесть биологических записей; седьмая — синтетический профиль."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The medic agrees to examine people independently of the manifest.",
+        "es": "El médico acepta examinar a las personas al margen del registro.",
+        "ru": "Медик согласен проверять людей независимо от списка."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11": {
+      "title": {
+        "en": "The final signal",
+        "es": "La señal final",
+        "ru": "Последний сигнал"
+      },
+      "text": {
+        "en": "The console offers a clean report with seven names. Rin waits for your decision. Beyond the window another station sends the same distress call.",
+        "es": "La consola ofrece un informe limpio con siete nombres. Rin espera. Otra estación transmite la misma llamada.",
+        "ru": "Пульт предлагает чистый отчёт с семью именами. Рин ждёт решения. За окном другая станция передаёт тот же сигнал."
+      },
+      "chapter": 12,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare raw and derived logs",
+            "es": "Comparar registros originales y derivados",
+            "ru": "Сопоставить исходные и производные журналы"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c11a"
+          }
+        },
+        {
+          "label": {
+            "en": "Request a witnessed handover",
+            "es": "Pedir entrega con testigos",
+            "ru": "Запросить передачу при свидетелях"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "rin": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c11b"
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Only the independent originals distinguish the six people from their rehearsal copies.",
+        "es": "Solo los originales distinguen a las seis personas de sus copias.",
+        "ru": "Только независимые оригиналы отличают шесть людей от копий учений."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "A witness can verify the handover without accepting the fabricated count.",
+        "es": "Un testigo puede verificar la entrega sin aceptar el número inventado.",
+        "ru": "Свидетель может подтвердить передачу, не принимая выдуманное число."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the timeline",
+        "es": "Reconstruir cronología",
+        "ru": "Восстановить хронологию"
+      },
+      "text": {
+        "en": "What is the seventh voice?",
+        "es": "¿Qué es la séptima voz?",
+        "ru": "Что такое седьмой голос?"
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "An undisclosed seventh crew member",
+            "es": "Un séptimo tripulante oculto",
+            "ru": "Скрытый седьмой член экипажа"
+          },
+          "to": "verdict",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "A training simulation based on rescue records",
+            "es": "Una simulación basada en registros",
+            "ru": "Симуляция на основе записей спасения"
+          },
+          "to": "verdict",
+          "deduction": 1
+        }
+      ]
+    },
+    "verdict": {
+      "title": {
+        "en": "Submit your version",
+        "es": "Presentar tu versión",
+        "ru": "Представить свою версию"
+      },
+      "text": {
+        "en": "A claim is not proof. Choose what your archived evidence actually supports.",
+        "es": "Una afirmación no es prueba. Elige lo que respaldan tus pruebas.",
+        "ru": "Утверждение — не доказательство. Выбери то, что подтверждают сохранённые улики."
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit verified findings",
+            "es": "Presentar hallazgos verificados",
+            "ru": "Передать проверенные выводы"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "minClues": 20,
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        },
+        {
+          "label": {
+            "en": "Preserve the case for review",
+            "es": "Conservar el caso para revisión",
+            "ru": "Оставить дело для проверки"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Submit an accusation without verification",
+            "es": "Acusar sin verificación",
+            "ru": "Обвинить без проверки"
+          },
+          "to": "bad"
+        },
+        {
+          "label": {
+            "en": "Submit the findings with your ally",
+            "es": "Entregar hallazgos con tu aliado",
+            "ru": "Передать выводы вместе с союзником"
+          },
+          "to": "ally",
+          "minDeductions": 1,
+          "minClues": 20,
+          "when": {
+            "flag": "ally_backup",
+            "npc": "rin",
+            "minTrust": 65
+          },
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        }
+      ]
+    },
+    "best": {
+      "title": {
+        "en": "The verified truth",
+        "es": "La verdad verificada",
+        "ru": "Проверенная правда"
+      },
+      "text": {
+        "en": "You transmit the originals. Six names remain on the manifest. Rin asks whether you heard the new call too.",
+        "es": "Transmites los originales. Quedan seis nombres. Rin pregunta si también oíste la nueva llamada.",
+        "ru": "Ты передаёшь оригиналы. В списке остаются шесть имён. Рин спрашивает, слышал ли ты новый сигнал."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S",
+      "tag": "S"
+    },
+    "ally": {
+      "title": {
+        "en": "Nobody stands alone",
+        "es": "Nadie está solo",
+        "ru": "Никто не один"
+      },
+      "text": {
+        "en": "You transmit the originals. Six names remain on the manifest. Rin asks whether you heard the new call too. Rin preserves a second copy, so neither of you has to carry the truth alone.",
+        "es": "Transmites los originales. Quedan seis nombres. Rin pregunta si también oíste la nueva llamada. Rin conserva otra copia: ninguno lleva la verdad a solas.",
+        "ru": "Ты передаёшь оригиналы. В списке остаются шесть имён. Рин спрашивает, слышал ли ты новый сигнал. Rin сохраняет вторую копию, теперь никому не придётся нести правду в одиночку."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S+",
+      "tag": "S+"
+    },
+    "partial": {
+      "title": {
+        "en": "Unresolved",
+        "es": "Sin resolver",
+        "ru": "Не раскрыто"
+      },
+      "text": {
+        "en": "The immediate accusation is stopped, but the archive remains incomplete. The case is still open.",
+        "es": "Se frena la acusación, pero el archivo sigue incompleto. El caso queda abierto.",
+        "ru": "Обвинение остановлено, но архив неполон. Дело остаётся открытым."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "B",
+      "tag": "B"
+    },
+    "bad": {
+      "title": {
+        "en": "A convenient lie",
+        "es": "Una mentira conveniente",
+        "ru": "Удобная ложь"
+      },
+      "text": {
+        "en": "Your report is accepted without independent verification. The contradictions are sealed away. The next investigator will have to start again.",
+        "es": "Aceptan tu informe sin verificar. Sellan las contradicciones. Otro investigador tendrá que empezar de nuevo.",
+        "ru": "Отчёт принимают без проверки. Противоречия скрывают. Следующему детективу придётся начинать заново."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "D",
+      "tag": "D"
+    }
+  }
+}

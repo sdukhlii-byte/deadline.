@@ -1,0 +1,2263 @@
+{
+  "id": "nowheremap",
+  "world": "nowhere",
+  "title": {
+    "en": "The Town Between",
+    "es": "El pueblo intermedio",
+    "ru": "Город между"
+  },
+  "genre": {
+    "en": "Uncanny mystery",
+    "es": "Misterio inquietante",
+    "ru": "Мистический детектив"
+  },
+  "hook": {
+    "en": "Every road leads back to the same house. Its mailbox carries your name.",
+    "es": "Todos los caminos llevan a la misma casa. Su buzón lleva tu nombre.",
+    "ru": "Каждая дорога ведёт к одному дому. На его ящике твоё имя."
+  },
+  "price": 299,
+  "icon": "X/00",
+  "related": null,
+  "theme": "green",
+  "minutes": null,
+  "chapters": 12,
+  "paywallChapter": 4,
+  "start": "c0",
+  "locales": [
+    "en",
+    "es",
+    "ru"
+  ],
+  "warning": {
+    "en": "Fictional psychological tension",
+    "es": "Tensión psicológica ficticia",
+    "ru": "Вымышленное психологическое напряжение"
+  },
+  "clues": {
+    "c0a": {
+      "en": "The sign is newer than the road.",
+      "es": "La señal es más nueva que la carretera.",
+      "ru": "Знак новее дороги."
+    },
+    "c0b": {
+      "en": "Noa shows two visitor cards with your name and different handwriting.",
+      "es": "Noa muestra dos fichas con tu nombre y letra distinta.",
+      "ru": "Ноа показывает две карточки с твоим именем и разным почерком."
+    },
+    "v0": {
+      "en": "Cross-checked: The road sign",
+      "es": "Contrastado: La señal",
+      "ru": "Проверено: Дорожный знак"
+    },
+    "c1a": {
+      "en": "The letter is a printed template with a handwritten name.",
+      "es": "Es una plantilla impresa con nombre manuscrito.",
+      "ru": "Письмо — печатный шаблон с вписанным именем."
+    },
+    "c1b": {
+      "en": "The postmaster received a bundle of identical letters.",
+      "es": "El cartero recibió cartas idénticas.",
+      "ru": "Почтмейстер получил пачку одинаковых писем."
+    },
+    "v1": {
+      "en": "Cross-checked: The mailbox",
+      "es": "Contrastado: El buzón",
+      "ru": "Проверено: Почтовый ящик"
+    },
+    "c2a": {
+      "en": "Both maps omit their publication dates.",
+      "es": "Ambos mapas omiten fechas de publicación.",
+      "ru": "На обеих картах нет дат издания."
+    },
+    "c2b": {
+      "en": "Noa remembers residents being told to replace old maps.",
+      "es": "Noa recuerda que ordenaron sustituir mapas viejos.",
+      "ru": "Ноа помнит, жителей заставляли заменять старые карты."
+    },
+    "v2": {
+      "en": "Cross-checked: The wrong map",
+      "es": "Contrastado: El mapa equivocado",
+      "ru": "Проверено: Неправильная карта"
+    },
+    "c3a": {
+      "en": "The entry was inserted into an older ledger recently.",
+      "es": "La entrada se insertó recientemente en un libro antiguo.",
+      "ru": "Запись недавно внесли в старую книгу."
+    },
+    "c3b": {
+      "en": "Noa says others found entries predating their arrival.",
+      "es": "Noa dice que otros hallaron entradas anteriores a su llegada.",
+      "ru": "Ноа говорит, другие находили записи старше своего прибытия."
+    },
+    "v3": {
+      "en": "Cross-checked: The town hall",
+      "es": "Contrastado: El ayuntamiento",
+      "ru": "Проверено: Ратуша"
+    },
+    "c4a": {
+      "en": "The overwritten name matches a person on a missing residents list.",
+      "es": "El nombre anterior coincide con un desaparecido.",
+      "ru": "Зачёркнутое имя совпадает с именем пропавшего жителя."
+    },
+    "c4b": {
+      "en": "The neighbor remembers the family leaving willingly.",
+      "es": "El vecino recuerda que se marcharon voluntariamente.",
+      "ru": "Сосед помнит, семья уехала добровольно."
+    },
+    "v4": {
+      "en": "Cross-checked: A house with two histories",
+      "es": "Contrastado: Una casa con dos historias",
+      "ru": "Проверено: Дом с двумя историями"
+    },
+    "c5a": {
+      "en": "The ticket belongs to a current route outside the town.",
+      "es": "El billete pertenece a una ruta activa fuera del pueblo.",
+      "ru": "Билет относится к действующему маршруту за городом."
+    },
+    "c5b": {
+      "en": "The driver was told to stop selling tickets, not that the road was closed.",
+      "es": "Le ordenaron dejar de vender billetes, no que la carretera estuviera cerrada.",
+      "ru": "Водителю велели прекратить продажу билетов, но дорогу не закрывали."
+    },
+    "v5": {
+      "en": "Cross-checked: The old bus",
+      "es": "Contrastado: El autobús viejo",
+      "ru": "Проверено: Старый автобус"
+    },
+    "c6a": {
+      "en": "Both letters use the same numbered template.",
+      "es": "Ambas cartas usan la misma plantilla numerada.",
+      "ru": "Оба письма используют один номерной шаблон."
+    },
+    "c6b": {
+      "en": "She was never told what happened to her old records.",
+      "es": "Nunca le dijeron qué pasó con sus registros anteriores.",
+      "ru": "Ей не сказали, что стало с прежними записями."
+    },
+    "v6": {
+      "en": "Cross-checked: The borrowed identity",
+      "es": "Contrastado: La identidad prestada",
+      "ru": "Проверено: Заимствованная личность"
+    },
+    "c7a": {
+      "en": "Permanent changes were approved without the affected residents' signatures.",
+      "es": "Se aprobaron cambios sin firmas de afectados.",
+      "ru": "Постоянные изменения одобрены без подписей жителей."
+    },
+    "c7b": {
+      "en": "Noa says her original name is also missing.",
+      "es": "Noa dice que su nombre original también falta.",
+      "ru": "Ноа говорит, её исходное имя тоже отсутствует."
+    },
+    "v7": {
+      "en": "Cross-checked: The archive below",
+      "es": "Contrastado: El archivo inferior",
+      "ru": "Проверено: Архив внизу"
+    },
+    "c8a": {
+      "en": "The landmarks align when the false labels are removed.",
+      "es": "Los puntos coinciden al quitar rótulos falsos.",
+      "ru": "Ориентиры совпадают, если убрать ложные подписи."
+    },
+    "c8b": {
+      "en": "The clerk requested maps with altered place names.",
+      "es": "El secretario pidió mapas con nombres cambiados.",
+      "ru": "Секретарь заказал карты с изменёнными названиями."
+    },
+    "v8": {
+      "en": "Cross-checked: The mapmaker",
+      "es": "Contrastado: El cartógrafo",
+      "ru": "Проверено: Картограф"
+    },
+    "c9a": {
+      "en": "No document authorizes the clerk to prevent departure.",
+      "es": "Ningún documento autoriza impedir la salida.",
+      "ru": "Ни один документ не уполномочивает секретаря препятствовать уходу."
+    },
+    "c9b": {
+      "en": "Several residents want independent copies before leaving.",
+      "es": "Varios quieren copias independientes antes de salir.",
+      "ru": "Несколько жителей хотят независимые копии перед уходом."
+    },
+    "v9": {
+      "en": "Cross-checked: The open gate",
+      "es": "Contrastado: La puerta abierta",
+      "ru": "Проверено: Открытые ворота"
+    },
+    "c10a": {
+      "en": "The two entries share a template identifier but describe different people.",
+      "es": "Comparten identificador de plantilla pero describen personas distintas.",
+      "ru": "Записи имеют общий идентификатор шаблона, но описывают разных людей."
+    },
+    "c10b": {
+      "en": "The newcomer never consented to inherit any identity.",
+      "es": "El recién llegado nunca aceptó heredar identidad.",
+      "ru": "Новичок не соглашался наследовать личность."
+    },
+    "v10": {
+      "en": "Cross-checked: The last visitor",
+      "es": "Contrastado: El último visitante",
+      "ru": "Проверено: Последний посетитель"
+    },
+    "c11a": {
+      "en": "The town is a system of altered records, not proof that its residents are interchangeable.",
+      "es": "El pueblo es un sistema de registros alterados, no prueba de que sus habitantes sean intercambiables.",
+      "ru": "Город — система изменённых записей, а не доказательство взаимозаменяемости жителей."
+    },
+    "c11b": {
+      "en": "The residents can establish their own histories without the clerk's permission.",
+      "es": "Los habitantes pueden establecer su historia sin permiso del secretario.",
+      "ru": "Жители могут установить свои истории без разрешения секретаря."
+    },
+    "v11": {
+      "en": "Cross-checked: The town between",
+      "es": "Contrastado: El pueblo intermedio",
+      "ru": "Проверено: Город между"
+    }
+  },
+  "nodes": {
+    "c0": {
+      "title": {
+        "en": "The road sign",
+        "es": "La señal",
+        "ru": "Дорожный знак"
+      },
+      "text": {
+        "en": "A road sign names a town absent from your map. At the gate a librarian called Noa says you have already visited twice.",
+        "es": "Una señal indica un pueblo ausente del mapa. Noa, bibliotecaria, dice que ya viniste dos veces.",
+        "ru": "Указатель ведёт в город, которого нет на карте. Библиотекарь Ноа говорит, ты уже был здесь дважды."
+      },
+      "chapter": 1,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Photograph the sign",
+            "es": "Fotografiar señal",
+            "ru": "Сфотографировать знак"
+          },
+          "to": "c0a",
+          "clue": "c0a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c0a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Noa about the visits",
+            "es": "Preguntar por visitas",
+            "ru": "Спросить Ноа о визитах"
+          },
+          "to": "c0b",
+          "clue": "c0b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c0b",
+            "flag": "heard_partner"
+          }
+        }
+      ]
+    },
+    "c0a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The sign is newer than the road.",
+        "es": "La señal es más nueva que la carretera.",
+        "ru": "Знак новее дороги."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c0b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Noa shows two visitor cards with your name and different handwriting.",
+        "es": "Noa muestra dos fichas con tu nombre y letra distinta.",
+        "ru": "Ноа показывает две карточки с твоим именем и разным почерком."
+      },
+      "chapter": 1,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c1",
+          "clue": "v0",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c1",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1": {
+      "title": {
+        "en": "The mailbox",
+        "es": "El buzón",
+        "ru": "Почтовый ящик"
+      },
+      "text": {
+        "en": "A vacant house has your name on the mailbox. Inside, a letter congratulates you on choosing to stay.",
+        "es": "Una casa vacía tiene tu nombre. Dentro, una carta celebra que decidiste quedarte.",
+        "ru": "На пустом доме твоё имя. Внутри письмо поздравляет с решением остаться."
+      },
+      "chapter": 2,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare handwriting",
+            "es": "Comparar escritura",
+            "ru": "Сравнить почерк"
+          },
+          "to": "c1a",
+          "clue": "c1a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c1a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask the postmaster",
+            "es": "Preguntar al cartero",
+            "ru": "Спросить почтмейстера"
+          },
+          "to": "c1b",
+          "clue": "c1b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c1b"
+          }
+        }
+      ]
+    },
+    "c1a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The letter is a printed template with a handwritten name.",
+        "es": "Es una plantilla impresa con nombre manuscrito.",
+        "ru": "Письмо — печатный шаблон с вписанным именем."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c1b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The postmaster received a bundle of identical letters.",
+        "es": "El cartero recibió cartas idénticas.",
+        "ru": "Почтмейстер получил пачку одинаковых писем."
+      },
+      "chapter": 2,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c2",
+          "clue": "v1",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c2",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2": {
+      "title": {
+        "en": "The wrong map",
+        "es": "El mapa equivocado",
+        "ru": "Неправильная карта"
+      },
+      "text": {
+        "en": "The town map shows a lake where the library stands. A map in the library shows the lake elsewhere.",
+        "es": "El mapa sitúa un lago donde está la biblioteca. Otro mapa lo sitúa en otro sitio.",
+        "ru": "На карте города озеро на месте библиотеки. В библиотеке карта с озером в другом месте."
+      },
+      "chapter": 3,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare editions",
+            "es": "Comparar ediciones",
+            "ru": "Сравнить издания"
+          },
+          "to": "c2a",
+          "clue": "c2a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c2a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Noa about the lake",
+            "es": "Preguntar por el lago",
+            "ru": "Спросить Ноа об озере"
+          },
+          "to": "c2b",
+          "clue": "c2b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c2b"
+          }
+        }
+      ]
+    },
+    "c2a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Both maps omit their publication dates.",
+        "es": "Ambos mapas omiten fechas de publicación.",
+        "ru": "На обеих картах нет дат издания."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c2b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Noa remembers residents being told to replace old maps.",
+        "es": "Noa recuerda que ordenaron sustituir mapas viejos.",
+        "ru": "Ноа помнит, жителей заставляли заменять старые карты."
+      },
+      "chapter": 3,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c3",
+          "clue": "v2",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c3",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3": {
+      "title": {
+        "en": "The town hall",
+        "es": "El ayuntamiento",
+        "ru": "Ратуша"
+      },
+      "text": {
+        "en": "The clerk says nobody is allowed to leave until the records agree. He produces an entry stating you arrived three years ago.",
+        "es": "El secretario dice que nadie sale hasta conciliar registros. Una entrada dice que llegaste hace tres años.",
+        "ru": "Секретарь говорит, никто не уйдёт, пока записи не совпадут. Запись утверждает, ты прибыл три года назад."
+      },
+      "chapter": 4,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Request the original register",
+            "es": "Pedir registro original",
+            "ru": "Запросить оригинал журнала"
+          },
+          "to": "c3a",
+          "clue": "c3a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c3a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Noa to witness the request",
+            "es": "Pedir a Noa ser testigo",
+            "ru": "Попросить Ноа засвидетельствовать запрос"
+          },
+          "to": "c3b",
+          "clue": "c3b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c3b"
+          }
+        }
+      ]
+    },
+    "c3a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The entry was inserted into an older ledger recently.",
+        "es": "La entrada se insertó recientemente en un libro antiguo.",
+        "ru": "Запись недавно внесли в старую книгу."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c3b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Noa says others found entries predating their arrival.",
+        "es": "Noa dice que otros hallaron entradas anteriores a su llegada.",
+        "ru": "Ноа говорит, другие находили записи старше своего прибытия."
+      },
+      "chapter": 4,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c4",
+          "clue": "v3",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c4",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4": {
+      "title": {
+        "en": "A house with two histories",
+        "es": "Una casa con dos historias",
+        "ru": "Дом с двумя историями"
+      },
+      "text": {
+        "en": "A family photograph in the vacant house shows strangers. On the back is your surname, written over another name.",
+        "es": "Una foto familiar muestra desconocidos. Detrás está tu apellido sobre otro.",
+        "ru": "На семейном фото незнакомцы. На обороте твоя фамилия поверх другой."
+      },
+      "chapter": 5,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Inspect the inscription",
+            "es": "Examinar inscripción",
+            "ru": "Изучить надпись"
+          },
+          "to": "c4a",
+          "clue": "c4a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c4a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask a neighbor",
+            "es": "Preguntar a un vecino",
+            "ru": "Спросить соседа"
+          },
+          "to": "c4b",
+          "clue": "c4b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c4b"
+          }
+        }
+      ]
+    },
+    "c4a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The overwritten name matches a person on a missing residents list.",
+        "es": "El nombre anterior coincide con un desaparecido.",
+        "ru": "Зачёркнутое имя совпадает с именем пропавшего жителя."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c4b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The neighbor remembers the family leaving willingly.",
+        "es": "El vecino recuerda que se marcharon voluntariamente.",
+        "ru": "Сосед помнит, семья уехала добровольно."
+      },
+      "chapter": 5,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c5",
+          "clue": "v4",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c5",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5": {
+      "title": {
+        "en": "The old bus",
+        "es": "El autobús viejo",
+        "ru": "Старый автобус"
+      },
+      "text": {
+        "en": "The driver says there has been no bus for years. His ticket box contains a recently printed return ticket.",
+        "es": "El conductor dice que no hay autobús desde hace años. Su caja tiene un billete recién impreso.",
+        "ru": "Водитель говорит, автобуса нет много лет. В коробке свежий обратный билет."
+      },
+      "chapter": 6,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare ticket serials",
+            "es": "Comparar números",
+            "ru": "Сверить номера билетов"
+          },
+          "to": "c5a",
+          "clue": "c5a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c5a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask about the last route",
+            "es": "Preguntar por última ruta",
+            "ru": "Спросить о последнем рейсе"
+          },
+          "to": "c5b",
+          "clue": "c5b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c5b"
+          }
+        }
+      ]
+    },
+    "c5a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The ticket belongs to a current route outside the town.",
+        "es": "El billete pertenece a una ruta activa fuera del pueblo.",
+        "ru": "Билет относится к действующему маршруту за городом."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c5b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The driver was told to stop selling tickets, not that the road was closed.",
+        "es": "Le ordenaron dejar de vender billetes, no que la carretera estuviera cerrada.",
+        "ru": "Водителю велели прекратить продажу билетов, но дорогу не закрывали."
+      },
+      "chapter": 6,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c6",
+          "clue": "v5",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c6",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6": {
+      "title": {
+        "en": "The borrowed identity",
+        "es": "La identidad prestada",
+        "ru": "Заимствованная личность"
+      },
+      "text": {
+        "en": "A resident insists the name on your mailbox used to be hers. She shows a letter offering her a new house if she accepts a new name.",
+        "es": "Una vecina dice que el nombre del buzón era suyo. Una carta ofrece casa nueva si acepta otro nombre.",
+        "ru": "Жительница утверждает, имя на твоём ящике было её. Письмо предлагает новый дом за принятие нового имени."
+      },
+      "chapter": 7,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare the letters",
+            "es": "Comparar cartas",
+            "ru": "Сравнить письма"
+          },
+          "to": "c6a",
+          "clue": "c6a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c6a"
+          }
+        },
+        {
+          "label": {
+            "en": "Hear her conditions",
+            "es": "Escuchar sus condiciones",
+            "ru": "Выслушать её условия"
+          },
+          "to": "c6b",
+          "clue": "c6b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c6b"
+          }
+        }
+      ]
+    },
+    "c6a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Both letters use the same numbered template.",
+        "es": "Ambas cartas usan la misma plantilla numerada.",
+        "ru": "Оба письма используют один номерной шаблон."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c6b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "She was never told what happened to her old records.",
+        "es": "Nunca le dijeron qué pasó con sus registros anteriores.",
+        "ru": "Ей не сказали, что стало с прежними записями."
+      },
+      "chapter": 7,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c7",
+          "clue": "v6",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c7",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7": {
+      "title": {
+        "en": "The archive below",
+        "es": "El archivo inferior",
+        "ru": "Архив внизу"
+      },
+      "text": {
+        "en": "Noa finds a basement inventory labeled provisional identities. A newer list marks some names as permanent without corresponding consent forms.",
+        "es": "Noa encuentra inventario de identidades provisionales. Otro marca nombres permanentes sin consentimientos.",
+        "ru": "Ноа находит опись временных личностей. Новый список отмечает некоторые постоянными без согласий."
+      },
+      "chapter": 8,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare missing consent forms",
+            "es": "Comparar consentimientos",
+            "ru": "Сопоставить отсутствующие согласия"
+          },
+          "to": "c7a",
+          "clue": "c7a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c7a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask Noa about her own record",
+            "es": "Preguntar por su ficha",
+            "ru": "Спросить Ноа о её записи"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c7b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c7b",
+          "clue": "c7b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "noa",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "noa": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "noa",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Noa: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Noa: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Noa: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "noa",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Noa: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Noa: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Noa: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c7a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Permanent changes were approved without the affected residents' signatures.",
+        "es": "Se aprobaron cambios sin firmas de afectados.",
+        "ru": "Постоянные изменения одобрены без подписей жителей."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c7b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Noa says her original name is also missing.",
+        "es": "Noa dice que su nombre original también falta.",
+        "ru": "Ноа говорит, её исходное имя тоже отсутствует."
+      },
+      "chapter": 8,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c8",
+          "clue": "v7",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c8",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8": {
+      "title": {
+        "en": "The mapmaker",
+        "es": "El cartógrafo",
+        "ru": "Картограф"
+      },
+      "text": {
+        "en": "An elderly surveyor claims the town was never moved. He offers the original survey and refuses to sign a revised version.",
+        "es": "Un topógrafo afirma que el pueblo nunca se trasladó. Ofrece el plano original y rechaza firmar otro.",
+        "ru": "Старый землемер утверждает, город не перемещали. Предлагает исходный план и отказывается подписать новый."
+      },
+      "chapter": 9,
+      "kind": "chat",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare fixed landmarks",
+            "es": "Comparar puntos fijos",
+            "ru": "Сопоставить неподвижные ориентиры"
+          },
+          "to": "c8a",
+          "clue": "c8a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c8a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask who requested revisions",
+            "es": "Preguntar quién pidió cambios",
+            "ru": "Спросить, кто заказал изменения"
+          },
+          "to": "c8b",
+          "clue": "c8b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c8b"
+          }
+        }
+      ]
+    },
+    "c8a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The landmarks align when the false labels are removed.",
+        "es": "Los puntos coinciden al quitar rótulos falsos.",
+        "ru": "Ориентиры совпадают, если убрать ложные подписи."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c8b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The clerk requested maps with altered place names.",
+        "es": "El secretario pidió mapas con nombres cambiados.",
+        "ru": "Секретарь заказал карты с изменёнными названиями."
+      },
+      "chapter": 9,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c9",
+          "clue": "v8",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c9",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9": {
+      "title": {
+        "en": "The open gate",
+        "es": "La puerta abierta",
+        "ru": "Открытые ворота"
+      },
+      "text": {
+        "en": "The gate stands open. The clerk says leaving will erase your name. Noa asks whether the records are worth more than the people.",
+        "es": "La puerta está abierta. El secretario dice que salir borrará tu nombre. Noa pregunta qué vale más.",
+        "ru": "Ворота открыты. Секретарь говорит, уход сотрёт твоё имя. Ноа спрашивает, что важнее: записи или люди."
+      },
+      "chapter": 10,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Verify the clerk's authority",
+            "es": "Verificar autoridad",
+            "ru": "Проверить полномочия"
+          },
+          "to": "c9a",
+          "clue": "c9a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c9a"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask residents what they want",
+            "es": "Preguntar a vecinos",
+            "ru": "Спросить жителей, чего они хотят"
+          },
+          "to": "c9b",
+          "clue": "c9b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c9b"
+          }
+        }
+      ]
+    },
+    "c9a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "No document authorizes the clerk to prevent departure.",
+        "es": "Ningún documento autoriza impedir la salida.",
+        "ru": "Ни один документ не уполномочивает секретаря препятствовать уходу."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c9b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "Several residents want independent copies before leaving.",
+        "es": "Varios quieren copias independientes antes de salir.",
+        "ru": "Несколько жителей хотят независимые копии перед уходом."
+      },
+      "chapter": 10,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c10",
+          "clue": "v9",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c10",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10": {
+      "title": {
+        "en": "The last visitor",
+        "es": "El último visitante",
+        "ru": "Последний посетитель"
+      },
+      "text": {
+        "en": "A newcomer arrives with a card bearing Noa's name. She looks at her own file and realizes the system has marked her as replaceable.",
+        "es": "Un recién llegado trae una ficha con el nombre de Noa. Ella ve que la marcan reemplazable.",
+        "ru": "Новоприбывший приносит карточку с именем Ноа. Она видит, система пометила её как заменимую."
+      },
+      "chapter": 11,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Compare both records",
+            "es": "Comparar fichas",
+            "ru": "Сопоставить обе записи"
+          },
+          "to": "c10a",
+          "clue": "c10a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c10a"
+          }
+        },
+        {
+          "label": {
+            "en": "Protect the newcomer's autonomy",
+            "es": "Proteger autonomía del recién llegado",
+            "ru": "Защитить самостоятельность новичка"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c10b"
+          }
+        },
+        {
+          "label": {
+            "en": "Ask your ally to retain an independent copy",
+            "es": "Pedir a tu aliado una copia independiente",
+            "ru": "Попросить союзника сохранить независимую копию"
+          },
+          "to": "c10b",
+          "clue": "c10b",
+          "when": {
+            "flag": "heard_partner",
+            "npc": "noa",
+            "minTrust": 55
+          },
+          "effects": {
+            "flag": "ally_backup",
+            "npc": {
+              "noa": {
+                "trust": 8
+              }
+            },
+            "memory": "ally_backup"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "when": {
+            "flag": "heard_partner",
+            "npc": "noa",
+            "minTrust": 55
+          },
+          "append": {
+            "en": "Noa: “You listened at the beginning. I remember. Let me help.”",
+            "es": "Noa: «Me escuchaste al principio. Lo recuerdo. Déjame ayudar».",
+            "ru": "Noa: «Ты выслушал меня в самом начале. Я помню. Позволь помочь»."
+          }
+        },
+        {
+          "when": {
+            "npc": "noa",
+            "maxTrust": 45
+          },
+          "append": {
+            "en": "Noa: “You keep treating me like a source, not a person. I need a reason to trust you.”",
+            "es": "Noa: «Me tratas como fuente, no como persona. Necesito confiar en ti».",
+            "ru": "Noa: «Ты видишь во мне источник, а не человека. Мне нужна причина тебе доверять»."
+          }
+        }
+      ]
+    },
+    "c10a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The two entries share a template identifier but describe different people.",
+        "es": "Comparten identificador de plantilla pero describen personas distintas.",
+        "ru": "Записи имеют общий идентификатор шаблона, но описывают разных людей."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c10b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The newcomer never consented to inherit any identity.",
+        "es": "El recién llegado nunca aceptó heredar identidad.",
+        "ru": "Новичок не соглашался наследовать личность."
+      },
+      "chapter": 11,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "c11",
+          "clue": "v10",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "c11",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11": {
+      "title": {
+        "en": "The town between",
+        "es": "El pueblo intermedio",
+        "ru": "Город между"
+      },
+      "text": {
+        "en": "The clerk offers you a perfect file if you accept the town's version. Noa holds a map with the original landmarks.",
+        "es": "El secretario ofrece un expediente perfecto si aceptas su versión. Noa sostiene el mapa original.",
+        "ru": "Секретарь предлагает идеальное досье за принятие версии города. Ноа держит карту с исходными ориентирами."
+      },
+      "chapter": 12,
+      "kind": "scene",
+      "choices": [
+        {
+          "label": {
+            "en": "Preserve the original identities",
+            "es": "Conservar identidades originales",
+            "ru": "Сохранить исходные личности"
+          },
+          "to": "c11a",
+          "clue": "c11a",
+          "effects": {
+            "traits": {
+              "analysis": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": -2
+              }
+            },
+            "danger": 2,
+            "memory": "c11a"
+          }
+        },
+        {
+          "label": {
+            "en": "Arrange independent review",
+            "es": "Organizar revisión independiente",
+            "ru": "Организовать независимую проверку"
+          },
+          "to": "c11b",
+          "clue": "c11b",
+          "effects": {
+            "traits": {
+              "empathy": 4
+            },
+            "npc": {
+              "noa": {
+                "trust": 5
+              }
+            },
+            "danger": -1,
+            "memory": "c11b"
+          }
+        }
+      ]
+    },
+    "c11a": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The town is a system of altered records, not proof that its residents are interchangeable.",
+        "es": "El pueblo es un sistema de registros alterados, no prueba de que sus habitantes sean intercambiables.",
+        "ru": "Город — система изменённых записей, а не доказательство взаимозаменяемости жителей."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "c11b": {
+      "title": {
+        "en": "Evidence",
+        "es": "Prueba",
+        "ru": "Улика"
+      },
+      "text": {
+        "en": "The residents can establish their own histories without the clerk's permission.",
+        "es": "Los habitantes pueden establecer su historia sin permiso del secretario.",
+        "ru": "Жители могут установить свои истории без разрешения секретаря."
+      },
+      "chapter": 12,
+      "kind": "evidence",
+      "choices": [
+        {
+          "label": {
+            "en": "Archive and cross-check",
+            "es": "Archivar y contrastar",
+            "ru": "Сохранить и перепроверить"
+          },
+          "to": "deduce",
+          "clue": "v11",
+          "effects": {
+            "traits": {
+              "analysis": 3
+            },
+            "danger": -3
+          }
+        },
+        {
+          "label": {
+            "en": "Move on without checking",
+            "es": "Seguir sin comprobar",
+            "ru": "Уйти без проверки"
+          },
+          "to": "deduce",
+          "effects": {
+            "traits": {
+              "risk": 4
+            },
+            "danger": 6
+          }
+        }
+      ]
+    },
+    "deduce": {
+      "title": {
+        "en": "Reconstruct the timeline",
+        "es": "Reconstruir cronología",
+        "ru": "Восстановить хронологию"
+      },
+      "text": {
+        "en": "What makes the town appear impossible?",
+        "es": "¿Qué hace que parezca imposible?",
+        "ru": "Что заставляет город казаться невозможным?"
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "The mailbox proves every resident is the same person",
+            "es": "El buzón prueba que todos son la misma persona",
+            "ru": "Почтовый ящик доказывает, что все жители один человек"
+          },
+          "to": "verdict",
+          "deduction": -1
+        },
+        {
+          "label": {
+            "en": "Altered maps and identity records obscure independent history",
+            "es": "Mapas y registros alterados ocultan la historia",
+            "ru": "Изменённые карты и личности скрывают независимую историю"
+          },
+          "to": "verdict",
+          "deduction": 1
+        }
+      ]
+    },
+    "verdict": {
+      "title": {
+        "en": "Submit your version",
+        "es": "Presentar tu versión",
+        "ru": "Представить свою версию"
+      },
+      "text": {
+        "en": "A claim is not proof. Choose what your archived evidence actually supports.",
+        "es": "Una afirmación no es prueba. Elige lo que respaldan tus pruebas.",
+        "ru": "Утверждение — не доказательство. Выбери то, что подтверждают сохранённые улики."
+      },
+      "chapter": 12,
+      "kind": "deduction",
+      "choices": [
+        {
+          "label": {
+            "en": "Submit verified findings",
+            "es": "Presentar hallazgos verificados",
+            "ru": "Передать проверенные выводы"
+          },
+          "to": "best",
+          "minDeductions": 1,
+          "minClues": 20,
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        },
+        {
+          "label": {
+            "en": "Preserve the case for review",
+            "es": "Conservar el caso para revisión",
+            "ru": "Оставить дело для проверки"
+          },
+          "to": "partial"
+        },
+        {
+          "label": {
+            "en": "Submit an accusation without verification",
+            "es": "Acusar sin verificación",
+            "ru": "Обвинить без проверки"
+          },
+          "to": "bad"
+        },
+        {
+          "label": {
+            "en": "Submit the findings with your ally",
+            "es": "Entregar hallazgos con tu aliado",
+            "ru": "Передать выводы вместе с союзником"
+          },
+          "to": "ally",
+          "minDeductions": 1,
+          "minClues": 20,
+          "when": {
+            "flag": "ally_backup",
+            "npc": "noa",
+            "minTrust": 65
+          },
+          "requires": [
+            "v2",
+            "v6",
+            "v10"
+          ]
+        }
+      ]
+    },
+    "best": {
+      "title": {
+        "en": "The verified truth",
+        "es": "La verdad verificada",
+        "ru": "Проверенная правда"
+      },
+      "text": {
+        "en": "You walk out with Noa and the originals. At the next town a mailbox bears a name neither of you recognizes. The stamp is identical.",
+        "es": "Sales con Noa y los originales. En el siguiente pueblo hay un buzón con un nombre desconocido. El sello es idéntico.",
+        "ru": "Ты уходишь с Ноа и оригиналами. В следующем городе ящик с незнакомым именем. Печать та же."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S",
+      "tag": "S"
+    },
+    "ally": {
+      "title": {
+        "en": "Nobody stands alone",
+        "es": "Nadie está solo",
+        "ru": "Никто не один"
+      },
+      "text": {
+        "en": "You walk out with Noa and the originals. At the next town a mailbox bears a name neither of you recognizes. The stamp is identical. Noa preserves a second copy, so neither of you has to carry the truth alone.",
+        "es": "Sales con Noa y los originales. En el siguiente pueblo hay un buzón con un nombre desconocido. El sello es idéntico. Noa conserva otra copia: ninguno lleva la verdad a solas.",
+        "ru": "Ты уходишь с Ноа и оригиналами. В следующем городе ящик с незнакомым именем. Печать та же. Noa сохраняет вторую копию, теперь никому не придётся нести правду в одиночку."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "S+",
+      "tag": "S+"
+    },
+    "partial": {
+      "title": {
+        "en": "Unresolved",
+        "es": "Sin resolver",
+        "ru": "Не раскрыто"
+      },
+      "text": {
+        "en": "The immediate accusation is stopped, but the archive remains incomplete. The case is still open.",
+        "es": "Se frena la acusación, pero el archivo sigue incompleto. El caso queda abierto.",
+        "ru": "Обвинение остановлено, но архив неполон. Дело остаётся открытым."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "B",
+      "tag": "B"
+    },
+    "bad": {
+      "title": {
+        "en": "A convenient lie",
+        "es": "Una mentira conveniente",
+        "ru": "Удобная ложь"
+      },
+      "text": {
+        "en": "Your report is accepted without independent verification. The contradictions are sealed away. The next investigator will have to start again.",
+        "es": "Aceptan tu informe sin verificar. Sellan las contradicciones. Otro investigador tendrá que empezar de nuevo.",
+        "ru": "Отчёт принимают без проверки. Противоречия скрывают. Следующему детективу придётся начинать заново."
+      },
+      "chapter": 12,
+      "kind": "ending",
+      "choices": [],
+      "grade": "D",
+      "tag": "D"
+    }
+  }
+}
